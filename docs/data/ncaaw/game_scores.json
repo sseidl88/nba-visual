@@ -1,47 +1,41 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "games": [
     {
-      "home": "TEX",
+      "home": "DUKE",
+      "home_score": 65,
+      "away": "SC",
+      "away_score": 77
+    },
+    {
+      "home": "UK",
+      "home_score": 77,
+      "away": "CLEM",
+      "away_score": 42
+    },
+    {
+      "home": "VAN",
+      "home_score": 67,
+      "away": "ND",
+      "away_score": 82
+    },
+    {
+      "home": "SYR",
       "home_score": 84,
-      "away": "LOU",
-      "away_score": 72
-    },
-    {
-      "home": "CONN",
-      "home_score": 91,
-      "away": "UNLV",
-      "away_score": 57
-    },
-    {
-      "home": "UNC",
-      "home_score": 66,
-      "away": "LSU",
-      "away_score": 84
-    },
-    {
-      "home": "MINN",
-      "home_score": 55,
-      "away": "STMN",
-      "away_score": 47
-    },
-    {
-      "home": "OSU",
-      "home_score": 94,
-      "away": "AKR",
-      "away_score": 46
-    },
-    {
-      "home": "MISS",
-      "home_score": 83,
-      "away": "NCSU",
+      "away": "OU",
       "away_score": 76
     },
     {
-      "home": "UNT",
-      "home_score": 79,
-      "away": "BAY",
-      "away_score": 89
+      "home": "MEM",
+      "home_score": 50,
+      "away": "TCU",
+      "away_score": 69
+    },
+    {
+      "home": "WVU",
+      "home_score": 85,
+      "away": "MSM",
+      "away_score": 37
     }
   ]
 }

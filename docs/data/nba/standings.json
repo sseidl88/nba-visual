@@ -10,6 +10,16 @@
     "streak": "W2"
   },
   {
+    "team": "MIA",
+    "name": "Miami Heat",
+    "conference": "Eastern Conference",
+    "wins": 14,
+    "losses": 7,
+    "pct": 0.667,
+    "gb": "3",
+    "streak": "W4"
+  },
+  {
     "team": "DET",
     "name": "Detroit Pistons",
     "conference": "Eastern Conference",
@@ -28,16 +38,6 @@
     "pct": 0.636,
     "gb": "3.5",
     "streak": "W2"
-  },
-  {
-    "team": "MIA",
-    "name": "Miami Heat",
-    "conference": "Eastern Conference",
-    "wins": 13,
-    "losses": 7,
-    "pct": 0.65,
-    "gb": "3.5",
-    "streak": "W3"
   },
   {
     "team": "ATL",
@@ -73,21 +73,11 @@
     "team": "CLE",
     "name": "Cleveland Cavaliers",
     "conference": "Eastern Conference",
-    "wins": 9,
+    "wins": 10,
     "losses": 12,
-    "pct": 0.429,
-    "gb": "8",
-    "streak": "L4"
-  },
-  {
-    "team": "CHI",
-    "name": "Chicago Bulls",
-    "conference": "Eastern Conference",
-    "wins": 8,
-    "losses": 12,
-    "pct": 0.4,
-    "gb": "8.5",
-    "streak": "W4"
+    "pct": 0.455,
+    "gb": "7.5",
+    "streak": "W1"
   },
   {
     "team": "TOR",
@@ -98,6 +88,16 @@
     "pct": 0.381,
     "gb": "9",
     "streak": "L2"
+  },
+  {
+    "team": "CHI",
+    "name": "Chicago Bulls",
+    "conference": "Eastern Conference",
+    "wins": 8,
+    "losses": 13,
+    "pct": 0.381,
+    "gb": "9",
+    "streak": "L1"
   },
   {
     "team": "IND",
@@ -114,10 +114,10 @@
     "name": "Washington Wizards",
     "conference": "Eastern Conference",
     "wins": 7,
-    "losses": 14,
-    "pct": 0.333,
-    "gb": "10",
-    "streak": "L3"
+    "losses": 15,
+    "pct": 0.318,
+    "gb": "10.5",
+    "streak": "L4"
   },
   {
     "team": "BKN",
@@ -190,6 +190,16 @@
     "streak": "W3"
   },
   {
+    "team": "POR",
+    "name": "Portland Trail Blazers",
+    "conference": "Western Conference",
+    "wins": 15,
+    "losses": 7,
+    "pct": 0.682,
+    "gb": "2.5",
+    "streak": "W1"
+  },
+  {
     "team": "MEM",
     "name": "Memphis Grizzlies",
     "conference": "Western Conference",
@@ -198,16 +208,6 @@
     "pct": 0.652,
     "gb": "3",
     "streak": "L3"
-  },
-  {
-    "team": "POR",
-    "name": "Portland Trail Blazers",
-    "conference": "Western Conference",
-    "wins": 14,
-    "losses": 7,
-    "pct": 0.667,
-    "gb": "3",
-    "streak": "L1"
   },
   {
     "team": "DAL",
@@ -284,10 +284,10 @@
     "name": "Utah Jazz",
     "conference": "Western Conference",
     "wins": 5,
-    "losses": 17,
-    "pct": 0.227,
-    "gb": "12.5",
-    "streak": "W2"
+    "losses": 18,
+    "pct": 0.217,
+    "gb": "13",
+    "streak": "L1"
   },
   {
     "team": "SAC",
