@@ -44,17 +44,6 @@
     "TS_PCT": 54.8
   },
   {
-    "PLAYER_NAME": "Brayden Burries",
-    "TEAM_ABBREVIATION": "MIL",
-    "id": "5082206",
-    "PPG": 14.7,
-    "APG": 3.0,
-    "RPG": 6.9,
-    "BPG": 0.3,
-    "FG_PCT": 52.0,
-    "TS_PCT": 60.2
-  },
-  {
     "PLAYER_NAME": "Mikel Brown Jr.",
     "TEAM_ABBREVIATION": "BKN",
     "id": "5101761",
@@ -64,6 +53,17 @@
     "BPG": 0.2,
     "FG_PCT": 44.9,
     "TS_PCT": 57.5
+  },
+  {
+    "PLAYER_NAME": "Brayden Burries",
+    "TEAM_ABBREVIATION": "MIL",
+    "id": "5082206",
+    "PPG": 12.8,
+    "APG": 2.8,
+    "RPG": 6.7,
+    "BPG": 0.2,
+    "FG_PCT": 49.1,
+    "TS_PCT": 59.1
   },
   {
     "PLAYER_NAME": "Allen Graves",
@@ -102,12 +102,12 @@
     "PLAYER_NAME": "Keaton Wagler",
     "TEAM_ABBREVIATION": "LAC",
     "id": "5254165",
-    "PPG": 9.7,
-    "APG": 2.0,
-    "RPG": 3.0,
+    "PPG": 10.2,
+    "APG": 1.8,
+    "RPG": 2.3,
     "BPG": 0.0,
-    "FG_PCT": 29.1,
-    "TS_PCT": 49.5
+    "FG_PCT": 31.9,
+    "TS_PCT": 51.8
   },
   {
     "PLAYER_NAME": "Jaylin Sellers",
@@ -157,12 +157,12 @@
     "PLAYER_NAME": "Morez Johnson Jr.",
     "TEAM_ABBREVIATION": "DAL",
     "id": "4873153",
-    "PPG": 7.3,
-    "APG": 1.9,
-    "RPG": 5.1,
-    "BPG": 0.1,
-    "FG_PCT": 52.4,
-    "TS_PCT": 58.3
+    "PPG": 7.0,
+    "APG": 1.8,
+    "RPG": 4.8,
+    "BPG": 0.2,
+    "FG_PCT": 54.5,
+    "TS_PCT": 60.4
   },
   {
     "PLAYER_NAME": "Kingston Flemings",
@@ -234,23 +234,34 @@
     "PLAYER_NAME": "Nate Ament",
     "TEAM_ABBREVIATION": "MIL",
     "id": "5164559",
-    "PPG": 2.7,
-    "APG": 0.6,
-    "RPG": 3.1,
+    "PPG": 2.8,
+    "APG": 0.7,
+    "RPG": 3.5,
     "BPG": 0.3,
-    "FG_PCT": 21.4,
-    "TS_PCT": 30.1
+    "FG_PCT": 19.2,
+    "TS_PCT": 28.8
   },
   {
     "PLAYER_NAME": "Labaron Philon Jr.",
     "TEAM_ABBREVIATION": "PHI",
     "id": "4873090",
-    "PPG": 2.6,
-    "APG": 1.0,
-    "RPG": 0.8,
+    "PPG": 2.7,
+    "APG": 1.1,
+    "RPG": 0.9,
     "BPG": 0.1,
-    "FG_PCT": 38.5,
-    "TS_PCT": 40.4
+    "FG_PCT": 37.5,
+    "TS_PCT": 39.6
+  },
+  {
+    "PLAYER_NAME": "Baba Miller",
+    "TEAM_ABBREVIATION": "LAC",
+    "id": "5075626",
+    "PPG": 2.2,
+    "APG": 0.7,
+    "RPG": 1.5,
+    "BPG": 0.5,
+    "FG_PCT": 33.3,
+    "TS_PCT": 62.5
   },
   {
     "PLAYER_NAME": "Aday Mara",
@@ -262,17 +273,6 @@
     "BPG": 0.3,
     "FG_PCT": 57.1,
     "TS_PCT": 54.7
-  },
-  {
-    "PLAYER_NAME": "Baba Miller",
-    "TEAM_ABBREVIATION": "LAC",
-    "id": "5075626",
-    "PPG": 2.0,
-    "APG": 0.7,
-    "RPG": 1.3,
-    "BPG": 0.4,
-    "FG_PCT": 33.3,
-    "TS_PCT": 62.1
   },
   {
     "PLAYER_NAME": "Bryce Hopkins",
@@ -366,9 +366,9 @@
     "PLAYER_NAME": "Karim Lopez",
     "TEAM_ABBREVIATION": "MEM",
     "id": "5231919",
-    "PPG": 0.7,
+    "PPG": 1.0,
     "APG": 0.0,
-    "RPG": 0.7,
+    "RPG": 1.0,
     "BPG": 0.0,
     "FG_PCT": 33.3,
     "TS_PCT": 33.3
@@ -407,6 +407,28 @@
     "TS_PCT": 50.0
   },
   {
+    "PLAYER_NAME": "Chris Cenac Jr.",
+    "TEAM_ABBREVIATION": "BOS",
+    "id": "5142621",
+    "PPG": 0.0,
+    "APG": 0.4,
+    "RPG": 1.3,
+    "BPG": 0.0,
+    "FG_PCT": 0.0,
+    "TS_PCT": 0.0
+  },
+  {
+    "PLAYER_NAME": "Ebuka Okorie",
+    "TEAM_ABBREVIATION": "DET",
+    "id": "5258459",
+    "PPG": 0.0,
+    "APG": 0.0,
+    "RPG": 0.0,
+    "BPG": 0.0,
+    "FG_PCT": 0,
+    "TS_PCT": 0
+  },
+  {
     "PLAYER_NAME": "Tobi Lawal",
     "TEAM_ABBREVIATION": "DAL",
     "id": "5106040",
@@ -435,17 +457,6 @@
     "PPG": 0.0,
     "APG": 0.0,
     "RPG": 0.3,
-    "BPG": 0.0,
-    "FG_PCT": 0.0,
-    "TS_PCT": 0.0
-  },
-  {
-    "PLAYER_NAME": "Chris Cenac Jr.",
-    "TEAM_ABBREVIATION": "BOS",
-    "id": "5142621",
-    "PPG": 0.0,
-    "APG": 0.5,
-    "RPG": 1.5,
     "BPG": 0.0,
     "FG_PCT": 0.0,
     "TS_PCT": 0.0

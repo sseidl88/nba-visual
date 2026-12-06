@@ -10,6 +10,16 @@
     "streak": "L1"
   },
   {
+    "team": "BOS",
+    "name": "Boston Celtics",
+    "conference": "Eastern Conference",
+    "wins": 15,
+    "losses": 8,
+    "pct": 0.652,
+    "gb": "2.5",
+    "streak": "W3"
+  },
+  {
     "team": "MIA",
     "name": "Miami Heat",
     "conference": "Eastern Conference",
@@ -18,16 +28,6 @@
     "pct": 0.667,
     "gb": "2.5",
     "streak": "W4"
-  },
-  {
-    "team": "DET",
-    "name": "Detroit Pistons",
-    "conference": "Eastern Conference",
-    "wins": 14,
-    "losses": 7,
-    "pct": 0.667,
-    "gb": "2.5",
-    "streak": "W2"
   },
   {
     "team": "ATL",
@@ -40,14 +40,14 @@
     "streak": "W1"
   },
   {
-    "team": "BOS",
-    "name": "Boston Celtics",
+    "team": "DET",
+    "name": "Detroit Pistons",
     "conference": "Eastern Conference",
     "wins": 14,
     "losses": 8,
     "pct": 0.636,
     "gb": "3",
-    "streak": "W2"
+    "streak": "L1"
   },
   {
     "team": "NY",
@@ -190,24 +190,24 @@
     "streak": "W3"
   },
   {
-    "team": "POR",
-    "name": "Portland Trail Blazers",
+    "team": "MEM",
+    "name": "Memphis Grizzlies",
     "conference": "Western Conference",
-    "wins": 15,
-    "losses": 7,
-    "pct": 0.682,
+    "wins": 16,
+    "losses": 8,
+    "pct": 0.667,
     "gb": "3",
     "streak": "W1"
   },
   {
-    "team": "MEM",
-    "name": "Memphis Grizzlies",
+    "team": "POR",
+    "name": "Portland Trail Blazers",
     "conference": "Western Conference",
     "wins": 15,
     "losses": 8,
     "pct": 0.652,
     "gb": "3.5",
-    "streak": "L3"
+    "streak": "L1"
   },
   {
     "team": "DAL",

@@ -1,11 +1,41 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "games": [
     {
-      "home": "WVU",
+      "home": "MICH",
+      "home_score": 105,
+      "away": "OU",
+      "away_score": 70
+    },
+    {
+      "home": "WASH",
+      "home_score": 63,
+      "away": "USC",
+      "away_score": 82
+    },
+    {
+      "home": "CONN",
       "home_score": 81,
-      "away": "HARV",
-      "away_score": 60
+      "away": "MD",
+      "away_score": 72
+    },
+    {
+      "home": "IOWA",
+      "home_score": 77,
+      "away": "NEB",
+      "away_score": 51
+    },
+    {
+      "home": "RUTG",
+      "home_score": 49,
+      "away": "OSU",
+      "away_score": 54
+    },
+    {
+      "home": "WIS",
+      "home_score": 62,
+      "away": "ILL",
+      "away_score": 76
     }
   ]
 }
