@@ -54,30 +54,30 @@
     "name": "New York Knicks",
     "conference": "Eastern Conference",
     "wins": 12,
-    "losses": 10,
-    "pct": 0.545,
-    "gb": "5",
-    "streak": "L4"
+    "losses": 11,
+    "pct": 0.522,
+    "gb": "5.5",
+    "streak": "L5"
   },
   {
     "team": "ORL",
     "name": "Orlando Magic",
     "conference": "Eastern Conference",
-    "wins": 10,
+    "wins": 11,
     "losses": 10,
-    "pct": 0.5,
-    "gb": "6",
-    "streak": "W3"
+    "pct": 0.524,
+    "gb": "5.5",
+    "streak": "W4"
   },
   {
     "team": "CLE",
     "name": "Cleveland Cavaliers",
     "conference": "Eastern Conference",
     "wins": 10,
-    "losses": 12,
-    "pct": 0.455,
-    "gb": "7",
-    "streak": "W1"
+    "losses": 13,
+    "pct": 0.435,
+    "gb": "7.5",
+    "streak": "L1"
   },
   {
     "team": "TOR",
@@ -113,11 +113,11 @@
     "team": "WSH",
     "name": "Washington Wizards",
     "conference": "Eastern Conference",
-    "wins": 7,
+    "wins": 8,
     "losses": 15,
-    "pct": 0.318,
-    "gb": "10",
-    "streak": "L4"
+    "pct": 0.348,
+    "gb": "9.5",
+    "streak": "W1"
   },
   {
     "team": "BKN",
@@ -144,10 +144,10 @@
     "name": "Milwaukee Bucks",
     "conference": "Eastern Conference",
     "wins": 5,
-    "losses": 18,
-    "pct": 0.217,
-    "gb": "12.5",
-    "streak": "W3"
+    "losses": 19,
+    "pct": 0.208,
+    "gb": "13",
+    "streak": "L1"
   },
   {
     "team": "SA",
@@ -163,31 +163,31 @@
     "team": "HOU",
     "name": "Houston Rockets",
     "conference": "Western Conference",
-    "wins": 17,
+    "wins": 18,
     "losses": 5,
-    "pct": 0.773,
-    "gb": "1",
-    "streak": "W5"
+    "pct": 0.783,
+    "gb": "0.5",
+    "streak": "W6"
   },
   {
     "team": "LAL",
     "name": "Los Angeles Lakers",
     "conference": "Western Conference",
-    "wins": 17,
+    "wins": 18,
     "losses": 5,
-    "pct": 0.773,
-    "gb": "1",
-    "streak": "W1"
+    "pct": 0.783,
+    "gb": "0.5",
+    "streak": "W2"
   },
   {
     "team": "MIN",
     "name": "Minnesota Timberwolves",
     "conference": "Western Conference",
-    "wins": 17,
+    "wins": 18,
     "losses": 6,
-    "pct": 0.739,
-    "gb": "1.5",
-    "streak": "W3"
+    "pct": 0.75,
+    "gb": "1",
+    "streak": "W4"
   },
   {
     "team": "MEM",
@@ -210,22 +210,22 @@
     "streak": "L1"
   },
   {
+    "team": "DEN",
+    "name": "Denver Nuggets",
+    "conference": "Western Conference",
+    "wins": 12,
+    "losses": 9,
+    "pct": 0.571,
+    "gb": "5.5",
+    "streak": "W1"
+  },
+  {
     "team": "DAL",
     "name": "Dallas Mavericks",
     "conference": "Western Conference",
     "wins": 12,
     "losses": 10,
     "pct": 0.545,
-    "gb": "6",
-    "streak": "L3"
-  },
-  {
-    "team": "DEN",
-    "name": "Denver Nuggets",
-    "conference": "Western Conference",
-    "wins": 11,
-    "losses": 9,
-    "pct": 0.55,
     "gb": "6",
     "streak": "L3"
   },
@@ -244,20 +244,20 @@
     "name": "Oklahoma City Thunder",
     "conference": "Western Conference",
     "wins": 11,
-    "losses": 11,
-    "pct": 0.5,
-    "gb": "7",
-    "streak": "L1"
+    "losses": 12,
+    "pct": 0.478,
+    "gb": "7.5",
+    "streak": "L2"
   },
   {
     "team": "PHX",
     "name": "Phoenix Suns",
     "conference": "Western Conference",
     "wins": 10,
-    "losses": 11,
-    "pct": 0.476,
-    "gb": "7.5",
-    "streak": "W1"
+    "losses": 12,
+    "pct": 0.455,
+    "gb": "8",
+    "streak": "L1"
   },
   {
     "team": "NO",
@@ -270,33 +270,33 @@
     "streak": "L1"
   },
   {
+    "team": "UTAH",
+    "name": "Utah Jazz",
+    "conference": "Western Conference",
+    "wins": 6,
+    "losses": 18,
+    "pct": 0.25,
+    "gb": "13",
+    "streak": "W1"
+  },
+  {
     "team": "LAC",
     "name": "LA Clippers",
     "conference": "Western Conference",
     "wins": 5,
-    "losses": 16,
-    "pct": 0.238,
-    "gb": "12.5",
-    "streak": "L1"
-  },
-  {
-    "team": "UTAH",
-    "name": "Utah Jazz",
-    "conference": "Western Conference",
-    "wins": 5,
-    "losses": 18,
-    "pct": 0.217,
-    "gb": "13.5",
-    "streak": "L1"
+    "losses": 17,
+    "pct": 0.227,
+    "gb": "13",
+    "streak": "L2"
   },
   {
     "team": "SAC",
     "name": "Sacramento Kings",
     "conference": "Western Conference",
     "wins": 2,
-    "losses": 19,
-    "pct": 0.095,
-    "gb": "15.5",
-    "streak": "L5"
+    "losses": 20,
+    "pct": 0.091,
+    "gb": "16",
+    "streak": "L6"
   }
 ]
