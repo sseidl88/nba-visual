@@ -780,8 +780,8 @@
     "streak": "-"
   },
   {
-    "team": "SJU",
-    "name": "St. John's Red Storm",
+    "team": "HALL",
+    "name": "Seton Hall Pirates",
     "conference": "Big East Conference",
     "wins": 0,
     "losses": 0,
@@ -790,8 +790,8 @@
     "streak": "-"
   },
   {
-    "team": "HALL",
-    "name": "Seton Hall Pirates",
+    "team": "SJU",
+    "name": "St. John's Red Storm",
     "conference": "Big East Conference",
     "wins": 0,
     "losses": 0,
@@ -967,7 +967,7 @@
     "losses": 1,
     "pct": 0.0,
     "gb": "1.5",
-    "streak": "L1"
+    "streak": "W1"
   },
   {
     "team": "IDHO",
@@ -1090,6 +1090,16 @@
     "streak": "-"
   },
   {
+    "team": "IU",
+    "name": "Indiana Hoosiers",
+    "conference": "Big Ten Conference",
+    "wins": 2,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W11"
+  },
+  {
     "team": "USC",
     "name": "USC Trojans",
     "conference": "Big Ten Conference",
@@ -1098,16 +1108,6 @@
     "pct": 1.0,
     "gb": "-",
     "streak": "W2"
-  },
-  {
-    "team": "IU",
-    "name": "Indiana Hoosiers",
-    "conference": "Big Ten Conference",
-    "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "0.5",
-    "streak": "W10"
   },
   {
     "team": "UCLA",
@@ -1122,16 +1122,6 @@
   {
     "team": "MSU",
     "name": "Michigan State Spartans",
-    "conference": "Big Ten Conference",
-    "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "0.5",
-    "streak": "W4"
-  },
-  {
-    "team": "IOWA",
-    "name": "Iowa Hawkeyes",
     "conference": "Big Ten Conference",
     "wins": 1,
     "losses": 0,
@@ -1158,6 +1148,16 @@
     "pct": 1.0,
     "gb": "0.5",
     "streak": "W2"
+  },
+  {
+    "team": "IOWA",
+    "name": "Iowa Hawkeyes",
+    "conference": "Big Ten Conference",
+    "wins": 1,
+    "losses": 1,
+    "pct": 0.5,
+    "gb": "1",
+    "streak": "L1"
   },
   {
     "team": "OSU",
@@ -2670,8 +2670,8 @@
     "streak": "-"
   },
   {
-    "team": "NAVY",
-    "name": "Navy Midshipmen",
+    "team": "ARMY",
+    "name": "Army Black Knights",
     "conference": "Patriot League",
     "wins": 0,
     "losses": 0,
@@ -2680,8 +2680,8 @@
     "streak": "-"
   },
   {
-    "team": "ARMY",
-    "name": "Army Black Knights",
+    "team": "NAVY",
+    "name": "Navy Midshipmen",
     "conference": "Patriot League",
     "wins": 0,
     "losses": 0,
@@ -2770,8 +2770,8 @@
     "streak": "-"
   },
   {
-    "team": "SC",
-    "name": "South Carolina Gamecocks",
+    "team": "MISS",
+    "name": "Ole Miss Rebels",
     "conference": "Southeastern Conference",
     "wins": 0,
     "losses": 0,
@@ -2780,8 +2780,8 @@
     "streak": "-"
   },
   {
-    "team": "MISS",
-    "name": "Ole Miss Rebels",
+    "team": "SC",
+    "name": "South Carolina Gamecocks",
     "conference": "Southeastern Conference",
     "wins": 0,
     "losses": 0,
@@ -2812,6 +2812,16 @@
   {
     "team": "UGA",
     "name": "Georgia Bulldogs",
+    "conference": "Southeastern Conference",
+    "wins": 0,
+    "losses": 0,
+    "pct": 0.0,
+    "gb": "-",
+    "streak": "-"
+  },
+  {
+    "team": "MSST",
+    "name": "Mississippi State Bulldogs",
     "conference": "Southeastern Conference",
     "wins": 0,
     "losses": 0,
@@ -2870,16 +2880,6 @@
     "streak": "-"
   },
   {
-    "team": "MSST",
-    "name": "Mississippi State Bulldogs",
-    "conference": "Southeastern Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
     "team": "OU",
     "name": "Oklahoma Sooners",
     "conference": "Southeastern Conference",
@@ -2890,6 +2890,16 @@
     "streak": "-"
   },
   {
+    "team": "TNTC",
+    "name": "Tennessee Tech Golden Eagles",
+    "conference": "Southern Conference",
+    "wins": 1,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W8"
+  },
+  {
     "team": "FUR",
     "name": "Furman Paladins",
     "conference": "Southern Conference",
@@ -2898,16 +2908,6 @@
     "pct": 1.0,
     "gb": "-",
     "streak": "W1"
-  },
-  {
-    "team": "TNTC",
-    "name": "Tennessee Tech Golden Eagles",
-    "conference": "Southern Conference",
-    "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "-",
-    "streak": "W7"
   },
   {
     "team": "ETSU",
@@ -2947,7 +2947,7 @@
     "losses": 1,
     "pct": 0.5,
     "gb": "0.5",
-    "streak": "L1"
+    "streak": "W1"
   },
   {
     "team": "UTC",
@@ -3000,6 +3000,16 @@
     "streak": "L4"
   },
   {
+    "team": "MCN",
+    "name": "McNeese Cowboys",
+    "conference": "Southland Conference",
+    "wins": 2,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W4"
+  },
+  {
     "team": "RGV",
     "name": "UT Rio Grande Valley Vaqueros",
     "conference": "Southland Conference",
@@ -3008,6 +3018,26 @@
     "pct": 1.0,
     "gb": "-",
     "streak": "W2"
+  },
+  {
+    "team": "SELA",
+    "name": "SE Louisiana Lions",
+    "conference": "Southland Conference",
+    "wins": 2,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W2"
+  },
+  {
+    "team": "AMCC",
+    "name": "Texas A&M-Corpus Christi Islanders",
+    "conference": "Southland Conference",
+    "wins": 2,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W3"
   },
   {
     "team": "SFA",
@@ -3020,16 +3050,6 @@
     "streak": "W1"
   },
   {
-    "team": "MCN",
-    "name": "McNeese Cowboys",
-    "conference": "Southland Conference",
-    "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "0.5",
-    "streak": "W3"
-  },
-  {
     "team": "NWST",
     "name": "Northwestern State Demons",
     "conference": "Southland Conference",
@@ -3040,74 +3060,44 @@
     "streak": "W3"
   },
   {
-    "team": "SELA",
-    "name": "SE Louisiana Lions",
+    "team": "LAM",
+    "name": "Lamar Cardinals",
     "conference": "Southland Conference",
     "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "0.5",
+    "losses": 1,
+    "pct": 0.5,
+    "gb": "1",
     "streak": "W1"
-  },
-  {
-    "team": "AMCC",
-    "name": "Texas A&M-Corpus Christi Islanders",
-    "conference": "Southland Conference",
-    "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "0.5",
-    "streak": "W2"
   },
   {
     "team": "HCU",
     "name": "Houston Christian Huskies",
     "conference": "Southland Conference",
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "pct": 0.0,
-    "gb": "1.5",
-    "streak": "L1"
-  },
-  {
-    "team": "LAM",
-    "name": "Lamar Cardinals",
-    "conference": "Southland Conference",
-    "wins": 0,
-    "losses": 1,
-    "pct": 0.0,
-    "gb": "1.5",
-    "streak": "L1"
+    "gb": "2",
+    "streak": "L2"
   },
   {
     "team": "ETAM",
     "name": "East Texas A&M Lions",
     "conference": "Southland Conference",
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "pct": 0.0,
-    "gb": "1.5",
-    "streak": "L2"
+    "gb": "2",
+    "streak": "L3"
   },
   {
     "team": "NOLA",
     "name": "LSU New Orleans Privateers",
     "conference": "Southland Conference",
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "pct": 0.0,
-    "gb": "1.5",
-    "streak": "L4"
-  },
-  {
-    "team": "UIW",
-    "name": "Incarnate Word Cardinals",
-    "conference": "Southland Conference",
-    "wins": 0,
-    "losses": 1,
-    "pct": 0.0,
-    "gb": "1.5",
-    "streak": "L3"
+    "gb": "2",
+    "streak": "L5"
   },
   {
     "team": "NICH",
@@ -3118,6 +3108,16 @@
     "pct": 0.0,
     "gb": "2",
     "streak": "L6"
+  },
+  {
+    "team": "UIW",
+    "name": "Incarnate Word Cardinals",
+    "conference": "Southland Conference",
+    "wins": 0,
+    "losses": 2,
+    "pct": 0.0,
+    "gb": "2",
+    "streak": "L4"
   },
   {
     "team": "AAMU",
