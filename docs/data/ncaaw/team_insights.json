@@ -1,241 +1,271 @@
 {
-  "PENN": {
+  "PSU": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Mataya Gayle",
-        "TEAM_ABBREVIATION": "PENN",
+        "PLAYER_NAME": "Enjulina Gonzalez",
+        "TEAM_ABBREVIATION": "PSU",
         "pts": 21,
-        "date": "2026-11-29",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Mataya Gayle",
-          "TEAM_ABBREVIATION": "PENN",
-          "pts": 21,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Mataya Gayle",
-          "TEAM_ABBREVIATION": "PENN",
-          "pts": 24,
-          "date": "2026-11-14"
-        }
-      ]
-    }
-  },
-  "FOR": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Ugne Sirtautaite",
-        "TEAM_ABBREVIATION": "FOR",
-        "pts": 11,
-        "date": "2026-11-19",
+        "date": "2026-11-27",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Ugne Sirtautaite",
-          "TEAM_ABBREVIATION": "FOR",
-          "pts": 11,
+          "PLAYER_NAME": "Enjulina Gonzalez",
+          "TEAM_ABBREVIATION": "PSU",
+          "pts": 21,
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  },
+  "EKU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kenleigh Woods",
+        "TEAM_ABBREVIATION": "EKU",
+        "pts": 18,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kenleigh Woods",
+          "TEAM_ABBREVIATION": "EKU",
+          "pts": 18,
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "ORE": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Ari Long",
+        "TEAM_ABBREVIATION": "ORE",
+        "pts": 25,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Ari Long",
+          "TEAM_ABBREVIATION": "ORE",
+          "pts": 25,
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "USI": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Sophia Loden",
+        "TEAM_ABBREVIATION": "USI",
+        "pts": 21,
+        "date": "2026-11-30",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Sophia Loden",
+          "TEAM_ABBREVIATION": "USI",
+          "pts": 21,
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  },
+  "UNC": {
+    "trending_up": {
+      "PLAYER_NAME": "Reniya Kelly",
+      "TEAM_ABBREVIATION": "UNC",
+      "id": "5174423",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 5.0,
+        "APG": 4.0,
+        "RPG": 7.0,
+        "BPG": 0.0,
+        "FG_PCT": 33.3
+      },
+      "avg": {
+        "PPG": 3.4,
+        "APG": 3.1,
+        "RPG": 2.9,
+        "BPG": 0.1,
+        "FG_PCT": 25.7
+      },
+      "delta": {
+        "PPG": 1.6,
+        "APG": 0.9,
+        "RPG": 4.1,
+        "BPG": -0.1,
+        "FG_PCT": 7.6
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Blanca Thomas",
+      "TEAM_ABBREVIATION": "UNC",
+      "id": "5238304",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 3.4,
+        "APG": 0.1,
+        "RPG": 3.1,
+        "BPG": 0.3,
+        "FG_PCT": 57.9
+      },
+      "delta": {
+        "PPG": -3.4,
+        "APG": -0.1,
+        "RPG": -3.1,
+        "BPG": -0.3,
+        "FG_PCT": -57.9
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kate Harpring",
+        "TEAM_ABBREVIATION": "UNC",
+        "pts": 19,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kate Harpring",
+          "TEAM_ABBREVIATION": "UNC",
+          "pts": 19,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Nyla Brooks",
+          "TEAM_ABBREVIATION": "UNC",
+          "pts": 19,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Kate Harpring",
+          "TEAM_ABBREVIATION": "UNC",
+          "pts": 17,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Kate Harpring",
+          "TEAM_ABBREVIATION": "UNC",
+          "pts": 23,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Nyla Brooks",
+          "TEAM_ABBREVIATION": "UNC",
+          "pts": 27,
+          "date": "2026-11-24"
+        },
+        {
+          "PLAYER_NAME": "Kate Harpring",
+          "TEAM_ABBREVIATION": "UNC",
+          "pts": 20,
+          "date": "2026-11-21"
+        },
+        {
+          "PLAYER_NAME": "Kate Harpring",
+          "TEAM_ABBREVIATION": "UNC",
+          "pts": 28,
           "date": "2026-11-19"
         }
       ]
     }
   },
-  "MD": {
-    "trending_up": {
-      "PLAYER_NAME": "Oumou Thiero",
-      "TEAM_ABBREVIATION": "MD",
-      "id": "5456278",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 3.0,
-        "APG": 0.0,
-        "RPG": 2.0,
-        "BPG": 0.5,
-        "FG_PCT": 100.0
-      },
-      "avg": {
-        "PPG": 4.2,
-        "APG": 0.0,
-        "RPG": 3.9,
-        "BPG": 1.2,
-        "FG_PCT": 63.2
-      },
-      "delta": {
-        "PPG": -1.2,
-        "APG": 0.0,
-        "RPG": -1.9,
-        "BPG": -0.7,
-        "FG_PCT": 36.8
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Oluchi Okananwa",
-      "TEAM_ABBREVIATION": "MD",
-      "id": "5174408",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 8.0,
-        "APG": 2.5,
-        "RPG": 5.5,
-        "BPG": 0.0,
-        "FG_PCT": 33.3
-      },
-      "avg": {
-        "PPG": 11.0,
-        "APG": 2.2,
-        "RPG": 6.0,
-        "BPG": 0.0,
-        "FG_PCT": 44.6
-      },
-      "delta": {
-        "PPG": -3.0,
-        "APG": 0.3,
-        "RPG": -0.5,
-        "BPG": 0.0,
-        "FG_PCT": -11.3
-      }
-    },
+  "ELON": {
+    "trending_up": {},
+    "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Marya Boiko",
-        "TEAM_ABBREVIATION": "MD",
-        "pts": 12,
-        "date": "2026-12-07",
+        "PLAYER_NAME": "LaNae' Corbett",
+        "TEAM_ABBREVIATION": "ELON",
+        "pts": 15,
+        "date": "2026-12-06",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Marya Boiko",
-          "TEAM_ABBREVIATION": "MD",
-          "pts": 12,
-          "date": "2026-12-07"
-        },
+          "PLAYER_NAME": "LaNae' Corbett",
+          "TEAM_ABBREVIATION": "ELON",
+          "pts": 15,
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "WIS": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Alicia Courthiau",
+        "TEAM_ABBREVIATION": "WIS",
+        "pts": 15,
+        "date": "2026-12-05",
+        "streak": 1
+      },
+      "history": [
         {
-          "PLAYER_NAME": "Bri McDaniel",
-          "TEAM_ABBREVIATION": "MD",
+          "PLAYER_NAME": "Alicia Courthiau",
+          "TEAM_ABBREVIATION": "WIS",
           "pts": 15,
           "date": "2026-12-05"
-        },
-        {
-          "PLAYER_NAME": "Trinity Jones",
-          "TEAM_ABBREVIATION": "MD",
-          "pts": 21,
-          "date": "2026-12-01"
-        },
-        {
-          "PLAYER_NAME": "Nunu Agara",
-          "TEAM_ABBREVIATION": "MD",
-          "pts": 14,
-          "date": "2026-11-28"
-        },
-        {
-          "PLAYER_NAME": "Oluchi Okananwa",
-          "TEAM_ABBREVIATION": "MD",
-          "pts": 17,
-          "date": "2026-11-24"
-        },
-        {
-          "PLAYER_NAME": "Oluchi Okananwa",
-          "TEAM_ABBREVIATION": "MD",
-          "pts": 20,
-          "date": "2026-11-21"
-        },
-        {
-          "PLAYER_NAME": "Addi Mack",
-          "TEAM_ABBREVIATION": "MD",
-          "pts": 12,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Rainey Welson",
-          "TEAM_ABBREVIATION": "MD",
-          "pts": 17,
-          "date": "2026-11-15"
         }
       ]
     }
   },
-  "UTAH": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Lena Girardi",
-        "TEAM_ABBREVIATION": "UTAH",
-        "pts": 30,
-        "date": "2026-11-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Lena Girardi",
-          "TEAM_ABBREVIATION": "UTAH",
-          "pts": 30,
-          "date": "2026-11-23"
-        }
-      ]
-    }
-  },
-  "KENT": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Janae Tyler",
-        "TEAM_ABBREVIATION": "KENT",
-        "pts": 8,
-        "date": "2026-12-07",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Janae Tyler",
-          "TEAM_ABBREVIATION": "KENT",
-          "pts": 8,
-          "date": "2026-12-07"
-        }
-      ]
-    }
-  },
-  "OSU": {
+  "CONN": {
     "trending_up": {
-      "PLAYER_NAME": "Atlee Vanesko",
-      "TEAM_ABBREVIATION": "OSU",
-      "id": "5456402",
+      "PLAYER_NAME": "Sarah Strong",
+      "TEAM_ABBREVIATION": "CONN",
+      "id": "5239592",
       "recent_games": 2,
       "recent": {
-        "PPG": 7.0,
-        "APG": 1.0,
-        "RPG": 1.0,
-        "BPG": 0.5,
-        "FG_PCT": 100.0
+        "PPG": 28.0,
+        "APG": 3.5,
+        "RPG": 10.0,
+        "BPG": 2.5,
+        "FG_PCT": 58.8
       },
       "avg": {
-        "PPG": 5.5,
-        "APG": 0.7,
-        "RPG": 0.8,
-        "BPG": 0.5,
-        "FG_PCT": 55.6
+        "PPG": 21.0,
+        "APG": 3.7,
+        "RPG": 10.3,
+        "BPG": 2.5,
+        "FG_PCT": 47.4
       },
       "delta": {
-        "PPG": 1.5,
-        "APG": 0.3,
-        "RPG": 0.2,
+        "PPG": 7.0,
+        "APG": -0.2,
+        "RPG": -0.3,
         "BPG": 0.0,
-        "FG_PCT": 44.4
+        "FG_PCT": 11.4
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Bryn Martin",
-      "TEAM_ABBREVIATION": "OSU",
-      "id": "5311598",
+      "PLAYER_NAME": "Gandy Malou-Mamel",
+      "TEAM_ABBREVIATION": "CONN",
+      "id": "5312308",
       "recent_games": 2,
       "recent": {
         "PPG": 0.0,
@@ -245,106 +275,795 @@
         "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 2.3,
-        "APG": 0.5,
+        "PPG": 0.3,
+        "APG": 0.0,
         "RPG": 0.8,
         "BPG": 0.0,
-        "FG_PCT": 41.7
+        "FG_PCT": 50.0
       },
       "delta": {
-        "PPG": -2.3,
-        "APG": -0.5,
+        "PPG": -0.3,
+        "APG": 0.0,
         "RPG": -0.8,
         "BPG": 0.0,
-        "FG_PCT": -41.7
+        "FG_PCT": -50.0
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Jaloni Cambridge",
-        "TEAM_ABBREVIATION": "OSU",
-        "pts": 15,
-        "date": "2026-12-05",
-        "streak": 5
+        "PLAYER_NAME": "Sarah Strong",
+        "TEAM_ABBREVIATION": "CONN",
+        "pts": 28,
+        "date": "2026-12-09",
+        "streak": 2
       },
       "history": [
         {
-          "PLAYER_NAME": "Jaloni Cambridge",
-          "TEAM_ABBREVIATION": "OSU",
-          "pts": 15,
+          "PLAYER_NAME": "Sarah Strong",
+          "TEAM_ABBREVIATION": "CONN",
+          "pts": 28,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Sarah Strong",
+          "TEAM_ABBREVIATION": "CONN",
+          "pts": 28,
           "date": "2026-12-05"
         },
         {
-          "PLAYER_NAME": "Jaloni Cambridge",
-          "TEAM_ABBREVIATION": "OSU",
-          "pts": 24,
+          "PLAYER_NAME": "Ashlynn Shade",
+          "TEAM_ABBREVIATION": "CONN",
+          "pts": 19,
           "date": "2026-12-02"
         },
         {
-          "PLAYER_NAME": "Jaloni Cambridge",
-          "TEAM_ABBREVIATION": "OSU",
-          "pts": 26,
+          "PLAYER_NAME": "Sarah Strong",
+          "TEAM_ABBREVIATION": "CONN",
+          "pts": 25,
           "date": "2026-11-28"
         },
         {
-          "PLAYER_NAME": "Jaloni Cambridge",
-          "TEAM_ABBREVIATION": "OSU",
+          "PLAYER_NAME": "Sarah Strong",
+          "TEAM_ABBREVIATION": "CONN",
+          "pts": 22,
+          "date": "2026-11-24"
+        },
+        {
+          "PLAYER_NAME": "Jovana Popovic",
+          "TEAM_ABBREVIATION": "CONN",
+          "pts": 20,
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  },
+  "ILL": {
+    "trending_up": {
+      "PLAYER_NAME": "Lety Vasconcelos",
+      "TEAM_ABBREVIATION": "ILL",
+      "id": "5175473",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 5.3,
+        "APG": 1.3,
+        "RPG": 10.0,
+        "BPG": 1.3,
+        "FG_PCT": 44.4
+      },
+      "avg": {
+        "PPG": 4.2,
+        "APG": 0.7,
+        "RPG": 6.7,
+        "BPG": 0.7,
+        "FG_PCT": 46.2
+      },
+      "delta": {
+        "PPG": 1.1,
+        "APG": 0.6,
+        "RPG": 3.3,
+        "BPG": 0.6,
+        "FG_PCT": -1.8
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Jasmine Brown-Hagger",
+      "TEAM_ABBREVIATION": "ILL",
+      "id": "5174271",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 7.3,
+        "APG": 1.0,
+        "RPG": 3.0,
+        "BPG": 0.0,
+        "FG_PCT": 38.9
+      },
+      "avg": {
+        "PPG": 10.2,
+        "APG": 1.5,
+        "RPG": 2.8,
+        "BPG": 0.0,
+        "FG_PCT": 53.5
+      },
+      "delta": {
+        "PPG": -2.9,
+        "APG": -0.5,
+        "RPG": 0.2,
+        "BPG": 0.0,
+        "FG_PCT": -14.6
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Berry Wallace",
+        "TEAM_ABBREVIATION": "ILL",
+        "pts": 27,
+        "date": "2026-12-10",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Berry Wallace",
+          "TEAM_ABBREVIATION": "ILL",
           "pts": 27,
+          "date": "2026-12-10"
+        },
+        {
+          "PLAYER_NAME": "Gretchen Dolan",
+          "TEAM_ABBREVIATION": "ILL",
+          "pts": 22,
+          "date": "2026-12-07"
+        },
+        {
+          "PLAYER_NAME": "Gretchen Dolan",
+          "TEAM_ABBREVIATION": "ILL",
+          "pts": 17,
+          "date": "2026-12-05"
+        },
+        {
+          "PLAYER_NAME": "Berry Wallace",
+          "TEAM_ABBREVIATION": "ILL",
+          "pts": 24,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Berry Wallace",
+          "TEAM_ABBREVIATION": "ILL",
+          "pts": 16,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Berry Wallace",
+          "TEAM_ABBREVIATION": "ILL",
+          "pts": 22,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "DUKE": {
+    "trending_up": {
+      "PLAYER_NAME": "Toby Fournier",
+      "TEAM_ABBREVIATION": "DUKE",
+      "id": "5238277",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 19.0,
+        "APG": 1.0,
+        "RPG": 11.0,
+        "BPG": 2.0,
+        "FG_PCT": 57.1
+      },
+      "avg": {
+        "PPG": 13.8,
+        "APG": 1.2,
+        "RPG": 6.6,
+        "BPG": 1.2,
+        "FG_PCT": 58.8
+      },
+      "delta": {
+        "PPG": 5.2,
+        "APG": -0.2,
+        "RPG": 4.4,
+        "BPG": 0.8,
+        "FG_PCT": -1.7
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Emilee Skinner",
+      "TEAM_ABBREVIATION": "DUKE",
+      "id": "5311970",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 10.2,
+        "APG": 3.8,
+        "RPG": 2.6,
+        "BPG": 0.2,
+        "FG_PCT": 58.8
+      },
+      "delta": {
+        "PPG": -10.2,
+        "APG": -3.8,
+        "RPG": -2.6,
+        "BPG": -0.2,
+        "FG_PCT": -58.8
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Toby Fournier",
+        "TEAM_ABBREVIATION": "DUKE",
+        "pts": 19,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Toby Fournier",
+          "TEAM_ABBREVIATION": "DUKE",
+          "pts": 19,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Autumn Fleary",
+          "TEAM_ABBREVIATION": "DUKE",
+          "pts": 14,
+          "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Toby Fournier",
+          "TEAM_ABBREVIATION": "DUKE",
+          "pts": 12,
+          "date": "2026-11-28"
+        },
+        {
+          "PLAYER_NAME": "Emilee Skinner",
+          "TEAM_ABBREVIATION": "DUKE",
+          "pts": 17,
+          "date": "2026-11-21"
+        },
+        {
+          "PLAYER_NAME": "Toby Fournier",
+          "TEAM_ABBREVIATION": "DUKE",
+          "pts": 18,
+          "date": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "SIUE": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kiyoko Proctor",
+        "TEAM_ABBREVIATION": "SIUE",
+        "pts": 10,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kiyoko Proctor",
+          "TEAM_ABBREVIATION": "SIUE",
+          "pts": 10,
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  "MONM": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Divine Dibula",
+        "TEAM_ABBREVIATION": "MONM",
+        "pts": 20,
+        "date": "2026-11-24",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Divine Dibula",
+          "TEAM_ABBREVIATION": "MONM",
+          "pts": 20,
+          "date": "2026-11-24"
+        }
+      ]
+    }
+  },
+  "TCU": {
+    "trending_up": {
+      "PLAYER_NAME": "Laura Vilcinskas",
+      "TEAM_ABBREVIATION": "TCU",
+      "id": "5457353",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 4.5,
+        "APG": 0.0,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "avg": {
+        "PPG": 3.1,
+        "APG": 0.0,
+        "RPG": 1.3,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": 1.4,
+        "APG": 0.0,
+        "RPG": -0.8,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Jessie-May Hall",
+      "TEAM_ABBREVIATION": "TCU",
+      "id": "5457352",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 1.0,
+        "APG": 2.5,
+        "RPG": 3.5,
+        "BPG": 0.0,
+        "FG_PCT": 16.7
+      },
+      "avg": {
+        "PPG": 9.7,
+        "APG": 2.7,
+        "RPG": 3.4,
+        "BPG": 1.1,
+        "FG_PCT": 56.5
+      },
+      "delta": {
+        "PPG": -8.7,
+        "APG": -0.2,
+        "RPG": 0.1,
+        "BPG": -1.1,
+        "FG_PCT": -39.8
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Lara Somfai",
+        "TEAM_ABBREVIATION": "TCU",
+        "pts": 23,
+        "date": "2026-12-10",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Lara Somfai",
+          "TEAM_ABBREVIATION": "TCU",
+          "pts": 23,
+          "date": "2026-12-10"
+        },
+        {
+          "PLAYER_NAME": "Clara Silva",
+          "TEAM_ABBREVIATION": "TCU",
+          "pts": 22,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Clara Silva",
+          "TEAM_ABBREVIATION": "TCU",
+          "pts": 18,
+          "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Clara Silva",
+          "TEAM_ABBREVIATION": "TCU",
+          "pts": 23,
+          "date": "2026-11-28"
+        },
+        {
+          "PLAYER_NAME": "Jadyn Wooten",
+          "TEAM_ABBREVIATION": "TCU",
+          "pts": 20,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Jadyn Wooten",
+          "TEAM_ABBREVIATION": "TCU",
+          "pts": 20,
           "date": "2026-11-22"
         },
         {
-          "PLAYER_NAME": "Jaloni Cambridge",
-          "TEAM_ABBREVIATION": "OSU",
-          "pts": 27,
+          "PLAYER_NAME": "Jadyn Wooten",
+          "TEAM_ABBREVIATION": "TCU",
+          "pts": 18,
           "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "ND": {
+    "trending_up": {
+      "PLAYER_NAME": "Jenica Lewis",
+      "TEAM_ABBREVIATION": "ND",
+      "id": "5457127",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 19.0,
+        "APG": 3.0,
+        "RPG": 2.0,
+        "BPG": 0.5,
+        "FG_PCT": 65.2
+      },
+      "avg": {
+        "PPG": 13.0,
+        "APG": 2.8,
+        "RPG": 2.0,
+        "BPG": 0.5,
+        "FG_PCT": 49.1
+      },
+      "delta": {
+        "PPG": 6.0,
+        "APG": 0.2,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 16.1
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Kelly Ratigan",
+      "TEAM_ABBREVIATION": "ND",
+      "id": "5109222",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 0.5,
+        "APG": 0.0,
+        "RPG": 0.2,
+        "BPG": 0.2,
+        "FG_PCT": 100.0
+      },
+      "delta": {
+        "PPG": -0.5,
+        "APG": 0.0,
+        "RPG": 0.3,
+        "BPG": -0.2,
+        "FG_PCT": -100.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Hannah Hidalgo",
+        "TEAM_ABBREVIATION": "ND",
+        "pts": 25,
+        "date": "2026-12-09",
+        "streak": 6
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Hannah Hidalgo",
+          "TEAM_ABBREVIATION": "ND",
+          "pts": 25,
+          "date": "2026-12-09"
         },
         {
-          "PLAYER_NAME": "Adriana Diaz",
-          "TEAM_ABBREVIATION": "OSU",
+          "PLAYER_NAME": "Hannah Hidalgo",
+          "TEAM_ABBREVIATION": "ND",
+          "pts": 26,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Hannah Hidalgo",
+          "TEAM_ABBREVIATION": "ND",
+          "pts": 29,
+          "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Hannah Hidalgo",
+          "TEAM_ABBREVIATION": "ND",
+          "pts": 22,
+          "date": "2026-11-26"
+        },
+        {
+          "PLAYER_NAME": "Hannah Hidalgo",
+          "TEAM_ABBREVIATION": "ND",
+          "pts": 22,
+          "date": "2026-11-24"
+        },
+        {
+          "PLAYER_NAME": "Hannah Hidalgo",
+          "TEAM_ABBREVIATION": "ND",
+          "pts": 31,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "GAST": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Aaliyah Baldwin",
+        "TEAM_ABBREVIATION": "GAST",
+        "pts": 8,
+        "date": "2026-11-29",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Aaliyah Baldwin",
+          "TEAM_ABBREVIATION": "GAST",
+          "pts": 8,
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "TEX": {
+    "trending_up": {
+      "PLAYER_NAME": "Lizzy Spaight",
+      "TEAM_ABBREVIATION": "TEX",
+      "id": "5455528",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 7.5,
+        "APG": 4.0,
+        "RPG": 3.0,
+        "BPG": 0.0,
+        "FG_PCT": 55.6
+      },
+      "avg": {
+        "PPG": 3.6,
+        "APG": 2.0,
+        "RPG": 1.3,
+        "BPG": 0.1,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": 3.9,
+        "APG": 2.0,
+        "RPG": 1.7,
+        "BPG": -0.1,
+        "FG_PCT": 5.6
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Sarah Graves",
+      "TEAM_ABBREVIATION": "TEX",
+      "id": "5122915",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 0.6,
+        "APG": 0.3,
+        "RPG": 0.1,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "delta": {
+        "PPG": -0.6,
+        "APG": -0.3,
+        "RPG": 0.4,
+        "BPG": 0.0,
+        "FG_PCT": -100.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Breya Cunningham",
+        "TEAM_ABBREVIATION": "TEX",
+        "pts": 18,
+        "date": "2026-12-10",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Breya Cunningham",
+          "TEAM_ABBREVIATION": "TEX",
           "pts": 18,
-          "date": "2026-11-15"
+          "date": "2026-12-10"
+        },
+        {
+          "PLAYER_NAME": "Madison Booker",
+          "TEAM_ABBREVIATION": "TEX",
+          "pts": 21,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Madison Booker",
+          "TEAM_ABBREVIATION": "TEX",
+          "pts": 32,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Breya Cunningham",
+          "TEAM_ABBREVIATION": "TEX",
+          "pts": 19,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Jayda Clark",
+          "TEAM_ABBREVIATION": "TEX",
+          "pts": 19,
+          "date": "2026-11-25"
+        },
+        {
+          "PLAYER_NAME": "Breya Cunningham",
+          "TEAM_ABBREVIATION": "TEX",
+          "pts": 24,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Jayda Clark",
+          "TEAM_ABBREVIATION": "TEX",
+          "pts": 23,
+          "date": "2026-11-18"
         }
       ]
     }
   },
-  "TOW": {
+  "ARST": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Zoli Khalil",
-        "TEAM_ABBREVIATION": "TOW",
-        "pts": 12,
-        "date": "2026-11-28",
+        "PLAYER_NAME": "Crislyn Rose",
+        "TEAM_ABBREVIATION": "ARST",
+        "pts": 10,
+        "date": "2026-12-10",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Zoli Khalil",
-          "TEAM_ABBREVIATION": "TOW",
-          "pts": 12,
-          "date": "2026-11-28"
+          "PLAYER_NAME": "Crislyn Rose",
+          "TEAM_ABBREVIATION": "ARST",
+          "pts": 10,
+          "date": "2026-12-10"
         }
       ]
     }
   },
-  "VCU": {
+  "UVA": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Nicole Torresani",
-        "TEAM_ABBREVIATION": "VCU",
-        "pts": 15,
-        "date": "2026-11-28",
+        "PLAYER_NAME": "Kymora Johnson",
+        "TEAM_ABBREVIATION": "UVA",
+        "pts": 20,
+        "date": "2026-11-23",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Nicole Torresani",
-          "TEAM_ABBREVIATION": "VCU",
-          "pts": 15,
-          "date": "2026-11-28"
+          "PLAYER_NAME": "Kymora Johnson",
+          "TEAM_ABBREVIATION": "UVA",
+          "pts": 20,
+          "date": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "KU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "S'Mya Nichols",
+        "TEAM_ABBREVIATION": "KU",
+        "pts": 17,
+        "date": "2026-11-18",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "S'Mya Nichols",
+          "TEAM_ABBREVIATION": "KU",
+          "pts": 17,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "ORST": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jenna Villa",
+        "TEAM_ABBREVIATION": "ORST",
+        "pts": 17,
+        "date": "2026-11-25",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jenna Villa",
+          "TEAM_ABBREVIATION": "ORST",
+          "pts": 17,
+          "date": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "GT": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jordan Ode",
+        "TEAM_ABBREVIATION": "GT",
+        "pts": 18,
+        "date": "2026-11-27",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jordan Ode",
+          "TEAM_ABBREVIATION": "GT",
+          "pts": 18,
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  },
+  "ETSU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Sydney-James Desroches",
+        "TEAM_ABBREVIATION": "ETSU",
+        "pts": 10,
+        "date": "2026-11-29",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Sydney-James Desroches",
+          "TEAM_ABBREVIATION": "ETSU",
+          "pts": 10,
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "DRKE": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Quinn Vice",
+        "TEAM_ABBREVIATION": "DRKE",
+        "pts": 26,
+        "date": "2026-12-01",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Quinn Vice",
+          "TEAM_ABBREVIATION": "DRKE",
+          "pts": 26,
+          "date": "2026-12-01"
         }
       ]
     }
@@ -370,183 +1089,334 @@
       ]
     }
   },
-  "VT": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jessica Dimaro",
-        "TEAM_ABBREVIATION": "VT",
-        "pts": 19,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jessica Dimaro",
-          "TEAM_ABBREVIATION": "VT",
-          "pts": 19,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "UND": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jayda Maves",
-        "TEAM_ABBREVIATION": "UND",
-        "pts": 11,
-        "date": "2026-12-08",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jayda Maves",
-          "TEAM_ABBREVIATION": "UND",
-          "pts": 11,
-          "date": "2026-12-08"
-        }
-      ]
-    }
-  },
-  "SOU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Zaria Hurston",
-        "TEAM_ABBREVIATION": "SOU",
-        "pts": 12,
-        "date": "2026-11-18",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Zaria Hurston",
-          "TEAM_ABBREVIATION": "SOU",
-          "pts": 12,
-          "date": "2026-11-18"
-        }
-      ]
-    }
-  },
-  "BAY": {
+  "UK": {
     "trending_up": {
-      "PLAYER_NAME": "Kayla Nelms",
-      "TEAM_ABBREVIATION": "BAY",
-      "id": "5239453",
+      "PLAYER_NAME": "Maddyn Greenway",
+      "TEAM_ABBREVIATION": "UK",
+      "id": "5454845",
       "recent_games": 2,
       "recent": {
-        "PPG": 10.0,
-        "APG": 0.0,
-        "RPG": 3.5,
+        "PPG": 4.0,
+        "APG": 0.5,
+        "RPG": 1.0,
         "BPG": 0.0,
-        "FG_PCT": 80.0
+        "FG_PCT": 66.7
       },
       "avg": {
-        "PPG": 6.2,
-        "APG": 0.4,
-        "RPG": 2.4,
+        "PPG": 4.3,
+        "APG": 1.8,
+        "RPG": 2.0,
+        "BPG": 0.2,
+        "FG_PCT": 45.8
+      },
+      "delta": {
+        "PPG": -0.3,
+        "APG": -1.3,
+        "RPG": -1.0,
+        "BPG": -0.2,
+        "FG_PCT": 20.9
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Ayanna Patterson",
+      "TEAM_ABBREVIATION": "UK",
+      "id": "5106203",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 2.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 1.7,
+        "APG": 0.0,
+        "RPG": 2.3,
         "BPG": 0.0,
         "FG_PCT": 60.0
       },
       "delta": {
-        "PPG": 3.8,
-        "APG": -0.4,
-        "RPG": 1.1,
-        "BPG": 0.0,
-        "FG_PCT": 20.0
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Lorena Awou",
-      "TEAM_ABBREVIATION": "BAY",
-      "id": "5238299",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 1.5,
+        "PPG": -1.7,
         "APG": 0.0,
-        "RPG": 1.0,
+        "RPG": -0.3,
         "BPG": 0.0,
-        "FG_PCT": 25.0
-      },
-      "avg": {
-        "PPG": 3.4,
-        "APG": 0.4,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 50.0
-      },
-      "delta": {
-        "PPG": -1.9,
-        "APG": -0.4,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": -25.0
+        "FG_PCT": -60.0
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Kayla Nelms",
-        "TEAM_ABBREVIATION": "BAY",
-        "pts": 20,
-        "date": "2026-12-06",
+        "PLAYER_NAME": "Clara Strack",
+        "TEAM_ABBREVIATION": "UK",
+        "pts": 14,
+        "date": "2026-12-09",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Kayla Nelms",
-          "TEAM_ABBREVIATION": "BAY",
-          "pts": 20,
+          "PLAYER_NAME": "Clara Strack",
+          "TEAM_ABBREVIATION": "UK",
+          "pts": 14,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Me'Arah O'Neal",
+          "TEAM_ABBREVIATION": "UK",
+          "pts": 24,
           "date": "2026-12-06"
         },
         {
-          "PLAYER_NAME": "Taliah Scott",
-          "TEAM_ABBREVIATION": "BAY",
-          "pts": 25,
-          "date": "2026-12-02"
+          "PLAYER_NAME": "Diana Collins",
+          "TEAM_ABBREVIATION": "UK",
+          "pts": 18,
+          "date": "2026-12-03"
         },
         {
-          "PLAYER_NAME": "Taliah Scott",
-          "TEAM_ABBREVIATION": "BAY",
-          "pts": 23,
+          "PLAYER_NAME": "Ajsa Sivka",
+          "TEAM_ABBREVIATION": "UK",
+          "pts": 19,
           "date": "2026-11-28"
         },
         {
-          "PLAYER_NAME": "Taliah Scott",
-          "TEAM_ABBREVIATION": "BAY",
-          "pts": 17,
+          "PLAYER_NAME": "Clara Strack",
+          "TEAM_ABBREVIATION": "UK",
+          "pts": 21,
           "date": "2026-11-27"
         },
         {
-          "PLAYER_NAME": "Taliah Scott",
-          "TEAM_ABBREVIATION": "BAY",
-          "pts": 24,
+          "PLAYER_NAME": "Me'Arah O'Neal",
+          "TEAM_ABBREVIATION": "UK",
+          "pts": 21,
           "date": "2026-11-20"
         }
       ]
     }
   },
-  "PRIN": {
+  "PUR": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Fadima Tall",
-        "TEAM_ABBREVIATION": "PRIN",
-        "pts": 9,
-        "date": "2026-11-15",
+        "PLAYER_NAME": "Hannah Wickstrom",
+        "TEAM_ABBREVIATION": "PUR",
+        "pts": 18,
+        "date": "2026-12-06",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Fadima Tall",
-          "TEAM_ABBREVIATION": "PRIN",
+          "PLAYER_NAME": "Hannah Wickstrom",
+          "TEAM_ABBREVIATION": "PUR",
+          "pts": 18,
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "UAA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Amber Kartchner",
+        "TEAM_ABBREVIATION": "UAA",
+        "pts": 11,
+        "date": "2026-11-21",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Amber Kartchner",
+          "TEAM_ABBREVIATION": "UAA",
+          "pts": 11,
+          "date": "2026-11-21"
+        }
+      ]
+    }
+  },
+  "CMU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jailenn Green",
+        "TEAM_ABBREVIATION": "CMU",
+        "pts": 9,
+        "date": "2026-11-22",
+        "streak": 2
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jailenn Green",
+          "TEAM_ABBREVIATION": "CMU",
           "pts": 9,
-          "date": "2026-11-15"
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Jailenn Green",
+          "TEAM_ABBREVIATION": "CMU",
+          "pts": 10,
+          "date": "2026-11-16"
+        }
+      ]
+    }
+  },
+  "MISS": {
+    "trending_up": {
+      "PLAYER_NAME": "Knisha Godfrey",
+      "TEAM_ABBREVIATION": "MISS",
+      "id": "4711685",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 5.0,
+        "APG": 9.0,
+        "RPG": 6.0,
+        "BPG": 1.0,
+        "FG_PCT": 66.7
+      },
+      "avg": {
+        "PPG": 1.0,
+        "APG": 2.6,
+        "RPG": 2.0,
+        "BPG": 0.2,
+        "FG_PCT": 20.0
+      },
+      "delta": {
+        "PPG": 4.0,
+        "APG": 6.4,
+        "RPG": 4.0,
+        "BPG": 0.8,
+        "FG_PCT": 46.7
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Jaida Civil",
+      "TEAM_ABBREVIATION": "MISS",
+      "id": "5311574",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 2.0,
+        "APG": 1.0,
+        "RPG": 4.0,
+        "BPG": 0.0,
+        "FG_PCT": 20.0
+      },
+      "avg": {
+        "PPG": 8.4,
+        "APG": 2.0,
+        "RPG": 6.0,
+        "BPG": 0.2,
+        "FG_PCT": 35.3
+      },
+      "delta": {
+        "PPG": -6.4,
+        "APG": -1.0,
+        "RPG": -2.0,
+        "BPG": -0.2,
+        "FG_PCT": -15.3
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Talaysia Cooper",
+        "TEAM_ABBREVIATION": "MISS",
+        "pts": 34,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Talaysia Cooper",
+          "TEAM_ABBREVIATION": "MISS",
+          "pts": 34,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Jada Richard",
+          "TEAM_ABBREVIATION": "MISS",
+          "pts": 30,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Jada Richard",
+          "TEAM_ABBREVIATION": "MISS",
+          "pts": 20,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Jada Richard",
+          "TEAM_ABBREVIATION": "MISS",
+          "pts": 22,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Talaysia Cooper",
+          "TEAM_ABBREVIATION": "MISS",
+          "pts": 14,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "FGCU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Sinai Douglas",
+        "TEAM_ABBREVIATION": "FGCU",
+        "pts": 17,
+        "date": "2026-11-17",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Sinai Douglas",
+          "TEAM_ABBREVIATION": "FGCU",
+          "pts": 17,
+          "date": "2026-11-17"
+        }
+      ]
+    }
+  },
+  "UNLV": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Trystan James",
+        "TEAM_ABBREVIATION": "UNLV",
+        "pts": 17,
+        "date": "2026-12-02",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Trystan James",
+          "TEAM_ABBREVIATION": "UNLV",
+          "pts": 17,
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  },
+  "TOW": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Zoli Khalil",
+        "TEAM_ABBREVIATION": "TOW",
+        "pts": 12,
+        "date": "2026-11-28",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Zoli Khalil",
+          "TEAM_ABBREVIATION": "TOW",
+          "pts": 12,
+          "date": "2026-11-28"
         }
       ]
     }
@@ -556,11 +1426,11 @@
       "PLAYER_NAME": "Meghan Yarnevich",
       "TEAM_ABBREVIATION": "LSU",
       "id": "5311615",
-      "recent_games": 2,
+      "recent_games": 1,
       "recent": {
-        "PPG": 1.0,
+        "PPG": 2.0,
         "APG": 0.0,
-        "RPG": 0.5,
+        "RPG": 1.0,
         "BPG": 0.0,
         "FG_PCT": 100.0
       },
@@ -572,38 +1442,38 @@
         "FG_PCT": 50.0
       },
       "delta": {
-        "PPG": 0.3,
+        "PPG": 1.3,
         "APG": 0.0,
-        "RPG": -0.2,
+        "RPG": 0.3,
         "BPG": 0.0,
         "FG_PCT": 50.0
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Anna Minaeva",
+      "PLAYER_NAME": "Laila Reynolds",
       "TEAM_ABBREVIATION": "LSU",
-      "id": "5455247",
-      "recent_games": 2,
+      "id": "5174261",
+      "recent_games": 1,
       "recent": {
-        "PPG": 9.5,
-        "APG": 0.0,
-        "RPG": 2.5,
+        "PPG": 0.0,
+        "APG": 3.0,
+        "RPG": 3.0,
         "BPG": 1.0,
-        "FG_PCT": 60.0
+        "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 8.6,
-        "APG": 0.6,
-        "RPG": 4.0,
-        "BPG": 1.7,
-        "FG_PCT": 64.3
+        "PPG": 6.1,
+        "APG": 1.1,
+        "RPG": 3.6,
+        "BPG": 1.0,
+        "FG_PCT": 41.0
       },
       "delta": {
-        "PPG": 0.9,
-        "APG": -0.6,
-        "RPG": -1.5,
-        "BPG": -0.7,
-        "FG_PCT": -4.3
+        "PPG": -6.1,
+        "APG": 1.9,
+        "RPG": -0.6,
+        "BPG": 0.0,
+        "FG_PCT": -41.0
       }
     },
     "top_scorer_streak": {
@@ -660,459 +1530,249 @@
       ]
     }
   },
-  "TROY": {
+  "HARV": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Aniya Hubbard",
-        "TEAM_ABBREVIATION": "TROY",
-        "pts": 18,
-        "date": "2026-11-16",
+        "PLAYER_NAME": "Karlee White",
+        "TEAM_ABBREVIATION": "HARV",
+        "pts": 22,
+        "date": "2026-12-04",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Aniya Hubbard",
-          "TEAM_ABBREVIATION": "TROY",
-          "pts": 18,
-          "date": "2026-11-16"
+          "PLAYER_NAME": "Karlee White",
+          "TEAM_ABBREVIATION": "HARV",
+          "pts": 22,
+          "date": "2026-12-04"
         }
       ]
     }
   },
-  "USA": {
+  "COPP": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Terren Coffil",
-        "TEAM_ABBREVIATION": "USA",
-        "pts": 15,
-        "date": "2026-12-06",
+        "PLAYER_NAME": "Jayleen Jones",
+        "TEAM_ABBREVIATION": "COPP",
+        "pts": 11,
+        "date": "2026-11-30",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Terren Coffil",
-          "TEAM_ABBREVIATION": "USA",
-          "pts": 15,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "KU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "S'Mya Nichols",
-        "TEAM_ABBREVIATION": "KU",
-        "pts": 17,
-        "date": "2026-11-18",
-        "streak": 1
-      },
-      "history": [
+          "PLAYER_NAME": "Jayleen Jones",
+          "TEAM_ABBREVIATION": "COPP",
+          "pts": 11,
+          "date": "2026-11-30"
+        },
         {
-          "PLAYER_NAME": "S'Mya Nichols",
-          "TEAM_ABBREVIATION": "KU",
-          "pts": 17,
+          "PLAYER_NAME": "Samari Taylor",
+          "TEAM_ABBREVIATION": "COPP",
+          "pts": 10,
           "date": "2026-11-18"
         }
       ]
     }
   },
-  "EKU": {
+  "UTSA": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Kenleigh Woods",
-        "TEAM_ABBREVIATION": "EKU",
-        "pts": 18,
-        "date": "2026-12-06",
-        "streak": 1
+        "PLAYER_NAME": "Idara Udo",
+        "TEAM_ABBREVIATION": "UTSA",
+        "pts": 11,
+        "date": "2026-12-10",
+        "streak": 2
       },
       "history": [
         {
-          "PLAYER_NAME": "Kenleigh Woods",
-          "TEAM_ABBREVIATION": "EKU",
-          "pts": 18,
+          "PLAYER_NAME": "Idara Udo",
+          "TEAM_ABBREVIATION": "UTSA",
+          "pts": 11,
+          "date": "2026-12-10"
+        },
+        {
+          "PLAYER_NAME": "Idara Udo",
+          "TEAM_ABBREVIATION": "UTSA",
+          "pts": 11,
           "date": "2026-12-06"
         }
       ]
     }
   },
-  "NCSU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Zoe Brooks",
-        "TEAM_ABBREVIATION": "NCSU",
-        "pts": 25,
-        "date": "2026-12-02",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Zoe Brooks",
-          "TEAM_ABBREVIATION": "NCSU",
-          "pts": 25,
-          "date": "2026-12-02"
-        },
-        {
-          "PLAYER_NAME": "Zoe Brooks",
-          "TEAM_ABBREVIATION": "NCSU",
-          "pts": 17,
-          "date": "2026-11-28"
-        }
-      ]
-    }
-  },
-  "SEMO": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Dacarra Ward",
-        "TEAM_ABBREVIATION": "SEMO",
-        "pts": 10,
-        "date": "2026-11-29",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Dacarra Ward",
-          "TEAM_ABBREVIATION": "SEMO",
-          "pts": 10,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Karris Allen",
-          "TEAM_ABBREVIATION": "SEMO",
-          "pts": 11,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "UAA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Amber Kartchner",
-        "TEAM_ABBREVIATION": "UAA",
-        "pts": 11,
-        "date": "2026-11-21",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Amber Kartchner",
-          "TEAM_ABBREVIATION": "UAA",
-          "pts": 11,
-          "date": "2026-11-21"
-        }
-      ]
-    }
-  },
-  "RUTG": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Mia Pauldo",
-        "TEAM_ABBREVIATION": "RUTG",
-        "pts": 13,
-        "date": "2026-12-05",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Mia Pauldo",
-          "TEAM_ABBREVIATION": "RUTG",
-          "pts": 13,
-          "date": "2026-12-05"
-        }
-      ]
-    }
-  },
-  "CIN": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Marta Fernandez",
-        "TEAM_ABBREVIATION": "CIN",
-        "pts": 10,
-        "date": "2026-11-27",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Marta Fernandez",
-          "TEAM_ABBREVIATION": "CIN",
-          "pts": 10,
-          "date": "2026-11-27"
-        }
-      ]
-    }
-  },
-  "SDST": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Brooklyn Meyer",
-        "TEAM_ABBREVIATION": "SDST",
-        "pts": 16,
-        "date": "2026-11-28",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Brooklyn Meyer",
-          "TEAM_ABBREVIATION": "SDST",
-          "pts": 16,
-          "date": "2026-11-28"
-        },
-        {
-          "PLAYER_NAME": "Brooklyn Meyer",
-          "TEAM_ABBREVIATION": "SDST",
-          "pts": 18,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "ARIZ": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jasleen Green",
-        "TEAM_ABBREVIATION": "ARIZ",
-        "pts": 14,
-        "date": "2026-11-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jasleen Green",
-          "TEAM_ABBREVIATION": "ARIZ",
-          "pts": 14,
-          "date": "2026-11-23"
-        }
-      ]
-    }
-  },
-  "ILL": {
+  "UCLA": {
     "trending_up": {
-      "PLAYER_NAME": "Lety Vasconcelos",
-      "TEAM_ABBREVIATION": "ILL",
-      "id": "5175473",
-      "recent_games": 2,
+      "PLAYER_NAME": "Elina Aarnisalo",
+      "TEAM_ABBREVIATION": "UCLA",
+      "id": "5239704",
+      "recent_games": 1,
       "recent": {
-        "PPG": 6.0,
-        "APG": 0.5,
-        "RPG": 8.5,
-        "BPG": 0.5,
-        "FG_PCT": 42.9
+        "PPG": 12.0,
+        "APG": 7.0,
+        "RPG": 6.0,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
       },
       "avg": {
-        "PPG": 3.8,
-        "APG": 0.3,
-        "RPG": 5.2,
+        "PPG": 10.4,
+        "APG": 3.8,
+        "RPG": 3.0,
         "BPG": 0.2,
-        "FG_PCT": 40.7
+        "FG_PCT": 53.3
       },
       "delta": {
-        "PPG": 2.2,
-        "APG": 0.2,
-        "RPG": 3.3,
-        "BPG": 0.3,
-        "FG_PCT": 2.2
+        "PPG": 1.6,
+        "APG": 3.2,
+        "RPG": 3.0,
+        "BPG": -0.2,
+        "FG_PCT": -3.3
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Manuella Alves",
-      "TEAM_ABBREVIATION": "ILL",
-      "id": "5311537",
-      "recent_games": 2,
+      "PLAYER_NAME": "KK Bransford",
+      "TEAM_ABBREVIATION": "UCLA",
+      "id": "4565508",
+      "recent_games": 1,
       "recent": {
-        "PPG": 4.0,
-        "APG": 0.0,
-        "RPG": 3.0,
-        "BPG": 1.5,
-        "FG_PCT": 28.6
+        "PPG": 9.0,
+        "APG": 1.0,
+        "RPG": 5.0,
+        "BPG": 0.0,
+        "FG_PCT": 22.2
       },
       "avg": {
-        "PPG": 3.7,
-        "APG": 0.0,
-        "RPG": 3.3,
-        "BPG": 1.7,
-        "FG_PCT": 42.1
+        "PPG": 12.6,
+        "APG": 3.0,
+        "RPG": 5.0,
+        "BPG": 0.6,
+        "FG_PCT": 42.5
       },
       "delta": {
-        "PPG": 0.3,
-        "APG": 0.0,
-        "RPG": -0.3,
-        "BPG": -0.2,
-        "FG_PCT": -13.5
+        "PPG": -3.6,
+        "APG": -2.0,
+        "RPG": 0.0,
+        "BPG": -0.6,
+        "FG_PCT": -20.3
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Gretchen Dolan",
-        "TEAM_ABBREVIATION": "ILL",
-        "pts": 20,
-        "date": "2026-12-07",
-        "streak": 2
+        "PLAYER_NAME": "Sienna Betts",
+        "TEAM_ABBREVIATION": "UCLA",
+        "pts": 22,
+        "date": "2026-12-06",
+        "streak": 3
       },
       "history": [
         {
-          "PLAYER_NAME": "Gretchen Dolan",
-          "TEAM_ABBREVIATION": "ILL",
-          "pts": 20,
-          "date": "2026-12-07"
+          "PLAYER_NAME": "Sienna Betts",
+          "TEAM_ABBREVIATION": "UCLA",
+          "pts": 22,
+          "date": "2026-12-06"
         },
         {
-          "PLAYER_NAME": "Gretchen Dolan",
-          "TEAM_ABBREVIATION": "ILL",
-          "pts": 17,
-          "date": "2026-12-05"
-        },
-        {
-          "PLAYER_NAME": "Berry Wallace",
-          "TEAM_ABBREVIATION": "ILL",
-          "pts": 24,
+          "PLAYER_NAME": "Sienna Betts",
+          "TEAM_ABBREVIATION": "UCLA",
+          "pts": 18,
           "date": "2026-11-29"
         },
         {
-          "PLAYER_NAME": "Berry Wallace",
-          "TEAM_ABBREVIATION": "ILL",
-          "pts": 16,
+          "PLAYER_NAME": "Sienna Betts",
+          "TEAM_ABBREVIATION": "UCLA",
+          "pts": 12,
+          "date": "2026-11-24"
+        },
+        {
+          "PLAYER_NAME": "KK Bransford",
+          "TEAM_ABBREVIATION": "UCLA",
+          "pts": 25,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Timea Gardiner",
+          "TEAM_ABBREVIATION": "UCLA",
+          "pts": 29,
+          "date": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "AKR": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kam'Ren Rhodes",
+        "TEAM_ABBREVIATION": "AKR",
+        "pts": 9,
+        "date": "2026-12-02",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kam'Ren Rhodes",
+          "TEAM_ABBREVIATION": "AKR",
+          "pts": 9,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Kailee Bransford",
+          "TEAM_ABBREVIATION": "AKR",
+          "pts": 9,
           "date": "2026-11-27"
         },
         {
-          "PLAYER_NAME": "Berry Wallace",
-          "TEAM_ABBREVIATION": "ILL",
-          "pts": 22,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Berry Wallace",
-          "TEAM_ABBREVIATION": "ILL",
-          "pts": 20,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "FLA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kiyomi McMiller",
-        "TEAM_ABBREVIATION": "FLA",
-        "pts": 18,
-        "date": "2026-11-24",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kiyomi McMiller",
-          "TEAM_ABBREVIATION": "FLA",
-          "pts": 18,
-          "date": "2026-11-24"
-        }
-      ]
-    }
-  },
-  "FGCU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Sinai Douglas",
-        "TEAM_ABBREVIATION": "FGCU",
-        "pts": 17,
-        "date": "2026-11-17",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Sinai Douglas",
-          "TEAM_ABBREVIATION": "FGCU",
-          "pts": 17,
+          "PLAYER_NAME": "Jessie Joaquim",
+          "TEAM_ABBREVIATION": "AKR",
+          "pts": 14,
           "date": "2026-11-17"
         }
       ]
     }
   },
-  "SEA": {
+  "PROV": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Alanna Neale",
-        "TEAM_ABBREVIATION": "SEA",
-        "pts": 15,
-        "date": "2026-11-22",
+        "PLAYER_NAME": "J'Adore Young",
+        "TEAM_ABBREVIATION": "PROV",
+        "pts": 13,
+        "date": "2026-11-21",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Alanna Neale",
-          "TEAM_ABBREVIATION": "SEA",
-          "pts": 15,
-          "date": "2026-11-22"
+          "PLAYER_NAME": "J'Adore Young",
+          "TEAM_ABBREVIATION": "PROV",
+          "pts": 13,
+          "date": "2026-11-21"
         }
       ]
     }
   },
-  "SELA": {
+  "MIA": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Aliyah Collins",
-        "TEAM_ABBREVIATION": "SELA",
-        "pts": 16,
-        "date": "2026-11-25",
+        "PLAYER_NAME": "Gal Raviv",
+        "TEAM_ABBREVIATION": "MIA",
+        "pts": 25,
+        "date": "2026-11-23",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Aliyah Collins",
-          "TEAM_ABBREVIATION": "SELA",
-          "pts": 16,
-          "date": "2026-11-25"
-        }
-      ]
-    }
-  },
-  "LR": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Neso Anisiobi",
-        "TEAM_ABBREVIATION": "LR",
-        "pts": 16,
-        "date": "2026-11-20",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Neso Anisiobi",
-          "TEAM_ABBREVIATION": "LR",
-          "pts": 16,
-          "date": "2026-11-20"
+          "PLAYER_NAME": "Gal Raviv",
+          "TEAM_ABBREVIATION": "MIA",
+          "pts": 25,
+          "date": "2026-11-23"
         }
       ]
     }
@@ -1144,32 +1804,11 @@
       ]
     }
   },
-  "UVA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kymora Johnson",
-        "TEAM_ABBREVIATION": "UVA",
-        "pts": 20,
-        "date": "2026-11-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kymora Johnson",
-          "TEAM_ABBREVIATION": "UVA",
-          "pts": 20,
-          "date": "2026-11-23"
-        }
-      ]
-    }
-  },
-  "TEX": {
+  "LOU": {
     "trending_up": {
-      "PLAYER_NAME": "Lizzy Spaight",
-      "TEAM_ABBREVIATION": "TEX",
-      "id": "5455528",
+      "PLAYER_NAME": "Amiya Joyner",
+      "TEAM_ABBREVIATION": "LOU",
+      "id": "4565525",
       "recent_games": 2,
       "recent": {
         "PPG": 1.0,
@@ -1179,24 +1818,187 @@
         "FG_PCT": 100.0
       },
       "avg": {
-        "PPG": 2.6,
-        "APG": 1.6,
-        "RPG": 1.1,
-        "BPG": 0.3,
-        "FG_PCT": 45.5
+        "PPG": 4.8,
+        "APG": 0.9,
+        "RPG": 5.9,
+        "BPG": 0.4,
+        "FG_PCT": 46.4
       },
       "delta": {
-        "PPG": -1.6,
-        "APG": -1.6,
-        "RPG": -0.1,
-        "BPG": -0.3,
-        "FG_PCT": 54.5
+        "PPG": -3.8,
+        "APG": -0.9,
+        "RPG": -4.9,
+        "BPG": -0.4,
+        "FG_PCT": 53.6
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Lovisa Asbrink Hose",
-      "TEAM_ABBREVIATION": "TEX",
-      "id": "5240913",
+      "PLAYER_NAME": "Ayse Melek Demirer",
+      "TEAM_ABBREVIATION": "LOU",
+      "id": "5456856",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.5,
+        "APG": 0.5,
+        "RPG": 0.0,
+        "BPG": 0.5,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 2.0,
+        "APG": 0.2,
+        "RPG": 0.9,
+        "BPG": 0.1,
+        "FG_PCT": 63.6
+      },
+      "delta": {
+        "PPG": -1.5,
+        "APG": 0.3,
+        "RPG": -0.9,
+        "BPG": 0.4,
+        "FG_PCT": -63.6
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Zamareya Jones",
+        "TEAM_ABBREVIATION": "LOU",
+        "pts": 26,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Zamareya Jones",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 26,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Mackenly Randolph",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 20,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Tajianna Roberts",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 16,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Imari Berry",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 16,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Carys Baker",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 20,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Carys Baker",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 24,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Elif Istanbulluoglu",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 19,
+          "date": "2026-11-21"
+        },
+        {
+          "PLAYER_NAME": "Imari Berry",
+          "TEAM_ABBREVIATION": "LOU",
+          "pts": 20,
+          "date": "2026-11-17"
+        }
+      ]
+    }
+  },
+  "FOR": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Ugne Sirtautaite",
+        "TEAM_ABBREVIATION": "FOR",
+        "pts": 11,
+        "date": "2026-11-19",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Ugne Sirtautaite",
+          "TEAM_ABBREVIATION": "FOR",
+          "pts": 11,
+          "date": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "SOU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Taniya Lawson",
+        "TEAM_ABBREVIATION": "SOU",
+        "pts": 6,
+        "date": "2026-12-10",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Taniya Lawson",
+          "TEAM_ABBREVIATION": "SOU",
+          "pts": 6,
+          "date": "2026-12-10"
+        },
+        {
+          "PLAYER_NAME": "Zaria Hurston",
+          "TEAM_ABBREVIATION": "SOU",
+          "pts": 12,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "OU": {
+    "trending_up": {
+      "PLAYER_NAME": "LeeLee Bell",
+      "TEAM_ABBREVIATION": "OU",
+      "id": "5455263",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 17.0,
+        "APG": 1.0,
+        "RPG": 5.5,
+        "BPG": 4.0,
+        "FG_PCT": 53.6
+      },
+      "avg": {
+        "PPG": 14.0,
+        "APG": 1.7,
+        "RPG": 7.4,
+        "BPG": 1.9,
+        "FG_PCT": 51.3
+      },
+      "delta": {
+        "PPG": 3.0,
+        "APG": -0.7,
+        "RPG": -1.9,
+        "BPG": 2.1,
+        "FG_PCT": 2.3
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Keziah Lofton",
+      "TEAM_ABBREVIATION": "OU",
+      "id": "5311588",
       "recent_games": 2,
       "recent": {
         "PPG": 0.0,
@@ -1206,91 +2008,263 @@
         "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 0.9,
+        "PPG": 0.7,
         "APG": 0.0,
-        "RPG": 0.4,
-        "BPG": 0.1,
+        "RPG": 0.1,
+        "BPG": 0.0,
         "FG_PCT": 100.0
       },
       "delta": {
-        "PPG": -0.9,
+        "PPG": -0.7,
         "APG": 0.0,
-        "RPG": -0.4,
-        "BPG": -0.1,
+        "RPG": -0.1,
+        "BPG": 0.0,
         "FG_PCT": -100.0
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Madison Booker",
-        "TEAM_ABBREVIATION": "TEX",
-        "pts": 21,
-        "date": "2026-12-06",
+        "PLAYER_NAME": "LeeLee Bell",
+        "TEAM_ABBREVIATION": "OU",
+        "pts": 19,
+        "date": "2026-12-09",
         "streak": 2
       },
       "history": [
         {
-          "PLAYER_NAME": "Madison Booker",
-          "TEAM_ABBREVIATION": "TEX",
-          "pts": 21,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Madison Booker",
-          "TEAM_ABBREVIATION": "TEX",
-          "pts": 32,
-          "date": "2026-12-02"
-        },
-        {
-          "PLAYER_NAME": "Breya Cunningham",
-          "TEAM_ABBREVIATION": "TEX",
+          "PLAYER_NAME": "LeeLee Bell",
+          "TEAM_ABBREVIATION": "OU",
           "pts": 19,
-          "date": "2026-11-29"
+          "date": "2026-12-09"
         },
         {
-          "PLAYER_NAME": "Jayda Clark",
-          "TEAM_ABBREVIATION": "TEX",
-          "pts": 19,
-          "date": "2026-11-25"
+          "PLAYER_NAME": "LeeLee Bell",
+          "TEAM_ABBREVIATION": "OU",
+          "pts": 15,
+          "date": "2026-12-05"
         },
         {
-          "PLAYER_NAME": "Breya Cunningham",
-          "TEAM_ABBREVIATION": "TEX",
-          "pts": 24,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Jayda Clark",
-          "TEAM_ABBREVIATION": "TEX",
-          "pts": 23,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Brihanna Crittendon",
-          "TEAM_ABBREVIATION": "TEX",
+          "PLAYER_NAME": "Aaliyah Chavez",
+          "TEAM_ABBREVIATION": "OU",
           "pts": 16,
-          "date": "2026-11-14"
+          "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Aaliyah Chavez",
+          "TEAM_ABBREVIATION": "OU",
+          "pts": 18,
+          "date": "2026-11-24"
+        },
+        {
+          "PLAYER_NAME": "Aaliyah Chavez",
+          "TEAM_ABBREVIATION": "OU",
+          "pts": 16,
+          "date": "2026-11-23"
+        },
+        {
+          "PLAYER_NAME": "Aaliyah Chavez",
+          "TEAM_ABBREVIATION": "OU",
+          "pts": 22,
+          "date": "2026-11-19"
+        },
+        {
+          "PLAYER_NAME": "Brooklyn Stewart",
+          "TEAM_ABBREVIATION": "OU",
+          "pts": 21,
+          "date": "2026-11-17"
         }
       ]
     }
   },
-  "TXSO": {
-    "trending_up": {},
-    "trending_down": {},
+  "MINN": {
+    "trending_up": {
+      "PLAYER_NAME": "Grace Grocholski",
+      "TEAM_ABBREVIATION": "MINN",
+      "id": "5175701",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 8.5,
+        "APG": 6.5,
+        "RPG": 8.0,
+        "BPG": 0.5,
+        "FG_PCT": 50.0
+      },
+      "avg": {
+        "PPG": 5.9,
+        "APG": 4.0,
+        "RPG": 6.6,
+        "BPG": 0.6,
+        "FG_PCT": 27.8
+      },
+      "delta": {
+        "PPG": 2.6,
+        "APG": 2.5,
+        "RPG": 1.4,
+        "BPG": -0.1,
+        "FG_PCT": 22.2
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Brynn Senden",
+      "TEAM_ABBREVIATION": "MINN",
+      "id": "5175699",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 0.4,
+        "APG": 0.0,
+        "RPG": 0.4,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": -0.4,
+        "APG": 0.0,
+        "RPG": -0.4,
+        "BPG": 0.0,
+        "FG_PCT": -50.0
+      }
+    },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "DeAvion Wilson",
-        "TEAM_ABBREVIATION": "TXSO",
-        "pts": 12,
-        "date": "2026-11-17",
+        "PLAYER_NAME": "Gracie Merkle",
+        "TEAM_ABBREVIATION": "MINN",
+        "pts": 17,
+        "date": "2026-12-09",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "DeAvion Wilson",
-          "TEAM_ABBREVIATION": "TXSO",
-          "pts": 12,
-          "date": "2026-11-17"
+          "PLAYER_NAME": "Gracie Merkle",
+          "TEAM_ABBREVIATION": "MINN",
+          "pts": 17,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Natalie Kussow",
+          "TEAM_ABBREVIATION": "MINN",
+          "pts": 24,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Natalie Kussow",
+          "TEAM_ABBREVIATION": "MINN",
+          "pts": 21,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Natalie Kussow",
+          "TEAM_ABBREVIATION": "MINN",
+          "pts": 22,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Mara Braun",
+          "TEAM_ABBREVIATION": "MINN",
+          "pts": 20,
+          "date": "2026-11-26"
+        },
+        {
+          "PLAYER_NAME": "Tayla Thomas",
+          "TEAM_ABBREVIATION": "MINN",
+          "pts": 15,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Natalie Kussow",
+          "TEAM_ABBREVIATION": "MINN",
+          "pts": 20,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "FDU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Reese Downey",
+        "TEAM_ABBREVIATION": "FDU",
+        "pts": 10,
+        "date": "2026-11-19",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Reese Downey",
+          "TEAM_ABBREVIATION": "FDU",
+          "pts": 10,
+          "date": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "MSST": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Madison Francis",
+        "TEAM_ABBREVIATION": "MSST",
+        "pts": 26,
+        "date": "2026-11-28",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Madison Francis",
+          "TEAM_ABBREVIATION": "MSST",
+          "pts": 26,
+          "date": "2026-11-28"
+        }
+      ]
+    }
+  },
+  "GB": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "McKenna Johnson",
+        "TEAM_ABBREVIATION": "GB",
+        "pts": 16,
+        "date": "2026-11-18",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "McKenna Johnson",
+          "TEAM_ABBREVIATION": "GB",
+          "pts": 16,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "VCU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Nicole Torresani",
+        "TEAM_ABBREVIATION": "VCU",
+        "pts": 15,
+        "date": "2026-11-28",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Nicole Torresani",
+          "TEAM_ABBREVIATION": "VCU",
+          "pts": 15,
+          "date": "2026-11-28"
         }
       ]
     }
@@ -1316,82 +2290,535 @@
       ]
     }
   },
-  "GT": {
+  "KENT": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Jordan Ode",
-        "TEAM_ABBREVIATION": "GT",
-        "pts": 18,
+        "PLAYER_NAME": "Janae Tyler",
+        "TEAM_ABBREVIATION": "KENT",
+        "pts": 8,
+        "date": "2026-12-07",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Janae Tyler",
+          "TEAM_ABBREVIATION": "KENT",
+          "pts": 8,
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "CIN": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Marta Fernandez",
+        "TEAM_ABBREVIATION": "CIN",
+        "pts": 10,
         "date": "2026-11-27",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Jordan Ode",
-          "TEAM_ABBREVIATION": "GT",
-          "pts": 18,
+          "PLAYER_NAME": "Marta Fernandez",
+          "TEAM_ABBREVIATION": "CIN",
+          "pts": 10,
           "date": "2026-11-27"
         }
       ]
     }
   },
-  "WVU": {
+  "USU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Sami Mancini",
+        "TEAM_ABBREVIATION": "USU",
+        "pts": 14,
+        "date": "2026-11-22",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Sami Mancini",
+          "TEAM_ABBREVIATION": "USU",
+          "pts": 14,
+          "date": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "TXSO": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Dejah Morris",
+        "TEAM_ABBREVIATION": "TXSO",
+        "pts": 15,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Dejah Morris",
+          "TEAM_ABBREVIATION": "TXSO",
+          "pts": 15,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "DeAvion Wilson",
+          "TEAM_ABBREVIATION": "TXSO",
+          "pts": 12,
+          "date": "2026-11-17"
+        }
+      ]
+    }
+  },
+  "FLA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kiyomi McMiller",
+        "TEAM_ABBREVIATION": "FLA",
+        "pts": 18,
+        "date": "2026-11-24",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kiyomi McMiller",
+          "TEAM_ABBREVIATION": "FLA",
+          "pts": 18,
+          "date": "2026-11-24"
+        }
+      ]
+    }
+  },
+  "UTA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jalyn Brown",
+        "TEAM_ABBREVIATION": "UTA",
+        "pts": 17,
+        "date": "2026-11-18",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jalyn Brown",
+          "TEAM_ABBREVIATION": "UTA",
+          "pts": 17,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "GVSU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "MacKenzie Bisballe",
+        "TEAM_ABBREVIATION": "GVSU",
+        "pts": 23,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "MacKenzie Bisballe",
+          "TEAM_ABBREVIATION": "GVSU",
+          "pts": 23,
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  "SEMO": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Dacarra Ward",
+        "TEAM_ABBREVIATION": "SEMO",
+        "pts": 10,
+        "date": "2026-11-29",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Dacarra Ward",
+          "TEAM_ABBREVIATION": "SEMO",
+          "pts": 10,
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "NCSU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Zoe Brooks",
+        "TEAM_ABBREVIATION": "NCSU",
+        "pts": 25,
+        "date": "2026-12-02",
+        "streak": 2
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Zoe Brooks",
+          "TEAM_ABBREVIATION": "NCSU",
+          "pts": 25,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Zoe Brooks",
+          "TEAM_ABBREVIATION": "NCSU",
+          "pts": 17,
+          "date": "2026-11-28"
+        }
+      ]
+    }
+  },
+  "TENN": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kaylene Smikle",
+        "TEAM_ABBREVIATION": "TENN",
+        "pts": 27,
+        "date": "2026-11-22",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kaylene Smikle",
+          "TEAM_ABBREVIATION": "TENN",
+          "pts": 27,
+          "date": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "SYR": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Emely Rodriguez",
+        "TEAM_ABBREVIATION": "SYR",
+        "pts": 17,
+        "date": "2026-12-03",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Emely Rodriguez",
+          "TEAM_ABBREVIATION": "SYR",
+          "pts": 17,
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "USA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Terren Coffil",
+        "TEAM_ABBREVIATION": "USA",
+        "pts": 15,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Terren Coffil",
+          "TEAM_ABBREVIATION": "USA",
+          "pts": 15,
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "MEM": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Daejah Richmond",
+        "TEAM_ABBREVIATION": "MEM",
+        "pts": 12,
+        "date": "2026-12-03",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Daejah Richmond",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 12,
+          "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Tierney Kelsey",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 20,
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "FSU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Sole Williams",
+        "TEAM_ABBREVIATION": "FSU",
+        "pts": 14,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Sole Williams",
+          "TEAM_ABBREVIATION": "FSU",
+          "pts": 14,
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "STAN": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Hailee Swain",
+        "TEAM_ABBREVIATION": "STAN",
+        "pts": 12,
+        "date": "2026-11-20",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Hailee Swain",
+          "TEAM_ABBREVIATION": "STAN",
+          "pts": 12,
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  },
+  "UNA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Brynn Lusby",
+        "TEAM_ABBREVIATION": "UNA",
+        "pts": 13,
+        "date": "2026-11-18",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Brynn Lusby",
+          "TEAM_ABBREVIATION": "UNA",
+          "pts": 13,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "OSU": {
     "trending_up": {
-      "PLAYER_NAME": "Khyala Ngodu",
-      "TEAM_ABBREVIATION": "WVU",
-      "id": "5175812",
+      "PLAYER_NAME": "Adriana Diaz",
+      "TEAM_ABBREVIATION": "OSU",
+      "id": "5456403",
       "recent_games": 2,
       "recent": {
-        "PPG": 14.5,
-        "APG": 1.0,
-        "RPG": 13.5,
-        "BPG": 2.0,
-        "FG_PCT": 75.0
+        "PPG": 6.0,
+        "APG": 0.0,
+        "RPG": 1.5,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
       },
       "avg": {
-        "PPG": 8.7,
-        "APG": 1.5,
-        "RPG": 8.0,
-        "BPG": 1.7,
-        "FG_PCT": 63.9
+        "PPG": 8.0,
+        "APG": 0.8,
+        "RPG": 2.5,
+        "BPG": 0.0,
+        "FG_PCT": 53.3
       },
       "delta": {
-        "PPG": 5.8,
-        "APG": -0.5,
-        "RPG": 5.5,
-        "BPG": 0.3,
-        "FG_PCT": 11.1
+        "PPG": -2.0,
+        "APG": -0.8,
+        "RPG": -1.0,
+        "BPG": 0.0,
+        "FG_PCT": 46.7
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Alexis Bordas",
-      "TEAM_ABBREVIATION": "WVU",
-      "id": "5311508",
+      "PLAYER_NAME": "Atlee Vanesko",
+      "TEAM_ABBREVIATION": "OSU",
+      "id": "5456402",
       "recent_games": 2,
       "recent": {
-        "PPG": 1.5,
+        "PPG": 0.0,
         "APG": 0.0,
-        "RPG": 1.0,
+        "RPG": 0.5,
         "BPG": 0.0,
-        "FG_PCT": 20.0
+        "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 4.3,
-        "APG": 0.5,
-        "RPG": 1.5,
-        "BPG": 0.0,
-        "FG_PCT": 45.0
+        "PPG": 4.7,
+        "APG": 0.3,
+        "RPG": 0.8,
+        "BPG": 0.5,
+        "FG_PCT": 57.1
       },
       "delta": {
-        "PPG": -2.8,
-        "APG": -0.5,
-        "RPG": -0.5,
-        "BPG": 0.0,
-        "FG_PCT": -25.0
+        "PPG": -4.7,
+        "APG": -0.3,
+        "RPG": -0.3,
+        "BPG": -0.5,
+        "FG_PCT": -57.1
       }
     },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jaloni Cambridge",
+        "TEAM_ABBREVIATION": "OSU",
+        "pts": 30,
+        "date": "2026-12-09",
+        "streak": 6
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jaloni Cambridge",
+          "TEAM_ABBREVIATION": "OSU",
+          "pts": 30,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Jaloni Cambridge",
+          "TEAM_ABBREVIATION": "OSU",
+          "pts": 15,
+          "date": "2026-12-05"
+        },
+        {
+          "PLAYER_NAME": "Jaloni Cambridge",
+          "TEAM_ABBREVIATION": "OSU",
+          "pts": 24,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Jaloni Cambridge",
+          "TEAM_ABBREVIATION": "OSU",
+          "pts": 26,
+          "date": "2026-11-28"
+        },
+        {
+          "PLAYER_NAME": "Jaloni Cambridge",
+          "TEAM_ABBREVIATION": "OSU",
+          "pts": 27,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Jaloni Cambridge",
+          "TEAM_ABBREVIATION": "OSU",
+          "pts": 27,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "CP": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Maddy Tauro",
+        "TEAM_ABBREVIATION": "CP",
+        "pts": 15,
+        "date": "2026-11-22",
+        "streak": 2
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Maddy Tauro",
+          "TEAM_ABBREVIATION": "CP",
+          "pts": 15,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Maddy Tauro",
+          "TEAM_ABBREVIATION": "CP",
+          "pts": 7,
+          "date": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "TROY": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Aniya Hubbard",
+        "TEAM_ABBREVIATION": "TROY",
+        "pts": 18,
+        "date": "2026-11-16",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Aniya Hubbard",
+          "TEAM_ABBREVIATION": "TROY",
+          "pts": 18,
+          "date": "2026-11-16"
+        }
+      ]
+    }
+  },
+  "UTAH": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Lena Girardi",
+        "TEAM_ABBREVIATION": "UTAH",
+        "pts": 30,
+        "date": "2026-11-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Lena Girardi",
+          "TEAM_ABBREVIATION": "UTAH",
+          "pts": 30,
+          "date": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "WVU": {
+    "trending_up": {},
+    "trending_down": {},
     "top_scorer_streak": {
       "current": {
         "PLAYER_NAME": "Zahirah Walton",
@@ -1440,27 +2867,6 @@
       ]
     }
   },
-  "ORE": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Ari Long",
-        "TEAM_ABBREVIATION": "ORE",
-        "pts": 25,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Ari Long",
-          "TEAM_ABBREVIATION": "ORE",
-          "pts": 25,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
   "MRSH": {
     "trending_up": {},
     "trending_down": {},
@@ -1478,320 +2884,85 @@
           "TEAM_ABBREVIATION": "MRSH",
           "pts": 15,
           "date": "2026-11-20"
-        },
-        {
-          "PLAYER_NAME": "Maddie Moody",
-          "TEAM_ABBREVIATION": "MRSH",
-          "pts": 13,
-          "date": "2026-11-15"
         }
       ]
     }
   },
-  "UNLV": {
+  "ME": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Trystan James",
-        "TEAM_ABBREVIATION": "UNLV",
-        "pts": 17,
-        "date": "2026-12-02",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Trystan James",
-          "TEAM_ABBREVIATION": "UNLV",
-          "pts": 17,
-          "date": "2026-12-02"
-        }
-      ]
-    }
-  },
-  "MISS": {
-    "trending_up": {
-      "PLAYER_NAME": "Knisha Godfrey",
-      "TEAM_ABBREVIATION": "MISS",
-      "id": "4711685",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 2.5,
-        "APG": 4.5,
-        "RPG": 3.0,
-        "BPG": 0.5,
-        "FG_PCT": 40.0
-      },
-      "avg": {
-        "PPG": 0.8,
-        "APG": 2.3,
-        "RPG": 1.8,
-        "BPG": 0.2,
-        "FG_PCT": 20.0
-      },
-      "delta": {
-        "PPG": 1.7,
-        "APG": 2.2,
-        "RPG": 1.2,
-        "BPG": 0.3,
-        "FG_PCT": 20.0
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Rachael Okokoh",
-      "TEAM_ABBREVIATION": "MISS",
-      "id": "5311700",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 2.5,
-        "APG": 0.0,
-        "RPG": 3.0,
-        "BPG": 0.5,
-        "FG_PCT": 50.0
-      },
-      "avg": {
-        "PPG": 3.8,
-        "APG": 0.3,
-        "RPG": 2.7,
-        "BPG": 0.8,
-        "FG_PCT": 58.8
-      },
-      "delta": {
-        "PPG": -1.3,
-        "APG": -0.3,
-        "RPG": 0.3,
-        "BPG": -0.3,
-        "FG_PCT": -8.8
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Talaysia Cooper",
-        "TEAM_ABBREVIATION": "MISS",
-        "pts": 34,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Talaysia Cooper",
-          "TEAM_ABBREVIATION": "MISS",
-          "pts": 34,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Jada Richard",
-          "TEAM_ABBREVIATION": "MISS",
-          "pts": 30,
-          "date": "2026-12-02"
-        },
-        {
-          "PLAYER_NAME": "Jada Richard",
-          "TEAM_ABBREVIATION": "MISS",
-          "pts": 20,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Jada Richard",
-          "TEAM_ABBREVIATION": "MISS",
-          "pts": 22,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Talaysia Cooper",
-          "TEAM_ABBREVIATION": "MISS",
-          "pts": 14,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Talaysia Cooper",
-          "TEAM_ABBREVIATION": "MISS",
-          "pts": 13,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "PSU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Enjulina Gonzalez",
-        "TEAM_ABBREVIATION": "PSU",
-        "pts": 21,
+        "PLAYER_NAME": "Maddie Fitzpatrick",
+        "TEAM_ABBREVIATION": "ME",
+        "pts": 9,
         "date": "2026-11-27",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Enjulina Gonzalez",
-          "TEAM_ABBREVIATION": "PSU",
-          "pts": 21,
+          "PLAYER_NAME": "Maddie Fitzpatrick",
+          "TEAM_ABBREVIATION": "ME",
+          "pts": 9,
           "date": "2026-11-27"
         }
       ]
     }
   },
-  "KC": {
+  "GWEB": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Avery Strickland Hurst",
-        "TEAM_ABBREVIATION": "KC",
-        "pts": 13,
+        "PLAYER_NAME": "Makayla Legette",
+        "TEAM_ABBREVIATION": "GWEB",
+        "pts": 8,
         "date": "2026-11-24",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Avery Strickland Hurst",
-          "TEAM_ABBREVIATION": "KC",
-          "pts": 13,
+          "PLAYER_NAME": "Makayla Legette",
+          "TEAM_ABBREVIATION": "GWEB",
+          "pts": 8,
           "date": "2026-11-24"
-        }
-      ]
-    }
-  },
-  "STMN": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Alyssa Sand",
-        "TEAM_ABBREVIATION": "STMN",
-        "pts": 16,
-        "date": "2026-12-02",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Alyssa Sand",
-          "TEAM_ABBREVIATION": "STMN",
-          "pts": 16,
-          "date": "2026-12-02"
-        }
-      ]
-    }
-  },
-  "ACU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Payton Hull",
-        "TEAM_ABBREVIATION": "ACU",
-        "pts": 14,
-        "date": "2026-11-15",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Payton Hull",
-          "TEAM_ABBREVIATION": "ACU",
-          "pts": 14,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "CREI": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Mya Moore",
-        "TEAM_ABBREVIATION": "CREI",
-        "pts": 12,
-        "date": "2026-11-22",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Mya Moore",
-          "TEAM_ABBREVIATION": "CREI",
-          "pts": 12,
-          "date": "2026-11-22"
-        }
-      ]
-    }
-  },
-  "BELL": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Savannah Rowland",
-        "TEAM_ABBREVIATION": "BELL",
-        "pts": 10,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Savannah Rowland",
-          "TEAM_ABBREVIATION": "BELL",
-          "pts": 10,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "CLEM": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Mia Moore",
-        "TEAM_ABBREVIATION": "CLEM",
-        "pts": 13,
-        "date": "2026-12-03",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Mia Moore",
-          "TEAM_ABBREVIATION": "CLEM",
-          "pts": 13,
-          "date": "2026-12-03"
         }
       ]
     }
   },
   "IOWA": {
     "trending_up": {
-      "PLAYER_NAME": "Jocelyn Faison",
+      "PLAYER_NAME": "Taylor Stremlow",
       "TEAM_ABBREVIATION": "IOWA",
-      "id": "5311701",
-      "recent_games": 1,
+      "id": "5240174",
+      "recent_games": 2,
       "recent": {
-        "PPG": 8.0,
-        "APG": 1.0,
-        "RPG": 5.0,
-        "BPG": 3.0,
-        "FG_PCT": 80.0
+        "PPG": 10.5,
+        "APG": 4.0,
+        "RPG": 1.5,
+        "BPG": 0.0,
+        "FG_PCT": 64.3
       },
       "avg": {
-        "PPG": 5.2,
-        "APG": 1.8,
-        "RPG": 3.2,
-        "BPG": 1.0,
-        "FG_PCT": 56.5
+        "PPG": 8.0,
+        "APG": 4.7,
+        "RPG": 2.3,
+        "BPG": 0.0,
+        "FG_PCT": 48.6
       },
       "delta": {
-        "PPG": 2.8,
-        "APG": -0.8,
-        "RPG": 1.8,
-        "BPG": 2.0,
-        "FG_PCT": 23.5
+        "PPG": 2.5,
+        "APG": -0.7,
+        "RPG": -0.8,
+        "BPG": 0.0,
+        "FG_PCT": 15.7
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Layla Hays",
+      "PLAYER_NAME": "Bria Medina",
       "TEAM_ABBREVIATION": "IOWA",
-      "id": "5311545",
-      "recent_games": 1,
+      "id": "5203033",
+      "recent_games": 2,
       "recent": {
         "PPG": 0.0,
         "APG": 0.0,
@@ -1800,29 +2971,35 @@
         "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 2.2,
-        "APG": 0.0,
-        "RPG": 1.5,
-        "BPG": 0.2,
-        "FG_PCT": 83.3
+        "PPG": 0.8,
+        "APG": 0.2,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
       },
       "delta": {
-        "PPG": -2.2,
-        "APG": 0.0,
-        "RPG": -1.5,
-        "BPG": -0.2,
-        "FG_PCT": -83.3
+        "PPG": -0.8,
+        "APG": -0.2,
+        "RPG": -0.5,
+        "BPG": 0.0,
+        "FG_PCT": -50.0
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Dani Carnegie",
+        "PLAYER_NAME": "Ava Heiden",
         "TEAM_ABBREVIATION": "IOWA",
-        "pts": 15,
-        "date": "2026-12-05",
+        "pts": 17,
+        "date": "2026-12-09",
         "streak": 1
       },
       "history": [
+        {
+          "PLAYER_NAME": "Ava Heiden",
+          "TEAM_ABBREVIATION": "IOWA",
+          "pts": 17,
+          "date": "2026-12-09"
+        },
         {
           "PLAYER_NAME": "Dani Carnegie",
           "TEAM_ABBREVIATION": "IOWA",
@@ -1852,122 +3029,438 @@
           "TEAM_ABBREVIATION": "IOWA",
           "pts": 15,
           "date": "2026-11-19"
-        },
-        {
-          "PLAYER_NAME": "Chazadi Wright",
-          "TEAM_ABBREVIATION": "IOWA",
-          "pts": 16,
-          "date": "2026-11-15"
         }
       ]
     }
   },
-  "LEH": {
+  "HALL": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Ryann Jennings",
-        "TEAM_ABBREVIATION": "LEH",
-        "pts": 19,
+        "PLAYER_NAME": "Savannah Catalon",
+        "TEAM_ABBREVIATION": "HALL",
+        "pts": 18,
+        "date": "2026-11-28",
+        "streak": 2
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Savannah Catalon",
+          "TEAM_ABBREVIATION": "HALL",
+          "pts": 18,
+          "date": "2026-11-28"
+        },
+        {
+          "PLAYER_NAME": "Savannah Catalon",
+          "TEAM_ABBREVIATION": "HALL",
+          "pts": 14,
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  },
+  "OMA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Halle Dolliver",
+        "TEAM_ABBREVIATION": "OMA",
+        "pts": 13,
+        "date": "2026-12-01",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Halle Dolliver",
+          "TEAM_ABBREVIATION": "OMA",
+          "pts": 13,
+          "date": "2026-12-01"
+        }
+      ]
+    }
+  },
+  "PENN": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Mataya Gayle",
+        "TEAM_ABBREVIATION": "PENN",
+        "pts": 21,
+        "date": "2026-11-29",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Mataya Gayle",
+          "TEAM_ABBREVIATION": "PENN",
+          "pts": 21,
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "BRWN": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Aima Ofunrein",
+        "TEAM_ABBREVIATION": "BRWN",
+        "pts": 18,
+        "date": "2026-11-29",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Aima Ofunrein",
+          "TEAM_ABBREVIATION": "BRWN",
+          "pts": 18,
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "CHST": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kyara Champagne",
+        "TEAM_ABBREVIATION": "CHST",
+        "pts": 7,
         "date": "2026-12-07",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Ryann Jennings",
-          "TEAM_ABBREVIATION": "LEH",
-          "pts": 19,
+          "PLAYER_NAME": "Kyara Champagne",
+          "TEAM_ABBREVIATION": "CHST",
+          "pts": 7,
           "date": "2026-12-07"
         }
       ]
     }
   },
-  "KSU": {
-    "trending_up": {},
-    "trending_down": {},
+  "WASH": {
+    "trending_up": {
+      "PLAYER_NAME": "Kaelyn Carroll",
+      "TEAM_ABBREVIATION": "WASH",
+      "id": "5311619",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 1.5,
+        "APG": 0.0,
+        "RPG": 0.5,
+        "BPG": 1.0,
+        "FG_PCT": 16.7
+      },
+      "avg": {
+        "PPG": 0.4,
+        "APG": 0.0,
+        "RPG": 0.1,
+        "BPG": 0.3,
+        "FG_PCT": 16.7
+      },
+      "delta": {
+        "PPG": 1.1,
+        "APG": 0.0,
+        "RPG": 0.4,
+        "BPG": 0.7,
+        "FG_PCT": 0.0
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Daniella McLean",
+      "TEAM_ABBREVIATION": "WASH",
+      "id": "5311755",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.5,
+        "APG": 0.0,
+        "RPG": 1.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 0.7,
+        "APG": 0.1,
+        "RPG": 0.9,
+        "BPG": 0.1,
+        "FG_PCT": 66.7
+      },
+      "delta": {
+        "PPG": -0.2,
+        "APG": -0.1,
+        "RPG": 0.1,
+        "BPG": -0.1,
+        "FG_PCT": -66.7
+      }
+    },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Nastja Claessens",
-        "TEAM_ABBREVIATION": "KSU",
-        "pts": 20,
-        "date": "2026-11-14",
+        "PLAYER_NAME": "Avery Howell",
+        "TEAM_ABBREVIATION": "WASH",
+        "pts": 18,
+        "date": "2026-12-10",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Nastja Claessens",
-          "TEAM_ABBREVIATION": "KSU",
-          "pts": 20,
-          "date": "2026-11-14"
+          "PLAYER_NAME": "Avery Howell",
+          "TEAM_ABBREVIATION": "WASH",
+          "pts": 18,
+          "date": "2026-12-10"
+        },
+        {
+          "PLAYER_NAME": "Sayvia Sellers",
+          "TEAM_ABBREVIATION": "WASH",
+          "pts": 28,
+          "date": "2026-12-05"
+        },
+        {
+          "PLAYER_NAME": "Avery Howell",
+          "TEAM_ABBREVIATION": "WASH",
+          "pts": 26,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Sayvia Sellers",
+          "TEAM_ABBREVIATION": "WASH",
+          "pts": 16,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Tilda Trygger",
+          "TEAM_ABBREVIATION": "WASH",
+          "pts": 18,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Brynn McGaughy",
+          "TEAM_ABBREVIATION": "WASH",
+          "pts": 21,
+          "date": "2026-11-20"
+        },
+        {
+          "PLAYER_NAME": "Avery Howell",
+          "TEAM_ABBREVIATION": "WASH",
+          "pts": 22,
+          "date": "2026-11-17"
+        }
+      ]
+    }
+  },
+  "NIA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jalyn Moore",
+        "TEAM_ABBREVIATION": "NIA",
+        "pts": 8,
+        "date": "2026-11-18",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jalyn Moore",
+          "TEAM_ABBREVIATION": "NIA",
+          "pts": 8,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "SJU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Ny'Ceara Pryor",
+        "TEAM_ABBREVIATION": "SJU",
+        "pts": 16,
+        "date": "2026-11-24",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Ny'Ceara Pryor",
+          "TEAM_ABBREVIATION": "SJU",
+          "pts": 16,
+          "date": "2026-11-24"
+        },
+        {
+          "PLAYER_NAME": "Brooke Moore",
+          "TEAM_ABBREVIATION": "SJU",
+          "pts": 19,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "NAU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Madison Watts",
+        "TEAM_ABBREVIATION": "NAU",
+        "pts": 10,
+        "date": "2026-11-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Madison Watts",
+          "TEAM_ABBREVIATION": "NAU",
+          "pts": 10,
+          "date": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "NWST": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Becca Milon",
+        "TEAM_ABBREVIATION": "NWST",
+        "pts": 6,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Becca Milon",
+          "TEAM_ABBREVIATION": "NWST",
+          "pts": 6,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Chloe Donnell",
+          "TEAM_ABBREVIATION": "NWST",
+          "pts": 13,
+          "date": "2026-11-19"
+        }
+      ]
+    }
+  },
+  "BELL": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Savannah Rowland",
+        "TEAM_ABBREVIATION": "BELL",
+        "pts": 10,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Savannah Rowland",
+          "TEAM_ABBREVIATION": "BELL",
+          "pts": 10,
+          "date": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "ULM": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Nevaeh Scott",
+        "TEAM_ABBREVIATION": "ULM",
+        "pts": 9,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Nevaeh Scott",
+          "TEAM_ABBREVIATION": "ULM",
+          "pts": 9,
+          "date": "2026-12-06"
         }
       ]
     }
   },
   "MICH": {
     "trending_up": {
-      "PLAYER_NAME": "Syla Swords",
+      "PLAYER_NAME": "Ciara Byars",
       "TEAM_ABBREVIATION": "MICH",
-      "id": "5240185",
-      "recent_games": 2,
+      "id": "5311556",
+      "recent_games": 3,
       "recent": {
-        "PPG": 25.5,
-        "APG": 3.0,
-        "RPG": 6.0,
+        "PPG": 2.3,
+        "APG": 0.7,
+        "RPG": 1.0,
         "BPG": 0.0,
-        "FG_PCT": 55.9
+        "FG_PCT": 75.0
       },
       "avg": {
-        "PPG": 20.0,
-        "APG": 2.6,
-        "RPG": 6.0,
+        "PPG": 2.9,
+        "APG": 0.8,
+        "RPG": 1.5,
         "BPG": 0.0,
-        "FG_PCT": 54.8
+        "FG_PCT": 62.5
       },
       "delta": {
-        "PPG": 5.5,
-        "APG": 0.4,
-        "RPG": 0.0,
+        "PPG": -0.6,
+        "APG": -0.1,
+        "RPG": -0.5,
         "BPG": 0.0,
-        "FG_PCT": 1.1
+        "FG_PCT": 12.5
       }
     },
     "trending_down": {
       "PLAYER_NAME": "Fope Ayo",
       "TEAM_ABBREVIATION": "MICH",
       "id": "5455232",
-      "recent_games": 2,
+      "recent_games": 3,
       "recent": {
-        "PPG": 0.5,
-        "APG": 0.5,
-        "RPG": 1.5,
+        "PPG": 0.3,
+        "APG": 0.3,
+        "RPG": 1.0,
         "BPG": 0.0,
         "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 1.6,
-        "APG": 0.3,
-        "RPG": 1.7,
+        "PPG": 1.4,
+        "APG": 0.2,
+        "RPG": 1.5,
         "BPG": 0.4,
         "FG_PCT": 66.7
       },
       "delta": {
         "PPG": -1.1,
-        "APG": 0.2,
-        "RPG": -0.2,
+        "APG": 0.1,
+        "RPG": -0.5,
         "BPG": -0.4,
         "FG_PCT": -66.7
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Syla Swords",
+        "PLAYER_NAME": "Te'Yala Delfosse",
         "TEAM_ABBREVIATION": "MICH",
-        "pts": 36,
-        "date": "2026-12-07",
+        "pts": 19,
+        "date": "2026-12-11",
         "streak": 1
       },
       "history": [
+        {
+          "PLAYER_NAME": "Te'Yala Delfosse",
+          "TEAM_ABBREVIATION": "MICH",
+          "pts": 19,
+          "date": "2026-12-11"
+        },
         {
           "PLAYER_NAME": "Syla Swords",
           "TEAM_ABBREVIATION": "MICH",
@@ -2013,50 +3506,161 @@
       ]
     }
   },
-  "MSM": {
+  "LR": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Valentina Saric",
-        "TEAM_ABBREVIATION": "MSM",
-        "pts": 15,
-        "date": "2026-12-03",
+        "PLAYER_NAME": "Neso Anisiobi",
+        "TEAM_ABBREVIATION": "LR",
+        "pts": 16,
+        "date": "2026-11-20",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Valentina Saric",
-          "TEAM_ABBREVIATION": "MSM",
-          "pts": 15,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Jayla Koser",
-          "TEAM_ABBREVIATION": "MSM",
+          "PLAYER_NAME": "Neso Anisiobi",
+          "TEAM_ABBREVIATION": "LR",
           "pts": 16,
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  },
+  "WSU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Eleonora Villa",
+        "TEAM_ABBREVIATION": "WSU",
+        "pts": 17,
+        "date": "2026-11-17",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Eleonora Villa",
+          "TEAM_ABBREVIATION": "WSU",
+          "pts": 17,
           "date": "2026-11-17"
         }
       ]
     }
   },
-  "ORST": {
+  "UNI": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Jenna Villa",
-        "TEAM_ABBREVIATION": "ORST",
-        "pts": 17,
-        "date": "2026-11-25",
+        "PLAYER_NAME": "Mya Nicholson",
+        "TEAM_ABBREVIATION": "UNI",
+        "pts": 16,
+        "date": "2026-12-09",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Jenna Villa",
-          "TEAM_ABBREVIATION": "ORST",
-          "pts": 17,
-          "date": "2026-11-25"
+          "PLAYER_NAME": "Mya Nicholson",
+          "TEAM_ABBREVIATION": "UNI",
+          "pts": 16,
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  "ARIZ": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jasleen Green",
+        "TEAM_ABBREVIATION": "ARIZ",
+        "pts": 14,
+        "date": "2026-11-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jasleen Green",
+          "TEAM_ABBREVIATION": "ARIZ",
+          "pts": 14,
+          "date": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "SDST": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Brooklyn Meyer",
+        "TEAM_ABBREVIATION": "SDST",
+        "pts": 16,
+        "date": "2026-11-28",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Brooklyn Meyer",
+          "TEAM_ABBREVIATION": "SDST",
+          "pts": 16,
+          "date": "2026-11-28"
+        }
+      ]
+    }
+  },
+  "ISU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Tjaša Turnšek",
+        "TEAM_ABBREVIATION": "ISU",
+        "pts": 19,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Tjaša Turnšek",
+          "TEAM_ABBREVIATION": "ISU",
+          "pts": 19,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Arianna Jackson",
+          "TEAM_ABBREVIATION": "ISU",
+          "pts": 14,
+          "date": "2026-11-29"
+        }
+      ]
+    }
+  },
+  "BALL": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Grace Kingery",
+        "TEAM_ABBREVIATION": "BALL",
+        "pts": 24,
+        "date": "2026-12-01",
+        "streak": 2
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Grace Kingery",
+          "TEAM_ABBREVIATION": "BALL",
+          "pts": 24,
+          "date": "2026-12-01"
+        },
+        {
+          "PLAYER_NAME": "Grace Kingery",
+          "TEAM_ABBREVIATION": "BALL",
+          "pts": 12,
+          "date": "2026-11-18"
         }
       ]
     }
@@ -2088,2265 +3692,71 @@
       ]
     }
   },
-  "MSST": {
+  "MARQ": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Madison Francis",
-        "TEAM_ABBREVIATION": "MSST",
-        "pts": 26,
-        "date": "2026-11-28",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Madison Francis",
-          "TEAM_ABBREVIATION": "MSST",
-          "pts": 26,
-          "date": "2026-11-28"
-        }
-      ]
-    }
-  },
-  "USU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Sami Mancini",
-        "TEAM_ABBREVIATION": "USU",
-        "pts": 14,
-        "date": "2026-11-22",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Sami Mancini",
-          "TEAM_ABBREVIATION": "USU",
-          "pts": 14,
-          "date": "2026-11-22"
-        }
-      ]
-    }
-  },
-  "OKST": {
-    "trending_up": {
-      "PLAYER_NAME": "Ellie Brueggemann",
-      "TEAM_ABBREVIATION": "OKST",
-      "id": "5178392",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 9.0,
-        "APG": 2.0,
-        "RPG": 2.0,
-        "BPG": 0.0,
-        "FG_PCT": 80.0
-      },
-      "avg": {
-        "PPG": 4.8,
-        "APG": 1.0,
-        "RPG": 2.0,
-        "BPG": 0.0,
-        "FG_PCT": 47.8
-      },
-      "delta": {
-        "PPG": 4.2,
-        "APG": 1.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 32.2
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Zoe Canfield",
-      "TEAM_ABBREVIATION": "OKST",
-      "id": "5239465",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 0.5,
-        "APG": 0.2,
-        "RPG": 0.3,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "delta": {
-        "PPG": -0.5,
-        "APG": -0.2,
-        "RPG": -0.3,
-        "BPG": 0.0,
-        "FG_PCT": -100.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Yuting Deng",
-        "TEAM_ABBREVIATION": "OKST",
-        "pts": 19,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Yuting Deng",
-          "TEAM_ABBREVIATION": "OKST",
-          "pts": 19,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Stailee Heard",
-          "TEAM_ABBREVIATION": "OKST",
-          "pts": 19,
-          "date": "2026-11-27"
-        },
-        {
-          "PLAYER_NAME": "Liv McGill",
-          "TEAM_ABBREVIATION": "OKST",
-          "pts": 18,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Audi Crooks",
-          "TEAM_ABBREVIATION": "OKST",
-          "pts": 20,
-          "date": "2026-11-20"
-        },
-        {
-          "PLAYER_NAME": "Liv McGill",
-          "TEAM_ABBREVIATION": "OKST",
-          "pts": 30,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Liv McGill",
-          "TEAM_ABBREVIATION": "OKST",
-          "pts": 34,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "AAMU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Miracle Akpotayobo",
-        "TEAM_ABBREVIATION": "AAMU",
-        "pts": 10,
-        "date": "2026-11-29",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Miracle Akpotayobo",
-          "TEAM_ABBREVIATION": "AAMU",
-          "pts": 10,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Janessa Kelley",
-          "TEAM_ABBREVIATION": "AAMU",
-          "pts": 12,
-          "date": "2026-11-22"
-        }
-      ]
-    }
-  },
-  "COPP": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jayleen Jones",
-        "TEAM_ABBREVIATION": "COPP",
-        "pts": 11,
-        "date": "2026-11-30",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jayleen Jones",
-          "TEAM_ABBREVIATION": "COPP",
-          "pts": 11,
-          "date": "2026-11-30"
-        },
-        {
-          "PLAYER_NAME": "Samari Taylor",
-          "TEAM_ABBREVIATION": "COPP",
-          "pts": 10,
-          "date": "2026-11-18"
-        }
-      ]
-    }
-  },
-  "WASH": {
-    "trending_up": {
-      "PLAYER_NAME": "Sayvia Sellers",
-      "TEAM_ABBREVIATION": "WASH",
-      "id": "5175965",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 28.0,
-        "APG": 6.0,
-        "RPG": 4.0,
-        "BPG": 0.0,
-        "FG_PCT": 58.8
-      },
-      "avg": {
-        "PPG": 15.2,
-        "APG": 7.0,
-        "RPG": 2.3,
-        "BPG": 0.2,
-        "FG_PCT": 54.5
-      },
-      "delta": {
-        "PPG": 12.8,
-        "APG": -1.0,
-        "RPG": 1.7,
-        "BPG": -0.2,
-        "FG_PCT": 4.3
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Daniella McLean",
-      "TEAM_ABBREVIATION": "WASH",
-      "id": "5311755",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 0.7,
-        "APG": 0.2,
-        "RPG": 0.7,
-        "BPG": 0.2,
-        "FG_PCT": 66.7
-      },
-      "delta": {
-        "PPG": -0.7,
-        "APG": -0.2,
-        "RPG": -0.7,
-        "BPG": -0.2,
-        "FG_PCT": -66.7
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Sayvia Sellers",
-        "TEAM_ABBREVIATION": "WASH",
-        "pts": 28,
-        "date": "2026-12-05",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Sayvia Sellers",
-          "TEAM_ABBREVIATION": "WASH",
-          "pts": 28,
-          "date": "2026-12-05"
-        },
-        {
-          "PLAYER_NAME": "Avery Howell",
-          "TEAM_ABBREVIATION": "WASH",
-          "pts": 26,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Sayvia Sellers",
-          "TEAM_ABBREVIATION": "WASH",
-          "pts": 16,
-          "date": "2026-11-27"
-        },
-        {
-          "PLAYER_NAME": "Tilda Trygger",
-          "TEAM_ABBREVIATION": "WASH",
-          "pts": 18,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Brynn McGaughy",
-          "TEAM_ABBREVIATION": "WASH",
-          "pts": 21,
-          "date": "2026-11-20"
-        },
-        {
-          "PLAYER_NAME": "Avery Howell",
-          "TEAM_ABBREVIATION": "WASH",
-          "pts": 22,
-          "date": "2026-11-17"
-        }
-      ]
-    }
-  },
-  "TOL": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Destiny Robinson",
-        "TEAM_ABBREVIATION": "TOL",
-        "pts": 9,
-        "date": "2026-11-25",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Destiny Robinson",
-          "TEAM_ABBREVIATION": "TOL",
-          "pts": 9,
-          "date": "2026-11-25"
-        }
-      ]
-    }
-  },
-  "WIS": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Alicia Courthiau",
-        "TEAM_ABBREVIATION": "WIS",
-        "pts": 15,
-        "date": "2026-12-05",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Alicia Courthiau",
-          "TEAM_ABBREVIATION": "WIS",
-          "pts": 15,
-          "date": "2026-12-05"
-        }
-      ]
-    }
-  },
-  "TCU": {
-    "trending_up": {
-      "PLAYER_NAME": "Laura Vilcinskas",
-      "TEAM_ABBREVIATION": "TCU",
-      "id": "5457353",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 1.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 50.0
-      },
-      "avg": {
-        "PPG": 3.3,
-        "APG": 0.0,
-        "RPG": 1.9,
-        "BPG": 0.0,
-        "FG_PCT": 47.1
-      },
-      "delta": {
-        "PPG": -2.3,
-        "APG": 0.0,
-        "RPG": -1.9,
-        "BPG": 0.0,
-        "FG_PCT": 2.9
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Claudia Contell",
-      "TEAM_ABBREVIATION": "TCU",
-      "id": "5457354",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 1.4,
-        "APG": 0.4,
-        "RPG": 0.4,
-        "BPG": 0.0,
-        "FG_PCT": 50.0
-      },
-      "delta": {
-        "PPG": -1.4,
-        "APG": -0.4,
-        "RPG": -0.4,
-        "BPG": 0.0,
-        "FG_PCT": -50.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Clara Silva",
-        "TEAM_ABBREVIATION": "TCU",
-        "pts": 22,
-        "date": "2026-12-06",
-        "streak": 3
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Clara Silva",
-          "TEAM_ABBREVIATION": "TCU",
-          "pts": 22,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Clara Silva",
-          "TEAM_ABBREVIATION": "TCU",
-          "pts": 18,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Clara Silva",
-          "TEAM_ABBREVIATION": "TCU",
-          "pts": 23,
-          "date": "2026-11-28"
-        },
-        {
-          "PLAYER_NAME": "Jadyn Wooten",
-          "TEAM_ABBREVIATION": "TCU",
-          "pts": 20,
-          "date": "2026-11-27"
-        },
-        {
-          "PLAYER_NAME": "Jadyn Wooten",
-          "TEAM_ABBREVIATION": "TCU",
-          "pts": 20,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Jadyn Wooten",
-          "TEAM_ABBREVIATION": "TCU",
-          "pts": 18,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Lanie Grant",
-          "TEAM_ABBREVIATION": "TCU",
-          "pts": 21,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "LOU": {
-    "trending_up": {
-      "PLAYER_NAME": "Amiya Joyner",
-      "TEAM_ABBREVIATION": "LOU",
-      "id": "4565525",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 2.0,
-        "APG": 0.0,
-        "RPG": 3.5,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "avg": {
-        "PPG": 4.8,
-        "APG": 1.0,
-        "RPG": 6.1,
-        "BPG": 0.5,
-        "FG_PCT": 44.8
-      },
-      "delta": {
-        "PPG": -2.8,
-        "APG": -1.0,
-        "RPG": -2.6,
-        "BPG": -0.5,
-        "FG_PCT": 55.2
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Ayse Melek Demirer",
-      "TEAM_ABBREVIATION": "LOU",
-      "id": "5456856",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.5,
-        "APG": 0.5,
-        "RPG": 0.0,
-        "BPG": 0.5,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 2.0,
-        "APG": 0.2,
-        "RPG": 0.9,
-        "BPG": 0.1,
-        "FG_PCT": 63.6
-      },
-      "delta": {
-        "PPG": -1.5,
-        "APG": 0.3,
-        "RPG": -0.9,
-        "BPG": 0.4,
-        "FG_PCT": -63.6
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Mackenly Randolph",
-        "TEAM_ABBREVIATION": "LOU",
-        "pts": 20,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Mackenly Randolph",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 20,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Tajianna Roberts",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 16,
-          "date": "2026-12-02"
-        },
-        {
-          "PLAYER_NAME": "Imari Berry",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 16,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Carys Baker",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 20,
-          "date": "2026-11-27"
-        },
-        {
-          "PLAYER_NAME": "Carys Baker",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 24,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Elif Istanbulluoglu",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 19,
-          "date": "2026-11-21"
-        },
-        {
-          "PLAYER_NAME": "Imari Berry",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 20,
-          "date": "2026-11-17"
-        },
-        {
-          "PLAYER_NAME": "Imari Berry",
-          "TEAM_ABBREVIATION": "LOU",
-          "pts": 21,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "PROV": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "J'Adore Young",
-        "TEAM_ABBREVIATION": "PROV",
-        "pts": 13,
-        "date": "2026-11-21",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "J'Adore Young",
-          "TEAM_ABBREVIATION": "PROV",
-          "pts": 13,
-          "date": "2026-11-21"
-        }
-      ]
-    }
-  },
-  "DAV": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Katie Donovan",
-        "TEAM_ABBREVIATION": "DAV",
-        "pts": 16,
-        "date": "2026-11-24",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Katie Donovan",
-          "TEAM_ABBREVIATION": "DAV",
-          "pts": 16,
-          "date": "2026-11-24"
-        }
-      ]
-    }
-  },
-  "UCLA": {
-    "trending_up": {
-      "PLAYER_NAME": "Elina Aarnisalo",
-      "TEAM_ABBREVIATION": "UCLA",
-      "id": "5239704",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 12.0,
-        "APG": 7.0,
-        "RPG": 6.0,
-        "BPG": 0.0,
-        "FG_PCT": 50.0
-      },
-      "avg": {
-        "PPG": 8.7,
-        "APG": 3.2,
-        "RPG": 2.5,
-        "BPG": 0.2,
-        "FG_PCT": 53.3
-      },
-      "delta": {
-        "PPG": 3.3,
-        "APG": 3.8,
-        "RPG": 3.5,
-        "BPG": -0.2,
-        "FG_PCT": -3.3
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "KK Bransford",
-      "TEAM_ABBREVIATION": "UCLA",
-      "id": "4565508",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 9.0,
-        "APG": 1.0,
-        "RPG": 5.0,
-        "BPG": 0.0,
-        "FG_PCT": 22.2
-      },
-      "avg": {
-        "PPG": 12.8,
-        "APG": 2.7,
-        "RPG": 5.0,
-        "BPG": 0.5,
-        "FG_PCT": 43.1
-      },
-      "delta": {
-        "PPG": -3.8,
-        "APG": -1.7,
-        "RPG": 0.0,
-        "BPG": -0.5,
-        "FG_PCT": -20.9
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Sienna Betts",
-        "TEAM_ABBREVIATION": "UCLA",
-        "pts": 22,
-        "date": "2026-12-06",
-        "streak": 3
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Sienna Betts",
-          "TEAM_ABBREVIATION": "UCLA",
-          "pts": 22,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Sienna Betts",
-          "TEAM_ABBREVIATION": "UCLA",
-          "pts": 18,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Sienna Betts",
-          "TEAM_ABBREVIATION": "UCLA",
-          "pts": 12,
-          "date": "2026-11-24"
-        },
-        {
-          "PLAYER_NAME": "KK Bransford",
-          "TEAM_ABBREVIATION": "UCLA",
-          "pts": 25,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Timea Gardiner",
-          "TEAM_ABBREVIATION": "UCLA",
-          "pts": 29,
-          "date": "2026-11-19"
-        },
-        {
-          "PLAYER_NAME": "KK Bransford",
-          "TEAM_ABBREVIATION": "UCLA",
-          "pts": 14,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "ME": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Maddie Fitzpatrick",
-        "TEAM_ABBREVIATION": "ME",
-        "pts": 9,
-        "date": "2026-11-27",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Maddie Fitzpatrick",
-          "TEAM_ABBREVIATION": "ME",
-          "pts": 9,
-          "date": "2026-11-27"
-        }
-      ]
-    }
-  },
-  "ARMY": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Reganne Reardon",
-        "TEAM_ABBREVIATION": "ARMY",
+        "PLAYER_NAME": "Yu Han Lin",
+        "TEAM_ABBREVIATION": "MARQ",
         "pts": 18,
         "date": "2026-11-27",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Reganne Reardon",
-          "TEAM_ABBREVIATION": "ARMY",
+          "PLAYER_NAME": "Yu Han Lin",
+          "TEAM_ABBREVIATION": "MARQ",
           "pts": 18,
           "date": "2026-11-27"
         }
       ]
     }
   },
-  "GRAM": {
+  "UND": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Da'Naya Ross",
-        "TEAM_ABBREVIATION": "GRAM",
-        "pts": 21,
+        "PLAYER_NAME": "Jayda Maves",
+        "TEAM_ABBREVIATION": "UND",
+        "pts": 11,
         "date": "2026-12-08",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Da'Naya Ross",
-          "TEAM_ABBREVIATION": "GRAM",
-          "pts": 21,
+          "PLAYER_NAME": "Jayda Maves",
+          "TEAM_ABBREVIATION": "UND",
+          "pts": 11,
           "date": "2026-12-08"
         }
       ]
     }
   },
-  "CMU": {
+  "VT": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Jailenn Green",
-        "TEAM_ABBREVIATION": "CMU",
-        "pts": 9,
-        "date": "2026-11-22",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jailenn Green",
-          "TEAM_ABBREVIATION": "CMU",
-          "pts": 9,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Jailenn Green",
-          "TEAM_ABBREVIATION": "CMU",
-          "pts": 10,
-          "date": "2026-11-16"
-        }
-      ]
-    }
-  },
-  "ULM": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Nevaeh Scott",
-        "TEAM_ABBREVIATION": "ULM",
-        "pts": 9,
-        "date": "2026-12-06",
+        "PLAYER_NAME": "Samyha Suffren",
+        "TEAM_ABBREVIATION": "VT",
+        "pts": 23,
+        "date": "2026-12-09",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Nevaeh Scott",
-          "TEAM_ABBREVIATION": "ULM",
-          "pts": 9,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "MINN": {
-    "trending_up": {
-      "PLAYER_NAME": "Gracie Merkle",
-      "TEAM_ABBREVIATION": "MINN",
-      "id": "5107391",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 12.5,
-        "APG": 0.5,
-        "RPG": 5.5,
-        "BPG": 1.0,
-        "FG_PCT": 80.0
-      },
-      "avg": {
-        "PPG": 10.7,
-        "APG": 0.7,
-        "RPG": 7.3,
-        "BPG": 1.0,
-        "FG_PCT": 61.4
-      },
-      "delta": {
-        "PPG": 1.8,
-        "APG": -0.2,
-        "RPG": -1.8,
-        "BPG": 0.0,
-        "FG_PCT": 18.6
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Zoey Bershers",
-      "TEAM_ABBREVIATION": "MINN",
-      "id": "5311569",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 1.1,
-        "APG": 0.1,
-        "RPG": 0.7,
-        "BPG": 0.1,
-        "FG_PCT": 60.0
-      },
-      "delta": {
-        "PPG": -1.1,
-        "APG": -0.1,
-        "RPG": -0.7,
-        "BPG": -0.1,
-        "FG_PCT": -60.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Natalie Kussow",
-        "TEAM_ABBREVIATION": "MINN",
-        "pts": 24,
-        "date": "2026-12-06",
-        "streak": 3
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Natalie Kussow",
-          "TEAM_ABBREVIATION": "MINN",
-          "pts": 24,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Natalie Kussow",
-          "TEAM_ABBREVIATION": "MINN",
-          "pts": 21,
-          "date": "2026-12-02"
-        },
-        {
-          "PLAYER_NAME": "Natalie Kussow",
-          "TEAM_ABBREVIATION": "MINN",
-          "pts": 22,
-          "date": "2026-11-27"
-        },
-        {
-          "PLAYER_NAME": "Mara Braun",
-          "TEAM_ABBREVIATION": "MINN",
-          "pts": 20,
-          "date": "2026-11-26"
-        },
-        {
-          "PLAYER_NAME": "Tayla Thomas",
-          "TEAM_ABBREVIATION": "MINN",
-          "pts": 15,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Natalie Kussow",
-          "TEAM_ABBREVIATION": "MINN",
-          "pts": 20,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Natalie Kussow",
-          "TEAM_ABBREVIATION": "MINN",
-          "pts": 15,
-          "date": "2026-11-14"
-        }
-      ]
-    }
-  },
-  "OU": {
-    "trending_up": {
-      "PLAYER_NAME": "Vienna Murray",
-      "TEAM_ABBREVIATION": "OU",
-      "id": "5455261",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 1.5,
-        "APG": 1.5,
-        "RPG": 0.5,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "avg": {
-        "PPG": 1.3,
-        "APG": 0.8,
-        "RPG": 0.7,
-        "BPG": 0.0,
-        "FG_PCT": 42.9
-      },
-      "delta": {
-        "PPG": 0.2,
-        "APG": 0.7,
-        "RPG": -0.2,
-        "BPG": 0.0,
-        "FG_PCT": 57.1
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Daffa Cissoko",
-      "TEAM_ABBREVIATION": "OU",
-      "id": "5311589",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 0.3,
-        "APG": 0.0,
-        "RPG": 0.7,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "delta": {
-        "PPG": -0.3,
-        "APG": 0.0,
-        "RPG": -0.7,
-        "BPG": 0.0,
-        "FG_PCT": -100.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "LeeLee Bell",
-        "TEAM_ABBREVIATION": "OU",
-        "pts": 15,
-        "date": "2026-12-05",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "LeeLee Bell",
-          "TEAM_ABBREVIATION": "OU",
-          "pts": 15,
-          "date": "2026-12-05"
-        },
-        {
-          "PLAYER_NAME": "Aaliyah Chavez",
-          "TEAM_ABBREVIATION": "OU",
-          "pts": 16,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Aaliyah Chavez",
-          "TEAM_ABBREVIATION": "OU",
-          "pts": 18,
-          "date": "2026-11-24"
-        },
-        {
-          "PLAYER_NAME": "Aaliyah Chavez",
-          "TEAM_ABBREVIATION": "OU",
-          "pts": 16,
-          "date": "2026-11-23"
-        },
-        {
-          "PLAYER_NAME": "Aaliyah Chavez",
-          "TEAM_ABBREVIATION": "OU",
-          "pts": 22,
-          "date": "2026-11-19"
-        },
-        {
-          "PLAYER_NAME": "Brooklyn Stewart",
-          "TEAM_ABBREVIATION": "OU",
-          "pts": 21,
-          "date": "2026-11-17"
-        }
-      ]
-    }
-  },
-  "WSU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Eleonora Villa",
-        "TEAM_ABBREVIATION": "WSU",
-        "pts": 17,
-        "date": "2026-11-17",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Eleonora Villa",
-          "TEAM_ABBREVIATION": "WSU",
-          "pts": 17,
-          "date": "2026-11-17"
-        }
-      ]
-    }
-  },
-  "SC": {
-    "trending_up": {
-      "PLAYER_NAME": "Joyce Edwards",
-      "TEAM_ABBREVIATION": "SC",
-      "id": "5239100",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 19.0,
-        "APG": 2.5,
-        "RPG": 8.5,
-        "BPG": 4.5,
-        "FG_PCT": 50.0
-      },
-      "avg": {
-        "PPG": 16.4,
-        "APG": 2.0,
-        "RPG": 6.0,
-        "BPG": 1.2,
-        "FG_PCT": 66.7
-      },
-      "delta": {
-        "PPG": 2.6,
-        "APG": 0.5,
-        "RPG": 2.5,
-        "BPG": 3.3,
-        "FG_PCT": -16.7
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Ayla McDowell",
-      "TEAM_ABBREVIATION": "SC",
-      "id": "5311576",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 2.4,
-        "APG": 0.6,
-        "RPG": 1.5,
-        "BPG": 0.2,
-        "FG_PCT": 50.0
-      },
-      "delta": {
-        "PPG": -2.4,
-        "APG": -0.6,
-        "RPG": -1.5,
-        "BPG": -0.2,
-        "FG_PCT": -50.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Joyce Edwards",
-        "TEAM_ABBREVIATION": "SC",
-        "pts": 19,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Joyce Edwards",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 19,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Tessa Johnson",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 25,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Jerzy Robinson",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 15,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Justine Loubens",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 18,
-          "date": "2026-11-28"
-        },
-        {
-          "PLAYER_NAME": "Tessa Johnson",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 32,
-          "date": "2026-11-24"
-        },
-        {
-          "PLAYER_NAME": "Joyce Edwards",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 22,
-          "date": "2026-11-21"
-        },
-        {
-          "PLAYER_NAME": "Joyce Edwards",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 20,
-          "date": "2026-11-17"
-        },
-        {
-          "PLAYER_NAME": "Tessa Johnson",
-          "TEAM_ABBREVIATION": "SC",
-          "pts": 28,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "BRWN": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Aima Ofunrein",
-        "TEAM_ABBREVIATION": "BRWN",
-        "pts": 18,
-        "date": "2026-11-29",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Aima Ofunrein",
-          "TEAM_ABBREVIATION": "BRWN",
-          "pts": 18,
-          "date": "2026-11-29"
-        }
-      ]
-    }
-  },
-  "UK": {
-    "trending_up": {
-      "PLAYER_NAME": "Ayanna Patterson",
-      "TEAM_ABBREVIATION": "UK",
-      "id": "5106203",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 1.0,
-        "APG": 0.0,
-        "RPG": 2.5,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "avg": {
-        "PPG": 1.8,
-        "APG": 0.0,
-        "RPG": 2.8,
-        "BPG": 0.0,
-        "FG_PCT": 60.0
-      },
-      "delta": {
-        "PPG": -0.8,
-        "APG": 0.0,
-        "RPG": -0.3,
-        "BPG": 0.0,
-        "FG_PCT": 40.0
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Asia Boone",
-      "TEAM_ABBREVIATION": "UK",
-      "id": "5177067",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 5.5,
-        "APG": 1.5,
-        "RPG": 3.0,
-        "BPG": 0.0,
-        "FG_PCT": 36.4
-      },
-      "avg": {
-        "PPG": 9.3,
-        "APG": 2.2,
-        "RPG": 1.7,
-        "BPG": 0.2,
-        "FG_PCT": 43.8
-      },
-      "delta": {
-        "PPG": -3.8,
-        "APG": -0.7,
-        "RPG": 1.3,
-        "BPG": -0.2,
-        "FG_PCT": -7.4
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Me'Arah O'Neal",
-        "TEAM_ABBREVIATION": "UK",
-        "pts": 24,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Me'Arah O'Neal",
-          "TEAM_ABBREVIATION": "UK",
-          "pts": 24,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Diana Collins",
-          "TEAM_ABBREVIATION": "UK",
-          "pts": 18,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Ajsa Sivka",
-          "TEAM_ABBREVIATION": "UK",
-          "pts": 19,
-          "date": "2026-11-28"
-        },
-        {
-          "PLAYER_NAME": "Clara Strack",
-          "TEAM_ABBREVIATION": "UK",
-          "pts": 21,
-          "date": "2026-11-27"
-        },
-        {
-          "PLAYER_NAME": "Me'Arah O'Neal",
-          "TEAM_ABBREVIATION": "UK",
-          "pts": 21,
-          "date": "2026-11-20"
-        },
-        {
-          "PLAYER_NAME": "Clara Strack",
-          "TEAM_ABBREVIATION": "UK",
-          "pts": 29,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "HARV": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Karlee White",
-        "TEAM_ABBREVIATION": "HARV",
-        "pts": 22,
-        "date": "2026-12-04",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Karlee White",
-          "TEAM_ABBREVIATION": "HARV",
-          "pts": 22,
-          "date": "2026-12-04"
-        }
-      ]
-    }
-  },
-  "NWST": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Becca Milon",
-        "TEAM_ABBREVIATION": "NWST",
-        "pts": 6,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Becca Milon",
-          "TEAM_ABBREVIATION": "NWST",
-          "pts": 6,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Chloe Donnell",
-          "TEAM_ABBREVIATION": "NWST",
-          "pts": 13,
-          "date": "2026-11-19"
-        }
-      ]
-    }
-  },
-  "EMU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Peyton Hill",
-        "TEAM_ABBREVIATION": "EMU",
-        "pts": 16,
-        "date": "2026-11-15",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Peyton Hill",
-          "TEAM_ABBREVIATION": "EMU",
-          "pts": 16,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "STAN": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Hailee Swain",
-        "TEAM_ABBREVIATION": "STAN",
-        "pts": 12,
-        "date": "2026-11-20",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Hailee Swain",
-          "TEAM_ABBREVIATION": "STAN",
-          "pts": 12,
-          "date": "2026-11-20"
-        }
-      ]
-    }
-  },
-  "MOST": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Hannah Linthacum",
-        "TEAM_ABBREVIATION": "MOST",
-        "pts": 10,
-        "date": "2026-11-26",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Hannah Linthacum",
-          "TEAM_ABBREVIATION": "MOST",
-          "pts": 10,
-          "date": "2026-11-26"
-        }
-      ]
-    }
-  },
-  "MEM": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Daejah Richmond",
-        "TEAM_ABBREVIATION": "MEM",
-        "pts": 12,
-        "date": "2026-12-03",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Daejah Richmond",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 12,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Tierney Kelsey",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 20,
-          "date": "2026-11-29"
-        }
-      ]
-    }
-  },
-  "TAR": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Olivia Medford",
-        "TEAM_ABBREVIATION": "TAR",
-        "pts": 10,
-        "date": "2026-11-14",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Olivia Medford",
-          "TEAM_ABBREVIATION": "TAR",
-          "pts": 10,
-          "date": "2026-11-14"
-        }
-      ]
-    }
-  },
-  "TENN": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kaylene Smikle",
-        "TEAM_ABBREVIATION": "TENN",
-        "pts": 27,
-        "date": "2026-11-22",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kaylene Smikle",
-          "TEAM_ABBREVIATION": "TENN",
-          "pts": 27,
-          "date": "2026-11-22"
-        }
-      ]
-    }
-  },
-  "LT": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kaleigh Thompson",
-        "TEAM_ABBREVIATION": "LT",
-        "pts": 10,
-        "date": "2026-11-15",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kaleigh Thompson",
-          "TEAM_ABBREVIATION": "LT",
-          "pts": 10,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "UNC": {
-    "trending_up": {
-      "PLAYER_NAME": "Reniya Kelly",
-      "TEAM_ABBREVIATION": "UNC",
-      "id": "5174423",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 6.5,
-        "APG": 2.5,
-        "RPG": 4.5,
-        "BPG": 0.0,
-        "FG_PCT": 33.3
-      },
-      "avg": {
-        "PPG": 4.0,
-        "APG": 3.4,
-        "RPG": 3.0,
-        "BPG": 0.1,
-        "FG_PCT": 25.6
-      },
-      "delta": {
-        "PPG": 2.5,
-        "APG": -0.9,
-        "RPG": 1.5,
-        "BPG": -0.1,
-        "FG_PCT": 7.7
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Blanca Thomas",
-      "TEAM_ABBREVIATION": "UNC",
-      "id": "5238304",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 3.2,
-        "APG": 0.1,
-        "RPG": 2.9,
-        "BPG": 0.2,
-        "FG_PCT": 57.1
-      },
-      "delta": {
-        "PPG": -3.2,
-        "APG": -0.1,
-        "RPG": -1.9,
-        "BPG": -0.2,
-        "FG_PCT": -57.1
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kate Harpring",
-        "TEAM_ABBREVIATION": "UNC",
-        "pts": 19,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kate Harpring",
-          "TEAM_ABBREVIATION": "UNC",
-          "pts": 19,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Nyla Brooks",
-          "TEAM_ABBREVIATION": "UNC",
-          "pts": 19,
-          "date": "2026-12-02"
-        },
-        {
-          "PLAYER_NAME": "Kate Harpring",
-          "TEAM_ABBREVIATION": "UNC",
-          "pts": 17,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Kate Harpring",
-          "TEAM_ABBREVIATION": "UNC",
+          "PLAYER_NAME": "Samyha Suffren",
+          "TEAM_ABBREVIATION": "VT",
           "pts": 23,
-          "date": "2026-11-27"
+          "date": "2026-12-09"
         },
         {
-          "PLAYER_NAME": "Nyla Brooks",
-          "TEAM_ABBREVIATION": "UNC",
-          "pts": 27,
-          "date": "2026-11-24"
-        },
-        {
-          "PLAYER_NAME": "Kate Harpring",
-          "TEAM_ABBREVIATION": "UNC",
-          "pts": 20,
-          "date": "2026-11-21"
-        },
-        {
-          "PLAYER_NAME": "Kate Harpring",
-          "TEAM_ABBREVIATION": "UNC",
-          "pts": 28,
-          "date": "2026-11-19"
-        },
-        {
-          "PLAYER_NAME": "Kate Harpring",
-          "TEAM_ABBREVIATION": "UNC",
-          "pts": 30,
-          "date": "2026-11-14"
-        }
-      ]
-    }
-  },
-  "COLU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Riley Weiss",
-        "TEAM_ABBREVIATION": "COLU",
-        "pts": 12,
-        "date": "2026-11-21",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Riley Weiss",
-          "TEAM_ABBREVIATION": "COLU",
-          "pts": 12,
-          "date": "2026-11-21"
-        },
-        {
-          "PLAYER_NAME": "Riley Weiss",
-          "TEAM_ABBREVIATION": "COLU",
-          "pts": 13,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "ELON": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "LaNae' Corbett",
-        "TEAM_ABBREVIATION": "ELON",
-        "pts": 15,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "LaNae' Corbett",
-          "TEAM_ABBREVIATION": "ELON",
-          "pts": 15,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "ND": {
-    "trending_up": {
-      "PLAYER_NAME": "Jenica Lewis",
-      "TEAM_ABBREVIATION": "ND",
-      "id": "5457127",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 15.0,
-        "APG": 6.0,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 57.1
-      },
-      "avg": {
-        "PPG": 10.2,
-        "APG": 4.0,
-        "RPG": 2.7,
-        "BPG": 0.3,
-        "FG_PCT": 37.9
-      },
-      "delta": {
-        "PPG": 4.8,
-        "APG": 2.0,
-        "RPG": -1.7,
-        "BPG": -0.3,
-        "FG_PCT": 19.2
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Kelly Ratigan",
-      "TEAM_ABBREVIATION": "ND",
-      "id": "5109222",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.5,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 0.5,
-        "APG": 0.0,
-        "RPG": 0.2,
-        "BPG": 0.2,
-        "FG_PCT": 100.0
-      },
-      "delta": {
-        "PPG": -0.5,
-        "APG": 0.0,
-        "RPG": 0.3,
-        "BPG": -0.2,
-        "FG_PCT": -100.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Hannah Hidalgo",
-        "TEAM_ABBREVIATION": "ND",
-        "pts": 26,
-        "date": "2026-12-06",
-        "streak": 6
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Hannah Hidalgo",
-          "TEAM_ABBREVIATION": "ND",
-          "pts": 26,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Hannah Hidalgo",
-          "TEAM_ABBREVIATION": "ND",
-          "pts": 29,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Hannah Hidalgo",
-          "TEAM_ABBREVIATION": "ND",
-          "pts": 22,
-          "date": "2026-11-26"
-        },
-        {
-          "PLAYER_NAME": "Hannah Hidalgo",
-          "TEAM_ABBREVIATION": "ND",
-          "pts": 22,
-          "date": "2026-11-24"
-        },
-        {
-          "PLAYER_NAME": "Hannah Hidalgo",
-          "TEAM_ABBREVIATION": "ND",
-          "pts": 31,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Hannah Hidalgo",
-          "TEAM_ABBREVIATION": "ND",
-          "pts": 31,
-          "date": "2026-11-14"
-        }
-      ]
-    }
-  },
-  "HALL": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Savannah Catalon",
-        "TEAM_ABBREVIATION": "HALL",
-        "pts": 18,
-        "date": "2026-11-28",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Savannah Catalon",
-          "TEAM_ABBREVIATION": "HALL",
-          "pts": 18,
-          "date": "2026-11-28"
-        },
-        {
-          "PLAYER_NAME": "Savannah Catalon",
-          "TEAM_ABBREVIATION": "HALL",
-          "pts": 14,
-          "date": "2026-11-20"
-        }
-      ]
-    }
-  },
-  "UNT": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "KaMyra Barber",
-        "TEAM_ABBREVIATION": "UNT",
-        "pts": 20,
-        "date": "2026-12-02",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "KaMyra Barber",
-          "TEAM_ABBREVIATION": "UNT",
-          "pts": 20,
-          "date": "2026-12-02"
-        }
-      ]
-    }
-  },
-  "AKR": {
-    "trending_up": {
-      "PLAYER_NAME": "Kam'Ren Rhodes",
-      "TEAM_ABBREVIATION": "AKR",
-      "id": "5107831",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 9.0,
-        "APG": 3.0,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 42.9
-      },
-      "avg": {
-        "PPG": 4.0,
-        "APG": 2.0,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 26.7
-      },
-      "delta": {
-        "PPG": 5.0,
-        "APG": 1.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 16.2
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Kaylee King",
-      "TEAM_ABBREVIATION": "AKR",
-      "id": "5459544",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 1.0,
-        "RPG": 2.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 0.7,
-        "APG": 0.7,
-        "RPG": 0.7,
-        "BPG": 0.7,
-        "FG_PCT": 50.0
-      },
-      "delta": {
-        "PPG": -0.7,
-        "APG": 0.3,
-        "RPG": 1.3,
-        "BPG": -0.7,
-        "FG_PCT": -50.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kam'Ren Rhodes",
-        "TEAM_ABBREVIATION": "AKR",
-        "pts": 9,
-        "date": "2026-12-02",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kam'Ren Rhodes",
-          "TEAM_ABBREVIATION": "AKR",
-          "pts": 9,
-          "date": "2026-12-02"
-        },
-        {
-          "PLAYER_NAME": "Kailee Bransford",
-          "TEAM_ABBREVIATION": "AKR",
-          "pts": 9,
-          "date": "2026-11-27"
-        },
-        {
-          "PLAYER_NAME": "Jessie Joaquim",
-          "TEAM_ABBREVIATION": "AKR",
-          "pts": 14,
-          "date": "2026-11-17"
-        }
-      ]
-    }
-  },
-  "JOES": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Deja Evans",
-        "TEAM_ABBREVIATION": "JOES",
-        "pts": 15,
-        "date": "2026-11-29",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Deja Evans",
-          "TEAM_ABBREVIATION": "JOES",
-          "pts": 15,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Gabby Casey",
-          "TEAM_ABBREVIATION": "JOES",
-          "pts": 16,
-          "date": "2026-11-27"
-        }
-      ]
-    }
-  },
-  "DUKE": {
-    "trending_up": {
-      "PLAYER_NAME": "Autumn Fleary",
-      "TEAM_ABBREVIATION": "DUKE",
-      "id": "5455227",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 14.0,
-        "APG": 3.5,
-        "RPG": 0.0,
-        "BPG": 0.5,
-        "FG_PCT": 48.0
-      },
-      "avg": {
-        "PPG": 11.0,
-        "APG": 3.0,
-        "RPG": 0.7,
-        "BPG": 0.3,
-        "FG_PCT": 42.4
-      },
-      "delta": {
-        "PPG": 3.0,
-        "APG": 0.5,
-        "RPG": -0.7,
-        "BPG": 0.2,
-        "FG_PCT": 5.6
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Emma Koabel",
-      "TEAM_ABBREVIATION": "DUKE",
-      "id": "5106233",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 1.3,
-        "APG": 0.0,
-        "RPG": 0.8,
-        "BPG": 0.2,
-        "FG_PCT": 57.1
-      },
-      "delta": {
-        "PPG": -1.3,
-        "APG": 0.0,
-        "RPG": -0.8,
-        "BPG": -0.2,
-        "FG_PCT": -57.1
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Toby Fournier",
-        "TEAM_ABBREVIATION": "DUKE",
-        "pts": 19,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Toby Fournier",
-          "TEAM_ABBREVIATION": "DUKE",
+          "PLAYER_NAME": "Jessica Dimaro",
+          "TEAM_ABBREVIATION": "VT",
           "pts": 19,
           "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Autumn Fleary",
-          "TEAM_ABBREVIATION": "DUKE",
-          "pts": 14,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Toby Fournier",
-          "TEAM_ABBREVIATION": "DUKE",
-          "pts": 12,
-          "date": "2026-11-28"
-        },
-        {
-          "PLAYER_NAME": "Emilee Skinner",
-          "TEAM_ABBREVIATION": "DUKE",
-          "pts": 17,
-          "date": "2026-11-21"
-        },
-        {
-          "PLAYER_NAME": "Toby Fournier",
-          "TEAM_ABBREVIATION": "DUKE",
-          "pts": 18,
-          "date": "2026-11-19"
-        },
-        {
-          "PLAYER_NAME": "Toby Fournier",
-          "TEAM_ABBREVIATION": "DUKE",
-          "pts": 16,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "UTA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jalyn Brown",
-        "TEAM_ABBREVIATION": "UTA",
-        "pts": 17,
-        "date": "2026-11-18",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jalyn Brown",
-          "TEAM_ABBREVIATION": "UTA",
-          "pts": 17,
-          "date": "2026-11-18"
-        }
-      ]
-    }
-  },
-  "ISU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Arianna Jackson",
-        "TEAM_ABBREVIATION": "ISU",
-        "pts": 14,
-        "date": "2026-11-29",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Arianna Jackson",
-          "TEAM_ABBREVIATION": "ISU",
-          "pts": 14,
-          "date": "2026-11-29"
-        }
-      ]
-    }
-  },
-  "ALA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Ace Austin",
-        "TEAM_ABBREVIATION": "ALA",
-        "pts": 15,
-        "date": "2026-11-21",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Ace Austin",
-          "TEAM_ABBREVIATION": "ALA",
-          "pts": 15,
-          "date": "2026-11-21"
-        }
-      ]
-    }
-  },
-  "DEP": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kate Clarke",
-        "TEAM_ABBREVIATION": "DEP",
-        "pts": 20,
-        "date": "2026-11-14",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kate Clarke",
-          "TEAM_ABBREVIATION": "DEP",
-          "pts": 20,
-          "date": "2026-11-14"
-        }
-      ]
-    }
-  },
-  "MIA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Gal Raviv",
-        "TEAM_ABBREVIATION": "MIA",
-        "pts": 25,
-        "date": "2026-11-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Gal Raviv",
-          "TEAM_ABBREVIATION": "MIA",
-          "pts": 25,
-          "date": "2026-11-23"
-        }
-      ]
-    }
-  },
-  "GB": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "McKenna Johnson",
-        "TEAM_ABBREVIATION": "GB",
-        "pts": 16,
-        "date": "2026-11-18",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "McKenna Johnson",
-          "TEAM_ABBREVIATION": "GB",
-          "pts": 16,
-          "date": "2026-11-18"
-        }
-      ]
-    }
-  },
-  "BEL": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kenley McCarn",
-        "TEAM_ABBREVIATION": "BEL",
-        "pts": 25,
-        "date": "2026-11-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kenley McCarn",
-          "TEAM_ABBREVIATION": "BEL",
-          "pts": 25,
-          "date": "2026-11-23"
-        }
-      ]
-    }
-  },
-  "CHST": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Kyara Champagne",
-        "TEAM_ABBREVIATION": "CHST",
-        "pts": 7,
-        "date": "2026-12-07",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Kyara Champagne",
-          "TEAM_ABBREVIATION": "CHST",
-          "pts": 7,
-          "date": "2026-12-07"
-        }
-      ]
-    }
-  },
-  "UTSA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Idara Udo",
-        "TEAM_ABBREVIATION": "UTSA",
-        "pts": 11,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Idara Udo",
-          "TEAM_ABBREVIATION": "UTSA",
-          "pts": 11,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "WICH": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Mari Milton",
-        "TEAM_ABBREVIATION": "WICH",
-        "pts": 12,
-        "date": "2026-11-22",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Mari Milton",
-          "TEAM_ABBREVIATION": "WICH",
-          "pts": 12,
-          "date": "2026-11-22"
-        }
-      ]
-    }
-  },
-  "BALL": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Grace Kingery",
-        "TEAM_ABBREVIATION": "BALL",
-        "pts": 24,
-        "date": "2026-12-01",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Grace Kingery",
-          "TEAM_ABBREVIATION": "BALL",
-          "pts": 24,
-          "date": "2026-12-01"
-        },
-        {
-          "PLAYER_NAME": "Grace Kingery",
-          "TEAM_ABBREVIATION": "BALL",
-          "pts": 12,
-          "date": "2026-11-18"
         }
       ]
     }
@@ -4454,65 +3864,870 @@
       ]
     }
   },
-  "ETSU": {
+  "CLEM": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Sydney-James Desroches",
-        "TEAM_ABBREVIATION": "ETSU",
+        "PLAYER_NAME": "Mia Moore",
+        "TEAM_ABBREVIATION": "CLEM",
+        "pts": 13,
+        "date": "2026-12-03",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Mia Moore",
+          "TEAM_ABBREVIATION": "CLEM",
+          "pts": 13,
+          "date": "2026-12-03"
+        }
+      ]
+    }
+  },
+  "SC": {
+    "trending_up": {
+      "PLAYER_NAME": "Ashlyn Watkins",
+      "TEAM_ABBREVIATION": "SC",
+      "id": "4565516",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 5.0,
+        "APG": 5.0,
+        "RPG": 3.0,
+        "BPG": 2.0,
+        "FG_PCT": 100.0
+      },
+      "avg": {
+        "PPG": 5.4,
+        "APG": 1.5,
+        "RPG": 4.5,
+        "BPG": 1.4,
+        "FG_PCT": 59.4
+      },
+      "delta": {
+        "PPG": -0.4,
+        "APG": 3.5,
+        "RPG": -1.5,
+        "BPG": 0.6,
+        "FG_PCT": 40.6
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Ayla McDowell",
+      "TEAM_ABBREVIATION": "SC",
+      "id": "5311576",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 2.4,
+        "APG": 0.6,
+        "RPG": 1.5,
+        "BPG": 0.2,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": -2.4,
+        "APG": -0.6,
+        "RPG": -1.5,
+        "BPG": -0.2,
+        "FG_PCT": -50.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Joyce Edwards",
+        "TEAM_ABBREVIATION": "SC",
+        "pts": 19,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Joyce Edwards",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 19,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Tessa Johnson",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 25,
+          "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Jerzy Robinson",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 15,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Justine Loubens",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 18,
+          "date": "2026-11-28"
+        },
+        {
+          "PLAYER_NAME": "Tessa Johnson",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 32,
+          "date": "2026-11-24"
+        },
+        {
+          "PLAYER_NAME": "Joyce Edwards",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 22,
+          "date": "2026-11-21"
+        },
+        {
+          "PLAYER_NAME": "Joyce Edwards",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 20,
+          "date": "2026-11-17"
+        },
+        {
+          "PLAYER_NAME": "Tessa Johnson",
+          "TEAM_ABBREVIATION": "SC",
+          "pts": 28,
+          "date": "2026-11-15"
+        }
+      ]
+    }
+  },
+  "MORG": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Dru Carlton",
+        "TEAM_ABBREVIATION": "MORG",
+        "pts": 17,
+        "date": "2026-11-21",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Dru Carlton",
+          "TEAM_ABBREVIATION": "MORG",
+          "pts": 17,
+          "date": "2026-11-21"
+        }
+      ]
+    }
+  },
+  "APP": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jadyn Atchison",
+        "TEAM_ABBREVIATION": "APP",
+        "pts": 11,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jadyn Atchison",
+          "TEAM_ABBREVIATION": "APP",
+          "pts": 11,
+          "date": "2026-12-09"
+        }
+      ]
+    }
+  },
+  "AAMU": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Miracle Akpotayobo",
+        "TEAM_ABBREVIATION": "AAMU",
         "pts": 10,
         "date": "2026-11-29",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Sydney-James Desroches",
-          "TEAM_ABBREVIATION": "ETSU",
+          "PLAYER_NAME": "Miracle Akpotayobo",
+          "TEAM_ABBREVIATION": "AAMU",
           "pts": 10,
           "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Janessa Kelley",
+          "TEAM_ABBREVIATION": "AAMU",
+          "pts": 12,
+          "date": "2026-11-22"
         }
       ]
     }
   },
-  "OMA": {
+  "CREI": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Halle Dolliver",
-        "TEAM_ABBREVIATION": "OMA",
-        "pts": 13,
-        "date": "2026-12-01",
+        "PLAYER_NAME": "Mya Moore",
+        "TEAM_ABBREVIATION": "CREI",
+        "pts": 12,
+        "date": "2026-11-22",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Halle Dolliver",
-          "TEAM_ABBREVIATION": "OMA",
-          "pts": 13,
-          "date": "2026-12-01"
+          "PLAYER_NAME": "Mya Moore",
+          "TEAM_ABBREVIATION": "CREI",
+          "pts": 12,
+          "date": "2026-11-22"
         }
       ]
     }
   },
-  "SYR": {
+  "WICH": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Emely Rodriguez",
-        "TEAM_ABBREVIATION": "SYR",
-        "pts": 17,
+        "PLAYER_NAME": "Mari Milton",
+        "TEAM_ABBREVIATION": "WICH",
+        "pts": 12,
+        "date": "2026-11-22",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Mari Milton",
+          "TEAM_ABBREVIATION": "WICH",
+          "pts": 12,
+          "date": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "MOST": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Hannah Linthacum",
+        "TEAM_ABBREVIATION": "MOST",
+        "pts": 10,
+        "date": "2026-11-26",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Hannah Linthacum",
+          "TEAM_ABBREVIATION": "MOST",
+          "pts": 10,
+          "date": "2026-11-26"
+        }
+      ]
+    }
+  },
+  "UNT": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "KaMyra Barber",
+        "TEAM_ABBREVIATION": "UNT",
+        "pts": 20,
+        "date": "2026-12-02",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "KaMyra Barber",
+          "TEAM_ABBREVIATION": "UNT",
+          "pts": 20,
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  },
+  "MSM": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Valentina Saric",
+        "TEAM_ABBREVIATION": "MSM",
+        "pts": 15,
         "date": "2026-12-03",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Emely Rodriguez",
-          "TEAM_ABBREVIATION": "SYR",
-          "pts": 17,
+          "PLAYER_NAME": "Valentina Saric",
+          "TEAM_ABBREVIATION": "MSM",
+          "pts": 15,
           "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Jayla Koser",
+          "TEAM_ABBREVIATION": "MSM",
+          "pts": 16,
+          "date": "2026-11-17"
+        }
+      ]
+    }
+  },
+  "SEA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Alanna Neale",
+        "TEAM_ABBREVIATION": "SEA",
+        "pts": 15,
+        "date": "2026-11-22",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Alanna Neale",
+          "TEAM_ABBREVIATION": "SEA",
+          "pts": 15,
+          "date": "2026-11-22"
+        }
+      ]
+    }
+  },
+  "GRAM": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Da'Naya Ross",
+        "TEAM_ABBREVIATION": "GRAM",
+        "pts": 21,
+        "date": "2026-12-08",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Da'Naya Ross",
+          "TEAM_ABBREVIATION": "GRAM",
+          "pts": 21,
+          "date": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "VAN": {
+    "trending_up": {
+      "PLAYER_NAME": "Mikayla Blakes",
+      "TEAM_ABBREVIATION": "VAN",
+      "id": "5239107",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 29.0,
+        "APG": 5.5,
+        "RPG": 7.0,
+        "BPG": 1.5,
+        "FG_PCT": 42.9
+      },
+      "avg": {
+        "PPG": 20.0,
+        "APG": 5.7,
+        "RPG": 6.6,
+        "BPG": 0.4,
+        "FG_PCT": 37.3
+      },
+      "delta": {
+        "PPG": 9.0,
+        "APG": -0.2,
+        "RPG": 0.4,
+        "BPG": 1.1,
+        "FG_PCT": 5.6
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Trinity Wilson",
+      "TEAM_ABBREVIATION": "VAN",
+      "id": "5239108",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 0.4,
+        "APG": 0.4,
+        "RPG": 0.4,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": -0.4,
+        "APG": -0.4,
+        "RPG": -0.4,
+        "BPG": 0.0,
+        "FG_PCT": -50.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Mikayla Blakes",
+        "TEAM_ABBREVIATION": "VAN",
+        "pts": 32,
+        "date": "2026-12-09",
+        "streak": 2
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Mikayla Blakes",
+          "TEAM_ABBREVIATION": "VAN",
+          "pts": 32,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Mikayla Blakes",
+          "TEAM_ABBREVIATION": "VAN",
+          "pts": 26,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Mia Woolfolk",
+          "TEAM_ABBREVIATION": "VAN",
+          "pts": 18,
+          "date": "2026-12-03"
+        },
+        {
+          "PLAYER_NAME": "Mia Woolfolk",
+          "TEAM_ABBREVIATION": "VAN",
+          "pts": 24,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Mia Woolfolk",
+          "TEAM_ABBREVIATION": "VAN",
+          "pts": 22,
+          "date": "2026-11-25"
+        },
+        {
+          "PLAYER_NAME": "Mia Woolfolk",
+          "TEAM_ABBREVIATION": "VAN",
+          "pts": 25,
+          "date": "2026-11-23"
+        },
+        {
+          "PLAYER_NAME": "Mia Woolfolk",
+          "TEAM_ABBREVIATION": "VAN",
+          "pts": 19,
+          "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "DAV": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Lilli Onnela",
+        "TEAM_ABBREVIATION": "DAV",
+        "pts": 12,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Lilli Onnela",
+          "TEAM_ABBREVIATION": "DAV",
+          "pts": 12,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Katie Donovan",
+          "TEAM_ABBREVIATION": "DAV",
+          "pts": 16,
+          "date": "2026-11-24"
+        }
+      ]
+    }
+  },
+  "KC": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Avery Strickland Hurst",
+        "TEAM_ABBREVIATION": "KC",
+        "pts": 13,
+        "date": "2026-11-24",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Avery Strickland Hurst",
+          "TEAM_ABBREVIATION": "KC",
+          "pts": 13,
+          "date": "2026-11-24"
+        }
+      ]
+    }
+  },
+  "BAY": {
+    "trending_up": {
+      "PLAYER_NAME": "Kayla Nelms",
+      "TEAM_ABBREVIATION": "BAY",
+      "id": "5239453",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 18.5,
+        "APG": 0.0,
+        "RPG": 4.0,
+        "BPG": 0.5,
+        "FG_PCT": 83.3
+      },
+      "avg": {
+        "PPG": 8.0,
+        "APG": 0.3,
+        "RPG": 2.5,
+        "BPG": 0.2,
+        "FG_PCT": 65.5
+      },
+      "delta": {
+        "PPG": 10.5,
+        "APG": -0.3,
+        "RPG": 1.5,
+        "BPG": 0.3,
+        "FG_PCT": 17.8
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Lorena Awou",
+      "TEAM_ABBREVIATION": "BAY",
+      "id": "5238299",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 1.0,
+        "APG": 0.0,
+        "RPG": 1.5,
+        "BPG": 0.0,
+        "FG_PCT": 33.3
+      },
+      "avg": {
+        "PPG": 2.8,
+        "APG": 0.3,
+        "RPG": 1.0,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": -1.8,
+        "APG": -0.3,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": -16.7
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kate Koval",
+        "TEAM_ABBREVIATION": "BAY",
+        "pts": 26,
+        "date": "2026-12-09",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kate Koval",
+          "TEAM_ABBREVIATION": "BAY",
+          "pts": 26,
+          "date": "2026-12-09"
+        },
+        {
+          "PLAYER_NAME": "Kayla Nelms",
+          "TEAM_ABBREVIATION": "BAY",
+          "pts": 20,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Taliah Scott",
+          "TEAM_ABBREVIATION": "BAY",
+          "pts": 25,
+          "date": "2026-12-02"
+        },
+        {
+          "PLAYER_NAME": "Taliah Scott",
+          "TEAM_ABBREVIATION": "BAY",
+          "pts": 23,
+          "date": "2026-11-28"
+        },
+        {
+          "PLAYER_NAME": "Taliah Scott",
+          "TEAM_ABBREVIATION": "BAY",
+          "pts": 17,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Taliah Scott",
+          "TEAM_ABBREVIATION": "BAY",
+          "pts": 24,
+          "date": "2026-11-20"
+        }
+      ]
+    }
+  },
+  "BEL": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kenley McCarn",
+        "TEAM_ABBREVIATION": "BEL",
+        "pts": 25,
+        "date": "2026-11-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kenley McCarn",
+          "TEAM_ABBREVIATION": "BEL",
+          "pts": 25,
+          "date": "2026-11-23"
+        }
+      ]
+    }
+  },
+  "ALA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Ace Austin",
+        "TEAM_ABBREVIATION": "ALA",
+        "pts": 15,
+        "date": "2026-11-21",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Ace Austin",
+          "TEAM_ABBREVIATION": "ALA",
+          "pts": 15,
+          "date": "2026-11-21"
+        }
+      ]
+    }
+  },
+  "JOES": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Deja Evans",
+        "TEAM_ABBREVIATION": "JOES",
+        "pts": 15,
+        "date": "2026-11-29",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Deja Evans",
+          "TEAM_ABBREVIATION": "JOES",
+          "pts": 15,
+          "date": "2026-11-29"
+        },
+        {
+          "PLAYER_NAME": "Gabby Casey",
+          "TEAM_ABBREVIATION": "JOES",
+          "pts": 16,
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  },
+  "STMN": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Alyssa Sand",
+        "TEAM_ABBREVIATION": "STMN",
+        "pts": 16,
+        "date": "2026-12-02",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Alyssa Sand",
+          "TEAM_ABBREVIATION": "STMN",
+          "pts": 16,
+          "date": "2026-12-02"
+        }
+      ]
+    }
+  },
+  "LEH": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Ryann Jennings",
+        "TEAM_ABBREVIATION": "LEH",
+        "pts": 19,
+        "date": "2026-12-07",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Ryann Jennings",
+          "TEAM_ABBREVIATION": "LEH",
+          "pts": 19,
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "MIZ": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Nevaeh Caffey",
+        "TEAM_ABBREVIATION": "MIZ",
+        "pts": 15,
+        "date": "2026-12-10",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Nevaeh Caffey",
+          "TEAM_ABBREVIATION": "MIZ",
+          "pts": 15,
+          "date": "2026-12-10"
+        }
+      ]
+    }
+  },
+  "RUTG": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Mia Pauldo",
+        "TEAM_ABBREVIATION": "RUTG",
+        "pts": 13,
+        "date": "2026-12-05",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Mia Pauldo",
+          "TEAM_ABBREVIATION": "RUTG",
+          "pts": 13,
+          "date": "2026-12-05"
+        }
+      ]
+    }
+  },
+  "OKST": {
+    "trending_up": {
+      "PLAYER_NAME": "Ellie Brueggemann",
+      "TEAM_ABBREVIATION": "OKST",
+      "id": "5178392",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 9.0,
+        "APG": 2.0,
+        "RPG": 2.0,
+        "BPG": 0.0,
+        "FG_PCT": 80.0
+      },
+      "avg": {
+        "PPG": 5.8,
+        "APG": 1.2,
+        "RPG": 2.4,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": 3.2,
+        "APG": 0.8,
+        "RPG": -0.4,
+        "BPG": 0.0,
+        "FG_PCT": 30.0
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Zoe Canfield",
+      "TEAM_ABBREVIATION": "OKST",
+      "id": "5239465",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 0.6,
+        "APG": 0.2,
+        "RPG": 0.4,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "delta": {
+        "PPG": -0.6,
+        "APG": -0.2,
+        "RPG": -0.4,
+        "BPG": 0.0,
+        "FG_PCT": -100.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Yuting Deng",
+        "TEAM_ABBREVIATION": "OKST",
+        "pts": 19,
+        "date": "2026-12-06",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Yuting Deng",
+          "TEAM_ABBREVIATION": "OKST",
+          "pts": 19,
+          "date": "2026-12-06"
+        },
+        {
+          "PLAYER_NAME": "Stailee Heard",
+          "TEAM_ABBREVIATION": "OKST",
+          "pts": 19,
+          "date": "2026-11-27"
+        },
+        {
+          "PLAYER_NAME": "Liv McGill",
+          "TEAM_ABBREVIATION": "OKST",
+          "pts": 18,
+          "date": "2026-11-22"
+        },
+        {
+          "PLAYER_NAME": "Audi Crooks",
+          "TEAM_ABBREVIATION": "OKST",
+          "pts": 20,
+          "date": "2026-11-20"
+        },
+        {
+          "PLAYER_NAME": "Liv McGill",
+          "TEAM_ABBREVIATION": "OKST",
+          "pts": 30,
+          "date": "2026-11-18"
         }
       ]
     }
@@ -4538,189 +4753,201 @@
       ]
     }
   },
-  "UNA": {
+  "COLU": {
     "trending_up": {},
     "trending_down": {},
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Brynn Lusby",
-        "TEAM_ABBREVIATION": "UNA",
-        "pts": 13,
-        "date": "2026-11-18",
+        "PLAYER_NAME": "Riley Weiss",
+        "TEAM_ABBREVIATION": "COLU",
+        "pts": 12,
+        "date": "2026-11-21",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Brynn Lusby",
-          "TEAM_ABBREVIATION": "UNA",
-          "pts": 13,
-          "date": "2026-11-18"
+          "PLAYER_NAME": "Riley Weiss",
+          "TEAM_ABBREVIATION": "COLU",
+          "pts": 12,
+          "date": "2026-11-21"
         }
       ]
     }
   },
-  "CONN": {
+  "MD": {
     "trending_up": {
-      "PLAYER_NAME": "Sarah Strong",
-      "TEAM_ABBREVIATION": "CONN",
-      "id": "5239592",
-      "recent_games": 2,
+      "PLAYER_NAME": "Marya Boiko",
+      "TEAM_ABBREVIATION": "MD",
+      "id": "5311552",
+      "recent_games": 3,
       "recent": {
-        "PPG": 19.0,
-        "APG": 6.0,
-        "RPG": 12.5,
-        "BPG": 3.5,
-        "FG_PCT": 50.0
+        "PPG": 4.0,
+        "APG": 0.0,
+        "RPG": 2.0,
+        "BPG": 0.0,
+        "FG_PCT": 83.3
       },
       "avg": {
-        "PPG": 19.5,
-        "APG": 3.7,
-        "RPG": 10.3,
-        "BPG": 2.2,
-        "FG_PCT": 47.3
+        "PPG": 5.6,
+        "APG": 0.2,
+        "RPG": 2.9,
+        "BPG": 0.1,
+        "FG_PCT": 66.7
       },
       "delta": {
-        "PPG": -0.5,
-        "APG": 2.3,
-        "RPG": 2.2,
-        "BPG": 1.3,
-        "FG_PCT": 2.7
+        "PPG": -1.6,
+        "APG": -0.2,
+        "RPG": -0.9,
+        "BPG": -0.1,
+        "FG_PCT": 16.6
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Gandy Malou-Mamel",
-      "TEAM_ABBREVIATION": "CONN",
-      "id": "5312308",
-      "recent_games": 2,
+      "PLAYER_NAME": "Oluchi Okananwa",
+      "TEAM_ABBREVIATION": "MD",
+      "id": "5174408",
+      "recent_games": 3,
       "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 1.0,
+        "PPG": 7.3,
+        "APG": 2.0,
+        "RPG": 4.7,
         "BPG": 0.0,
-        "FG_PCT": 0.0
+        "FG_PCT": 33.3
       },
       "avg": {
-        "PPG": 0.3,
-        "APG": 0.0,
-        "RPG": 0.8,
+        "PPG": 10.9,
+        "APG": 2.1,
+        "RPG": 5.9,
         "BPG": 0.0,
-        "FG_PCT": 50.0
+        "FG_PCT": 43.9
       },
       "delta": {
-        "PPG": -0.3,
-        "APG": 0.0,
-        "RPG": 0.2,
+        "PPG": -3.6,
+        "APG": -0.1,
+        "RPG": -1.2,
         "BPG": 0.0,
-        "FG_PCT": -50.0
+        "FG_PCT": -10.6
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Sarah Strong",
-        "TEAM_ABBREVIATION": "CONN",
-        "pts": 28,
-        "date": "2026-12-05",
+        "PLAYER_NAME": "Trinity Jones",
+        "TEAM_ABBREVIATION": "MD",
+        "pts": 10,
+        "date": "2026-12-11",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Sarah Strong",
-          "TEAM_ABBREVIATION": "CONN",
-          "pts": 28,
+          "PLAYER_NAME": "Trinity Jones",
+          "TEAM_ABBREVIATION": "MD",
+          "pts": 10,
+          "date": "2026-12-11"
+        },
+        {
+          "PLAYER_NAME": "Marya Boiko",
+          "TEAM_ABBREVIATION": "MD",
+          "pts": 12,
+          "date": "2026-12-07"
+        },
+        {
+          "PLAYER_NAME": "Bri McDaniel",
+          "TEAM_ABBREVIATION": "MD",
+          "pts": 15,
           "date": "2026-12-05"
         },
         {
-          "PLAYER_NAME": "Ashlynn Shade",
-          "TEAM_ABBREVIATION": "CONN",
-          "pts": 19,
-          "date": "2026-12-02"
+          "PLAYER_NAME": "Trinity Jones",
+          "TEAM_ABBREVIATION": "MD",
+          "pts": 21,
+          "date": "2026-12-01"
         },
         {
-          "PLAYER_NAME": "Sarah Strong",
-          "TEAM_ABBREVIATION": "CONN",
-          "pts": 25,
+          "PLAYER_NAME": "Nunu Agara",
+          "TEAM_ABBREVIATION": "MD",
+          "pts": 14,
           "date": "2026-11-28"
         },
         {
-          "PLAYER_NAME": "Sarah Strong",
-          "TEAM_ABBREVIATION": "CONN",
-          "pts": 22,
+          "PLAYER_NAME": "Oluchi Okananwa",
+          "TEAM_ABBREVIATION": "MD",
+          "pts": 17,
           "date": "2026-11-24"
         },
         {
-          "PLAYER_NAME": "Jovana Popovic",
-          "TEAM_ABBREVIATION": "CONN",
+          "PLAYER_NAME": "Oluchi Okananwa",
+          "TEAM_ABBREVIATION": "MD",
           "pts": 20,
-          "date": "2026-11-20"
+          "date": "2026-11-21"
         },
         {
-          "PLAYER_NAME": "Sarah Strong",
-          "TEAM_ABBREVIATION": "CONN",
-          "pts": 19,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "GWEB": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Makayla Legette",
-        "TEAM_ABBREVIATION": "GWEB",
-        "pts": 8,
-        "date": "2026-11-24",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Makayla Legette",
-          "TEAM_ABBREVIATION": "GWEB",
-          "pts": 8,
-          "date": "2026-11-24"
-        }
-      ]
-    }
-  },
-  "PUR": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Hannah Wickstrom",
-        "TEAM_ABBREVIATION": "PUR",
-        "pts": 18,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Hannah Wickstrom",
-          "TEAM_ABBREVIATION": "PUR",
-          "pts": 18,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "NIA": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jalyn Moore",
-        "TEAM_ABBREVIATION": "NIA",
-        "pts": 8,
-        "date": "2026-11-18",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jalyn Moore",
-          "TEAM_ABBREVIATION": "NIA",
-          "pts": 8,
+          "PLAYER_NAME": "Addi Mack",
+          "TEAM_ABBREVIATION": "MD",
+          "pts": 12,
           "date": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "ARMY": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Reganne Reardon",
+        "TEAM_ABBREVIATION": "ARMY",
+        "pts": 18,
+        "date": "2026-11-27",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Reganne Reardon",
+          "TEAM_ABBREVIATION": "ARMY",
+          "pts": 18,
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  },
+  "TOL": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Destiny Robinson",
+        "TEAM_ABBREVIATION": "TOL",
+        "pts": 9,
+        "date": "2026-11-25",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Destiny Robinson",
+          "TEAM_ABBREVIATION": "TOL",
+          "pts": 9,
+          "date": "2026-11-25"
+        }
+      ]
+    }
+  },
+  "SELA": {
+    "trending_up": {},
+    "trending_down": {},
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Aliyah Collins",
+        "TEAM_ABBREVIATION": "SELA",
+        "pts": 16,
+        "date": "2026-11-25",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Aliyah Collins",
+          "TEAM_ABBREVIATION": "SELA",
+          "pts": 16,
+          "date": "2026-11-25"
         }
       ]
     }
@@ -4834,295 +5061,6 @@
       ]
     }
   },
-  "MARQ": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Yu Han Lin",
-        "TEAM_ABBREVIATION": "MARQ",
-        "pts": 18,
-        "date": "2026-11-27",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Yu Han Lin",
-          "TEAM_ABBREVIATION": "MARQ",
-          "pts": 18,
-          "date": "2026-11-27"
-        }
-      ]
-    }
-  },
-  "FDU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Reese Downey",
-        "TEAM_ABBREVIATION": "FDU",
-        "pts": 10,
-        "date": "2026-11-19",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Reese Downey",
-          "TEAM_ABBREVIATION": "FDU",
-          "pts": 10,
-          "date": "2026-11-19"
-        },
-        {
-          "PLAYER_NAME": "Reese Downey",
-          "TEAM_ABBREVIATION": "FDU",
-          "pts": 17,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "GAST": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Aaliyah Baldwin",
-        "TEAM_ABBREVIATION": "GAST",
-        "pts": 8,
-        "date": "2026-11-29",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Aaliyah Baldwin",
-          "TEAM_ABBREVIATION": "GAST",
-          "pts": 8,
-          "date": "2026-11-29"
-        }
-      ]
-    }
-  },
-  "VAN": {
-    "trending_up": {
-      "PLAYER_NAME": "Olivia Jones",
-      "TEAM_ABBREVIATION": "VAN",
-      "id": "5455534",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 13.5,
-        "APG": 0.5,
-        "RPG": 3.5,
-        "BPG": 0.5,
-        "FG_PCT": 45.5
-      },
-      "avg": {
-        "PPG": 9.0,
-        "APG": 0.4,
-        "RPG": 3.1,
-        "BPG": 0.1,
-        "FG_PCT": 35.4
-      },
-      "delta": {
-        "PPG": 4.5,
-        "APG": 0.1,
-        "RPG": 0.4,
-        "BPG": 0.4,
-        "FG_PCT": 10.1
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Trinity Wilson",
-      "TEAM_ABBREVIATION": "VAN",
-      "id": "5239108",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 0.4,
-        "APG": 0.4,
-        "RPG": 0.4,
-        "BPG": 0.0,
-        "FG_PCT": 50.0
-      },
-      "delta": {
-        "PPG": -0.4,
-        "APG": -0.4,
-        "RPG": -0.4,
-        "BPG": 0.0,
-        "FG_PCT": -50.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Mikayla Blakes",
-        "TEAM_ABBREVIATION": "VAN",
-        "pts": 26,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Mikayla Blakes",
-          "TEAM_ABBREVIATION": "VAN",
-          "pts": 26,
-          "date": "2026-12-06"
-        },
-        {
-          "PLAYER_NAME": "Mia Woolfolk",
-          "TEAM_ABBREVIATION": "VAN",
-          "pts": 18,
-          "date": "2026-12-03"
-        },
-        {
-          "PLAYER_NAME": "Mia Woolfolk",
-          "TEAM_ABBREVIATION": "VAN",
-          "pts": 24,
-          "date": "2026-11-29"
-        },
-        {
-          "PLAYER_NAME": "Mia Woolfolk",
-          "TEAM_ABBREVIATION": "VAN",
-          "pts": 22,
-          "date": "2026-11-25"
-        },
-        {
-          "PLAYER_NAME": "Mia Woolfolk",
-          "TEAM_ABBREVIATION": "VAN",
-          "pts": 25,
-          "date": "2026-11-23"
-        },
-        {
-          "PLAYER_NAME": "Mia Woolfolk",
-          "TEAM_ABBREVIATION": "VAN",
-          "pts": 19,
-          "date": "2026-11-18"
-        },
-        {
-          "PLAYER_NAME": "Mikayla Blakes",
-          "TEAM_ABBREVIATION": "VAN",
-          "pts": 20,
-          "date": "2026-11-15"
-        }
-      ]
-    }
-  },
-  "DRKE": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Quinn Vice",
-        "TEAM_ABBREVIATION": "DRKE",
-        "pts": 26,
-        "date": "2026-12-01",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Quinn Vice",
-          "TEAM_ABBREVIATION": "DRKE",
-          "pts": 26,
-          "date": "2026-12-01"
-        }
-      ]
-    }
-  },
-  "FSU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Sole Williams",
-        "TEAM_ABBREVIATION": "FSU",
-        "pts": 14,
-        "date": "2026-12-06",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Sole Williams",
-          "TEAM_ABBREVIATION": "FSU",
-          "pts": 14,
-          "date": "2026-12-06"
-        }
-      ]
-    }
-  },
-  "NAU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Madison Watts",
-        "TEAM_ABBREVIATION": "NAU",
-        "pts": 10,
-        "date": "2026-11-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Madison Watts",
-          "TEAM_ABBREVIATION": "NAU",
-          "pts": 10,
-          "date": "2026-11-23"
-        }
-      ]
-    }
-  },
-  "USI": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Sophia Loden",
-        "TEAM_ABBREVIATION": "USI",
-        "pts": 21,
-        "date": "2026-11-30",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Sophia Loden",
-          "TEAM_ABBREVIATION": "USI",
-          "pts": 21,
-          "date": "2026-11-30"
-        }
-      ]
-    }
-  },
-  "CP": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Maddy Tauro",
-        "TEAM_ABBREVIATION": "CP",
-        "pts": 15,
-        "date": "2026-11-22",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Maddy Tauro",
-          "TEAM_ABBREVIATION": "CP",
-          "pts": 15,
-          "date": "2026-11-22"
-        },
-        {
-          "PLAYER_NAME": "Maddy Tauro",
-          "TEAM_ABBREVIATION": "CP",
-          "pts": 7,
-          "date": "2026-11-19"
-        }
-      ]
-    }
-  },
   "MASS": {
     "trending_up": {},
     "trending_down": {},
@@ -5140,75 +5078,6 @@
           "TEAM_ABBREVIATION": "MASS",
           "pts": 15,
           "date": "2026-11-29"
-        }
-      ]
-    }
-  },
-  "SJU": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Ny'Ceara Pryor",
-        "TEAM_ABBREVIATION": "SJU",
-        "pts": 16,
-        "date": "2026-11-24",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Ny'Ceara Pryor",
-          "TEAM_ABBREVIATION": "SJU",
-          "pts": 16,
-          "date": "2026-11-24"
-        },
-        {
-          "PLAYER_NAME": "Brooke Moore",
-          "TEAM_ABBREVIATION": "SJU",
-          "pts": 19,
-          "date": "2026-11-18"
-        }
-      ]
-    }
-  },
-  "MONM": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Divine Dibula",
-        "TEAM_ABBREVIATION": "MONM",
-        "pts": 20,
-        "date": "2026-11-24",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Divine Dibula",
-          "TEAM_ABBREVIATION": "MONM",
-          "pts": 20,
-          "date": "2026-11-24"
-        }
-      ]
-    }
-  },
-  "MORG": {
-    "trending_up": {},
-    "trending_down": {},
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Dru Carlton",
-        "TEAM_ABBREVIATION": "MORG",
-        "pts": 17,
-        "date": "2026-11-21",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Dru Carlton",
-          "TEAM_ABBREVIATION": "MORG",
-          "pts": 17,
-          "date": "2026-11-21"
         }
       ]
     }
