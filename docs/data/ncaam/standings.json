@@ -110,8 +110,8 @@
     "streak": "-"
   },
   {
-    "team": "TLSA",
-    "name": "Tulsa Golden Hurricane",
+    "team": "RICE",
+    "name": "Rice Owls",
     "conference": "American Conference",
     "wins": 0,
     "losses": 0,
@@ -120,8 +120,8 @@
     "streak": "-"
   },
   {
-    "team": "RICE",
-    "name": "Rice Owls",
+    "team": "TLSA",
+    "name": "Tulsa Golden Hurricane",
     "conference": "American Conference",
     "wins": 0,
     "losses": 0,
@@ -2780,8 +2780,8 @@
     "streak": "-"
   },
   {
-    "team": "SC",
-    "name": "South Carolina Gamecocks",
+    "team": "FLA",
+    "name": "Florida Gators",
     "conference": "Southeastern Conference",
     "wins": 0,
     "losses": 0,
@@ -2790,8 +2790,8 @@
     "streak": "-"
   },
   {
-    "team": "FLA",
-    "name": "Florida Gators",
+    "team": "SC",
+    "name": "South Carolina Gamecocks",
     "conference": "Southeastern Conference",
     "wins": 0,
     "losses": 0,
@@ -2920,16 +2920,6 @@
     "streak": "W1"
   },
   {
-    "team": "MER",
-    "name": "Mercer Bears",
-    "conference": "Southern Conference",
-    "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "-",
-    "streak": "L1"
-  },
-  {
     "team": "WCU",
     "name": "Western Carolina Catamounts",
     "conference": "Southern Conference",
@@ -2938,6 +2928,16 @@
     "pct": 1.0,
     "gb": "-",
     "streak": "L1"
+  },
+  {
+    "team": "MER",
+    "name": "Mercer Bears",
+    "conference": "Southern Conference",
+    "wins": 1,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "L2"
   },
   {
     "team": "VMI",
@@ -3200,6 +3200,16 @@
     "streak": "-"
   },
   {
+    "team": "UAPB",
+    "name": "Arkansas-Pine Bluff Golden Lions",
+    "conference": "Southwestern Athletic Conference",
+    "wins": 0,
+    "losses": 0,
+    "pct": 0.0,
+    "gb": "-",
+    "streak": "-"
+  },
+  {
     "team": "MVSU",
     "name": "Mississippi Valley State Delta Devils",
     "conference": "Southwestern Athletic Conference",
@@ -3212,16 +3222,6 @@
   {
     "team": "ALCN",
     "name": "Alcorn State Braves",
-    "conference": "Southwestern Athletic Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
-    "team": "UAPB",
-    "name": "Arkansas-Pine Bluff Golden Lions",
     "conference": "Southwestern Athletic Conference",
     "wins": 0,
     "losses": 0,
@@ -3590,8 +3590,8 @@
     "streak": "-"
   },
   {
-    "team": "PAC",
-    "name": "Pacific Tigers",
+    "team": "SF",
+    "name": "San Francisco Dons",
     "conference": "West Coast Conference",
     "wins": 0,
     "losses": 0,
@@ -3600,8 +3600,8 @@
     "streak": "-"
   },
   {
-    "team": "SF",
-    "name": "San Francisco Dons",
+    "team": "PAC",
+    "name": "Pacific Tigers",
     "conference": "West Coast Conference",
     "wins": 0,
     "losses": 0,
