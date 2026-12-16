@@ -80,16 +80,6 @@
     "streak": "L2"
   },
   {
-    "team": "CLE",
-    "name": "Cleveland Cavaliers",
-    "conference": "Eastern Conference",
-    "wins": 10,
-    "losses": 15,
-    "pct": 0.4,
-    "gb": "7.5",
-    "streak": "L3"
-  },
-  {
     "team": "CHI",
     "name": "Chicago Bulls",
     "conference": "Eastern Conference",
@@ -108,6 +98,16 @@
     "pct": 0.4,
     "gb": "7.5",
     "streak": "W1"
+  },
+  {
+    "team": "CLE",
+    "name": "Cleveland Cavaliers",
+    "conference": "Eastern Conference",
+    "wins": 10,
+    "losses": 16,
+    "pct": 0.385,
+    "gb": "8",
+    "streak": "L4"
   },
   {
     "team": "BKN",
@@ -153,11 +153,11 @@
     "team": "SA",
     "name": "San Antonio Spurs",
     "conference": "Western Conference",
-    "wins": 21,
+    "wins": 22,
     "losses": 5,
-    "pct": 0.808,
+    "pct": 0.815,
     "gb": "-",
-    "streak": "W4"
+    "streak": "W5"
   },
   {
     "team": "MIN",
@@ -166,7 +166,7 @@
     "wins": 20,
     "losses": 7,
     "pct": 0.741,
-    "gb": "1.5",
+    "gb": "2",
     "streak": "W2"
   },
   {
@@ -176,7 +176,7 @@
     "wins": 19,
     "losses": 6,
     "pct": 0.76,
-    "gb": "1.5",
+    "gb": "2",
     "streak": "W1"
   },
   {
@@ -186,7 +186,7 @@
     "wins": 19,
     "losses": 7,
     "pct": 0.731,
-    "gb": "2",
+    "gb": "2.5",
     "streak": "L2"
   },
   {
@@ -196,7 +196,7 @@
     "wins": 18,
     "losses": 9,
     "pct": 0.667,
-    "gb": "3.5",
+    "gb": "4",
     "streak": "W2"
   },
   {
@@ -206,7 +206,7 @@
     "wins": 15,
     "losses": 10,
     "pct": 0.6,
-    "gb": "5.5",
+    "gb": "6",
     "streak": "L3"
   },
   {
@@ -216,7 +216,7 @@
     "wins": 14,
     "losses": 10,
     "pct": 0.583,
-    "gb": "6",
+    "gb": "6.5",
     "streak": "W2"
   },
   {
@@ -226,7 +226,7 @@
     "wins": 14,
     "losses": 11,
     "pct": 0.56,
-    "gb": "6.5",
+    "gb": "7",
     "streak": "L1"
   },
   {
@@ -236,7 +236,7 @@
     "wins": 13,
     "losses": 10,
     "pct": 0.565,
-    "gb": "6.5",
+    "gb": "7",
     "streak": "W1"
   },
   {
@@ -246,7 +246,7 @@
     "wins": 13,
     "losses": 12,
     "pct": 0.52,
-    "gb": "7.5",
+    "gb": "8",
     "streak": "W2"
   },
   {
@@ -256,7 +256,7 @@
     "wins": 11,
     "losses": 14,
     "pct": 0.44,
-    "gb": "9.5",
+    "gb": "10",
     "streak": "W1"
   },
   {
@@ -266,7 +266,7 @@
     "wins": 8,
     "losses": 19,
     "pct": 0.296,
-    "gb": "13.5",
+    "gb": "14",
     "streak": "L1"
   },
   {
@@ -276,7 +276,7 @@
     "wins": 7,
     "losses": 20,
     "pct": 0.259,
-    "gb": "14.5",
+    "gb": "15",
     "streak": "L2"
   },
   {
@@ -286,7 +286,7 @@
     "wins": 5,
     "losses": 19,
     "pct": 0.208,
-    "gb": "15",
+    "gb": "15.5",
     "streak": "L4"
   },
   {
@@ -296,7 +296,7 @@
     "wins": 3,
     "losses": 21,
     "pct": 0.125,
-    "gb": "17",
+    "gb": "17.5",
     "streak": "L1"
   }
 ]
