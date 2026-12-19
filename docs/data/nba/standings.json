@@ -3,11 +3,11 @@
     "team": "BOS",
     "name": "Boston Celtics",
     "conference": "Eastern Conference",
-    "wins": 19,
+    "wins": 20,
     "losses": 8,
-    "pct": 0.704,
+    "pct": 0.714,
     "gb": "-",
-    "streak": "W7"
+    "streak": "W8"
   },
   {
     "team": "PHI",
@@ -16,18 +16,18 @@
     "wins": 19,
     "losses": 9,
     "pct": 0.679,
-    "gb": "0.5",
+    "gb": "1",
     "streak": "W1"
   },
   {
     "team": "MIA",
     "name": "Miami Heat",
     "conference": "Eastern Conference",
-    "wins": 17,
+    "wins": 18,
     "losses": 9,
-    "pct": 0.654,
+    "pct": 0.667,
     "gb": "1.5",
-    "streak": "L1"
+    "streak": "W1"
   },
   {
     "team": "ATL",
@@ -36,57 +36,57 @@
     "wins": 16,
     "losses": 10,
     "pct": 0.615,
-    "gb": "2.5",
+    "gb": "3",
     "streak": "W1"
   },
   {
     "team": "DET",
     "name": "Detroit Pistons",
     "conference": "Eastern Conference",
-    "wins": 15,
+    "wins": 16,
     "losses": 11,
-    "pct": 0.577,
+    "pct": 0.593,
     "gb": "3.5",
-    "streak": "L3"
+    "streak": "W1"
   },
   {
     "team": "NY",
     "name": "New York Knicks",
     "conference": "Eastern Conference",
     "wins": 15,
-    "losses": 12,
-    "pct": 0.556,
-    "gb": "4",
-    "streak": "W2"
+    "losses": 13,
+    "pct": 0.536,
+    "gb": "5",
+    "streak": "L1"
   },
   {
     "team": "ORL",
     "name": "Orlando Magic",
     "conference": "Eastern Conference",
-    "wins": 13,
+    "wins": 14,
     "losses": 12,
-    "pct": 0.52,
+    "pct": 0.538,
     "gb": "5",
-    "streak": "L1"
+    "streak": "W1"
   },
   {
     "team": "CHI",
     "name": "Chicago Bulls",
     "conference": "Eastern Conference",
-    "wins": 11,
+    "wins": 12,
     "losses": 15,
-    "pct": 0.423,
+    "pct": 0.444,
     "gb": "7.5",
-    "streak": "W1"
+    "streak": "W2"
   },
   {
-    "team": "CLE",
-    "name": "Cleveland Cavaliers",
+    "team": "TOR",
+    "name": "Toronto Raptors",
     "conference": "Eastern Conference",
     "wins": 11,
     "losses": 16,
     "pct": 0.407,
-    "gb": "8",
+    "gb": "8.5",
     "streak": "W1"
   },
   {
@@ -96,108 +96,108 @@
     "wins": 11,
     "losses": 16,
     "pct": 0.407,
-    "gb": "8",
+    "gb": "8.5",
     "streak": "L1"
   },
   {
-    "team": "TOR",
-    "name": "Toronto Raptors",
+    "team": "CLE",
+    "name": "Cleveland Cavaliers",
     "conference": "Eastern Conference",
-    "wins": 10,
-    "losses": 16,
-    "pct": 0.385,
-    "gb": "8.5",
-    "streak": "L3"
-  },
-  {
-    "team": "BKN",
-    "name": "Brooklyn Nets",
-    "conference": "Eastern Conference",
-    "wins": 9,
+    "wins": 11,
     "losses": 17,
-    "pct": 0.346,
-    "gb": "9.5",
+    "pct": 0.393,
+    "gb": "9",
     "streak": "L1"
   },
   {
     "team": "WSH",
     "name": "Washington Wizards",
     "conference": "Eastern Conference",
-    "wins": 9,
+    "wins": 10,
     "losses": 18,
-    "pct": 0.333,
+    "pct": 0.357,
     "gb": "10",
-    "streak": "L3"
+    "streak": "W1"
   },
   {
     "team": "CHA",
     "name": "Charlotte Hornets",
     "conference": "Eastern Conference",
-    "wins": 8,
+    "wins": 9,
     "losses": 17,
-    "pct": 0.32,
+    "pct": 0.346,
     "gb": "10",
-    "streak": "W3"
+    "streak": "W4"
+  },
+  {
+    "team": "BKN",
+    "name": "Brooklyn Nets",
+    "conference": "Eastern Conference",
+    "wins": 9,
+    "losses": 18,
+    "pct": 0.333,
+    "gb": "10.5",
+    "streak": "L2"
   },
   {
     "team": "MIL",
     "name": "Milwaukee Bucks",
     "conference": "Eastern Conference",
     "wins": 5,
-    "losses": 23,
-    "pct": 0.179,
-    "gb": "14.5",
-    "streak": "L5"
+    "losses": 24,
+    "pct": 0.172,
+    "gb": "15.5",
+    "streak": "L6"
   },
   {
     "team": "SA",
     "name": "San Antonio Spurs",
     "conference": "Western Conference",
     "wins": 23,
-    "losses": 5,
-    "pct": 0.821,
+    "losses": 6,
+    "pct": 0.793,
     "gb": "-",
-    "streak": "W6"
+    "streak": "L1"
   },
   {
     "team": "LAL",
     "name": "Los Angeles Lakers",
     "conference": "Western Conference",
-    "wins": 20,
+    "wins": 21,
     "losses": 6,
-    "pct": 0.769,
-    "gb": "2",
-    "streak": "W2"
+    "pct": 0.778,
+    "gb": "1",
+    "streak": "W3"
   },
   {
     "team": "HOU",
     "name": "Houston Rockets",
     "conference": "Western Conference",
-    "wins": 20,
+    "wins": 21,
     "losses": 7,
-    "pct": 0.741,
-    "gb": "2.5",
-    "streak": "W1"
+    "pct": 0.75,
+    "gb": "1.5",
+    "streak": "W2"
   },
   {
     "team": "MIN",
     "name": "Minnesota Timberwolves",
     "conference": "Western Conference",
     "wins": 20,
-    "losses": 8,
-    "pct": 0.714,
+    "losses": 9,
+    "pct": 0.69,
     "gb": "3",
-    "streak": "L1"
+    "streak": "L2"
   },
   {
     "team": "MEM",
     "name": "Memphis Grizzlies",
     "conference": "Western Conference",
     "wins": 19,
-    "losses": 9,
-    "pct": 0.679,
+    "losses": 10,
+    "pct": 0.655,
     "gb": "4",
-    "streak": "W3"
+    "streak": "L1"
   },
   {
     "team": "POR",
@@ -206,7 +206,7 @@
     "wins": 16,
     "losses": 11,
     "pct": 0.593,
-    "gb": "6.5",
+    "gb": "6",
     "streak": "W1"
   },
   {
@@ -216,7 +216,7 @@
     "wins": 15,
     "losses": 11,
     "pct": 0.577,
-    "gb": "7",
+    "gb": "6.5",
     "streak": "L1"
   },
   {
@@ -226,7 +226,7 @@
     "wins": 14,
     "losses": 11,
     "pct": 0.56,
-    "gb": "7.5",
+    "gb": "7",
     "streak": "L1"
   },
   {
@@ -234,69 +234,69 @@
     "name": "Oklahoma City Thunder",
     "conference": "Western Conference",
     "wins": 14,
-    "losses": 12,
-    "pct": 0.538,
+    "losses": 13,
+    "pct": 0.519,
     "gb": "8",
-    "streak": "W3"
+    "streak": "L1"
   },
   {
     "team": "GS",
     "name": "Golden State Warriors",
     "conference": "Western Conference",
     "wins": 14,
-    "losses": 12,
-    "pct": 0.538,
+    "losses": 13,
+    "pct": 0.519,
     "gb": "8",
-    "streak": "L2"
+    "streak": "L3"
   },
   {
     "team": "PHX",
     "name": "Phoenix Suns",
     "conference": "Western Conference",
-    "wins": 12,
+    "wins": 13,
     "losses": 14,
-    "pct": 0.462,
-    "gb": "10",
-    "streak": "W2"
+    "pct": 0.481,
+    "gb": "9",
+    "streak": "W3"
   },
   {
     "team": "NO",
     "name": "New Orleans Pelicans",
     "conference": "Western Conference",
     "wins": 8,
-    "losses": 20,
-    "pct": 0.286,
+    "losses": 21,
+    "pct": 0.276,
     "gb": "15",
-    "streak": "L2"
+    "streak": "L3"
   },
   {
     "team": "UTAH",
     "name": "Utah Jazz",
     "conference": "Western Conference",
     "wins": 7,
-    "losses": 21,
-    "pct": 0.25,
+    "losses": 22,
+    "pct": 0.241,
     "gb": "16",
-    "streak": "L3"
+    "streak": "L4"
   },
   {
     "team": "LAC",
     "name": "LA Clippers",
     "conference": "Western Conference",
     "wins": 5,
-    "losses": 20,
-    "pct": 0.2,
+    "losses": 21,
+    "pct": 0.192,
     "gb": "16.5",
-    "streak": "L5"
+    "streak": "L6"
   },
   {
     "team": "SAC",
     "name": "Sacramento Kings",
     "conference": "Western Conference",
-    "wins": 3,
+    "wins": 4,
     "losses": 22,
-    "pct": 0.12,
-    "gb": "18.5",
-    "streak": "L2"
+    "pct": 0.154,
+    "gb": "17.5",
+    "streak": "W1"
   }
 ]

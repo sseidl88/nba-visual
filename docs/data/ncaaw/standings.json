@@ -140,8 +140,8 @@
     "streak": "-"
   },
   {
-    "team": "USF",
-    "name": "South Florida Bulls",
+    "team": "UNT",
+    "name": "North Texas Mean Green",
     "conference": "American Conference",
     "wins": 0,
     "losses": 0,
@@ -150,8 +150,8 @@
     "streak": "-"
   },
   {
-    "team": "UNT",
-    "name": "North Texas Mean Green",
+    "team": "USF",
+    "name": "South Florida Bulls",
     "conference": "American Conference",
     "wins": 0,
     "losses": 0,
@@ -310,6 +310,16 @@
     "streak": "W3"
   },
   {
+    "team": "URI",
+    "name": "Rhode Island Rams",
+    "conference": "Atlantic 10 Conference",
+    "wins": 0,
+    "losses": 1,
+    "pct": 0.0,
+    "gb": "1",
+    "streak": "W2"
+  },
+  {
     "team": "DAY",
     "name": "Dayton Flyers",
     "conference": "Atlantic 10 Conference",
@@ -327,17 +337,7 @@
     "losses": 1,
     "pct": 0.0,
     "gb": "1",
-    "streak": "W2"
-  },
-  {
-    "team": "URI",
-    "name": "Rhode Island Rams",
-    "conference": "Atlantic 10 Conference",
-    "wins": 0,
-    "losses": 1,
-    "pct": 0.0,
-    "gb": "1",
-    "streak": "W1"
+    "streak": "L1"
   },
   {
     "team": "LAS",
@@ -407,7 +407,7 @@
     "losses": 0,
     "pct": 1.0,
     "gb": "0.5",
-    "streak": "W6"
+    "streak": "W7"
   },
   {
     "team": "LOU",
@@ -467,7 +467,7 @@
     "losses": 1,
     "pct": 0.5,
     "gb": "1",
-    "streak": "L3"
+    "streak": "W1"
   },
   {
     "team": "MIA",
@@ -650,16 +650,6 @@
     "streak": "-"
   },
   {
-    "team": "BAY",
-    "name": "Baylor Bears",
-    "conference": "Big 12 Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
     "team": "WVU",
     "name": "West Virginia Mountaineers",
     "conference": "Big 12 Conference",
@@ -672,6 +662,16 @@
   {
     "team": "BYU",
     "name": "BYU Cougars",
+    "conference": "Big 12 Conference",
+    "wins": 0,
+    "losses": 0,
+    "pct": 0.0,
+    "gb": "-",
+    "streak": "-"
+  },
+  {
+    "team": "BAY",
+    "name": "Baylor Bears",
     "conference": "Big 12 Conference",
     "wins": 0,
     "losses": 0,
@@ -907,7 +907,7 @@
     "losses": 0,
     "pct": 1.0,
     "gb": "-",
-    "streak": "W2"
+    "streak": "L1"
   },
   {
     "team": "MTST",
@@ -947,7 +947,7 @@
     "losses": 1,
     "pct": 0.5,
     "gb": "1",
-    "streak": "W2"
+    "streak": "W3"
   },
   {
     "team": "WEB",
@@ -967,7 +967,7 @@
     "losses": 1,
     "pct": 0.5,
     "gb": "1",
-    "streak": "L2"
+    "streak": "W1"
   },
   {
     "team": "UTU",
@@ -997,7 +997,7 @@
     "losses": 2,
     "pct": 0.0,
     "gb": "2",
-    "streak": "W2"
+    "streak": "L1"
   },
   {
     "team": "UPST",
@@ -1100,8 +1100,8 @@
     "streak": "W13"
   },
   {
-    "team": "MICH",
-    "name": "Michigan Wolverines",
+    "team": "ILL",
+    "name": "Illinois Fighting Illini",
     "conference": "Big Ten Conference",
     "wins": 1,
     "losses": 0,
@@ -1110,14 +1110,14 @@
     "streak": "W11"
   },
   {
-    "team": "ILL",
-    "name": "Illinois Fighting Illini",
+    "team": "MICH",
+    "name": "Michigan Wolverines",
     "conference": "Big Ten Conference",
     "wins": 1,
     "losses": 0,
     "pct": 1.0,
     "gb": "-",
-    "streak": "W10"
+    "streak": "W11"
   },
   {
     "team": "IOWA",
@@ -1177,7 +1177,7 @@
     "losses": 0,
     "pct": 1.0,
     "gb": "-",
-    "streak": "W4"
+    "streak": "W5"
   },
   {
     "team": "WASH",
@@ -1227,7 +1227,7 @@
     "losses": 1,
     "pct": 0.0,
     "gb": "1",
-    "streak": "W1"
+    "streak": "W2"
   },
   {
     "team": "PUR",
@@ -1290,16 +1290,6 @@
     "streak": "L1"
   },
   {
-    "team": "CSUF",
-    "name": "Cal State Fullerton Titans",
-    "conference": "Big West Conference",
-    "wins": 2,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "-",
-    "streak": "L1"
-  },
-  {
     "team": "CSUN",
     "name": "Cal State Northridge Matadors",
     "conference": "Big West Conference",
@@ -1308,6 +1298,26 @@
     "pct": 1.0,
     "gb": "-",
     "streak": "W3"
+  },
+  {
+    "team": "CSUF",
+    "name": "Cal State Fullerton Titans",
+    "conference": "Big West Conference",
+    "wins": 2,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "L2"
+  },
+  {
+    "team": "CBU",
+    "name": "California Baptist Lancers",
+    "conference": "Big West Conference",
+    "wins": 1,
+    "losses": 1,
+    "pct": 0.5,
+    "gb": "1",
+    "streak": "W1"
   },
   {
     "team": "SAC",
@@ -1320,16 +1330,6 @@
     "streak": "W1"
   },
   {
-    "team": "CBU",
-    "name": "California Baptist Lancers",
-    "conference": "Big West Conference",
-    "wins": 1,
-    "losses": 1,
-    "pct": 0.5,
-    "gb": "1",
-    "streak": "L1"
-  },
-  {
     "team": "UCI",
     "name": "UC Irvine Anteaters",
     "conference": "Big West Conference",
@@ -1337,7 +1337,7 @@
     "losses": 1,
     "pct": 0.5,
     "gb": "1",
-    "streak": "L1"
+    "streak": "L2"
   },
   {
     "team": "UVU",
@@ -1410,8 +1410,8 @@
     "streak": "-"
   },
   {
-    "team": "W&M",
-    "name": "William & Mary Tribe",
+    "team": "MONM",
+    "name": "Monmouth Hawks",
     "conference": "Coastal Athletic Association",
     "wins": 0,
     "losses": 0,
@@ -1420,8 +1420,8 @@
     "streak": "-"
   },
   {
-    "team": "MONM",
-    "name": "Monmouth Hawks",
+    "team": "W&M",
+    "name": "William & Mary Tribe",
     "conference": "Coastal Athletic Association",
     "wins": 0,
     "losses": 0,
@@ -1490,8 +1490,8 @@
     "streak": "-"
   },
   {
-    "team": "HAMP",
-    "name": "Hampton Lady Pirates",
+    "team": "NE",
+    "name": "Northeastern Huskies",
     "conference": "Coastal Athletic Association",
     "wins": 0,
     "losses": 0,
@@ -1500,8 +1500,8 @@
     "streak": "-"
   },
   {
-    "team": "NE",
-    "name": "Northeastern Huskies",
+    "team": "HAMP",
+    "name": "Hampton Lady Pirates",
     "conference": "Coastal Athletic Association",
     "wins": 0,
     "losses": 0,
@@ -1660,6 +1660,16 @@
     "streak": "L2"
   },
   {
+    "team": "PFW",
+    "name": "Purdue Fort Wayne Mastodons",
+    "conference": "Horizon League",
+    "wins": 1,
+    "losses": 1,
+    "pct": 0.5,
+    "gb": "1",
+    "streak": "W1"
+  },
+  {
     "team": "RMU",
     "name": "Robert Morris Colonials",
     "conference": "Horizon League",
@@ -1672,16 +1682,6 @@
   {
     "team": "YSU",
     "name": "Youngstown State Penguins",
-    "conference": "Horizon League",
-    "wins": 1,
-    "losses": 1,
-    "pct": 0.5,
-    "gb": "1",
-    "streak": "L2"
-  },
-  {
-    "team": "PFW",
-    "name": "Purdue Fort Wayne Mastodons",
     "conference": "Horizon League",
     "wins": 1,
     "losses": 1,
@@ -1717,7 +1717,7 @@
     "losses": 2,
     "pct": 0.0,
     "gb": "2",
-    "streak": "L5"
+    "streak": "L6"
   },
   {
     "team": "MILW",
@@ -1820,13 +1820,23 @@
     "streak": "-"
   },
   {
+    "team": "SHU",
+    "name": "Sacred Heart Pioneers",
+    "conference": "Metro Conference",
+    "wins": 1,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W1"
+  },
+  {
     "team": "FAIR",
     "name": "Fairfield Stags",
     "conference": "Metro Conference",
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1836,7 +1846,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1846,7 +1856,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1856,7 +1866,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1866,7 +1876,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1876,17 +1886,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
-    "team": "MRST",
-    "name": "Marist Red Foxes",
-    "conference": "Metro Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1896,7 +1896,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1906,7 +1906,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1916,7 +1916,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1926,17 +1926,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
-    "team": "SHU",
-    "name": "Sacred Heart Pioneers",
-    "conference": "Metro Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -1946,8 +1936,18 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
+  },
+  {
+    "team": "MRST",
+    "name": "Marist Red Foxes",
+    "conference": "Metro Conference",
+    "wins": 0,
+    "losses": 1,
+    "pct": 0.0,
+    "gb": "1",
+    "streak": "L1"
   },
   {
     "team": "M-OH",
@@ -2020,8 +2020,8 @@
     "streak": "-"
   },
   {
-    "team": "BUF",
-    "name": "Buffalo Bulls",
+    "team": "BALL",
+    "name": "Ball State Cardinals",
     "conference": "Mid-American Conference",
     "wins": 0,
     "losses": 0,
@@ -2030,8 +2030,8 @@
     "streak": "-"
   },
   {
-    "team": "BALL",
-    "name": "Ball State Cardinals",
+    "team": "BUF",
+    "name": "Buffalo Bulls",
     "conference": "Mid-American Conference",
     "wins": 0,
     "losses": 0,
@@ -2050,8 +2050,8 @@
     "streak": "-"
   },
   {
-    "team": "EMU",
-    "name": "Eastern Michigan Eagles",
+    "team": "KENT",
+    "name": "Kent State Golden Flashes",
     "conference": "Mid-American Conference",
     "wins": 0,
     "losses": 0,
@@ -2060,8 +2060,8 @@
     "streak": "-"
   },
   {
-    "team": "KENT",
-    "name": "Kent State Golden Flashes",
+    "team": "EMU",
+    "name": "Eastern Michigan Eagles",
     "conference": "Mid-American Conference",
     "wins": 0,
     "losses": 0,
@@ -2100,6 +2100,16 @@
     "streak": "-"
   },
   {
+    "team": "NCCU",
+    "name": "North Carolina Central Eagles",
+    "conference": "Mid-Eastern Athletic Conference",
+    "wins": 0,
+    "losses": 0,
+    "pct": 0.0,
+    "gb": "-",
+    "streak": "-"
+  },
+  {
     "team": "DSU",
     "name": "Delaware State Hornets",
     "conference": "Mid-Eastern Athletic Conference",
@@ -2130,16 +2140,6 @@
     "streak": "-"
   },
   {
-    "team": "NCCU",
-    "name": "North Carolina Central Eagles",
-    "conference": "Mid-Eastern Athletic Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
     "team": "MORG",
     "name": "Morgan State Lady Bears",
     "conference": "Mid-Eastern Athletic Conference",
@@ -2150,13 +2150,33 @@
     "streak": "-"
   },
   {
+    "team": "MUR",
+    "name": "Murray State Racers",
+    "conference": "Missouri Valley Conference",
+    "wins": 1,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W6"
+  },
+  {
+    "team": "DRKE",
+    "name": "Drake Bulldogs",
+    "conference": "Missouri Valley Conference",
+    "wins": 1,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "-",
+    "streak": "W3"
+  },
+  {
     "team": "ILST",
     "name": "Illinois State Redbirds",
     "conference": "Missouri Valley Conference",
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -2166,17 +2186,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
-    "team": "MUR",
-    "name": "Murray State Racers",
-    "conference": "Missouri Valley Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -2186,7 +2196,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -2196,27 +2206,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
-    "team": "INST",
-    "name": "Indiana State Sycamores",
-    "conference": "Missouri Valley Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
-    "team": "DRKE",
-    "name": "Drake Bulldogs",
-    "conference": "Missouri Valley Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -2226,7 +2216,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -2236,7 +2226,7 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
   },
   {
@@ -2246,18 +2236,28 @@
     "wins": 0,
     "losses": 0,
     "pct": 0.0,
-    "gb": "-",
+    "gb": "0.5",
     "streak": "-"
+  },
+  {
+    "team": "INST",
+    "name": "Indiana State Sycamores",
+    "conference": "Missouri Valley Conference",
+    "wins": 0,
+    "losses": 1,
+    "pct": 0.0,
+    "gb": "1",
+    "streak": "L4"
   },
   {
     "team": "EVAN",
     "name": "Evansville Purple Aces",
     "conference": "Missouri Valley Conference",
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
+    "gb": "1",
+    "streak": "L7"
   },
   {
     "team": "GCU",
@@ -2320,8 +2320,8 @@
     "streak": "-"
   },
   {
-    "team": "WYO",
-    "name": "Wyoming Cowgirls",
+    "team": "UNM",
+    "name": "New Mexico Lobos",
     "conference": "Mountain West Conference",
     "wins": 0,
     "losses": 0,
@@ -2330,8 +2330,8 @@
     "streak": "-"
   },
   {
-    "team": "UNM",
-    "name": "New Mexico Lobos",
+    "team": "WYO",
+    "name": "Wyoming Cowgirls",
     "conference": "Mountain West Conference",
     "wins": 0,
     "losses": 0,
@@ -2490,8 +2490,8 @@
     "streak": "-"
   },
   {
-    "team": "SEMO",
-    "name": "Southeast Missouri State Redhawks",
+    "team": "UTM",
+    "name": "UT Martin Skyhawks",
     "conference": "Ohio Valley Conference",
     "wins": 0,
     "losses": 0,
@@ -2500,8 +2500,8 @@
     "streak": "-"
   },
   {
-    "team": "UTM",
-    "name": "UT Martin Skyhawks",
+    "team": "SEMO",
+    "name": "Southeast Missouri State Redhawks",
     "conference": "Ohio Valley Conference",
     "wins": 0,
     "losses": 0,
@@ -2820,8 +2820,8 @@
     "streak": "-"
   },
   {
-    "team": "AUB",
-    "name": "Auburn Tigers",
+    "team": "VAN",
+    "name": "Vanderbilt Commodores",
     "conference": "Southeastern Conference",
     "wins": 0,
     "losses": 0,
@@ -2830,8 +2830,8 @@
     "streak": "-"
   },
   {
-    "team": "VAN",
-    "name": "Vanderbilt Commodores",
+    "team": "AUB",
+    "name": "Auburn Tigers",
     "conference": "Southeastern Conference",
     "wins": 0,
     "losses": 0,
@@ -2890,8 +2890,8 @@
     "streak": "-"
   },
   {
-    "team": "WCU",
-    "name": "Western Carolina Catamounts",
+    "team": "UTC",
+    "name": "Chattanooga Mocs",
     "conference": "Southern Conference",
     "wins": 0,
     "losses": 0,
@@ -2900,8 +2900,8 @@
     "streak": "-"
   },
   {
-    "team": "UTC",
-    "name": "Chattanooga Mocs",
+    "team": "WCU",
+    "name": "Western Carolina Catamounts",
     "conference": "Southern Conference",
     "wins": 0,
     "losses": 0,
@@ -3130,8 +3130,8 @@
     "streak": "-"
   },
   {
-    "team": "ALCN",
-    "name": "Alcorn State Lady Braves",
+    "team": "ALST",
+    "name": "Alabama State Lady Hornets",
     "conference": "Southwestern Athletic Conference",
     "wins": 0,
     "losses": 0,
@@ -3140,8 +3140,8 @@
     "streak": "-"
   },
   {
-    "team": "ALST",
-    "name": "Alabama State Lady Hornets",
+    "team": "ALCN",
+    "name": "Alcorn State Lady Braves",
     "conference": "Southwestern Athletic Conference",
     "wins": 0,
     "losses": 0,
@@ -3530,16 +3530,6 @@
     "streak": "-"
   },
   {
-    "team": "SF",
-    "name": "San Francisco Dons",
-    "conference": "West Coast Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
     "team": "LMU",
     "name": "Loyola Marymount Lions",
     "conference": "West Coast Conference",
@@ -3550,8 +3540,28 @@
     "streak": "-"
   },
   {
+    "team": "SF",
+    "name": "San Francisco Dons",
+    "conference": "West Coast Conference",
+    "wins": 0,
+    "losses": 0,
+    "pct": 0.0,
+    "gb": "-",
+    "streak": "-"
+  },
+  {
     "team": "SCU",
     "name": "Santa Clara Broncos",
+    "conference": "West Coast Conference",
+    "wins": 0,
+    "losses": 0,
+    "pct": 0.0,
+    "gb": "-",
+    "streak": "-"
+  },
+  {
+    "team": "PEPP",
+    "name": "Pepperdine Waves",
     "conference": "West Coast Conference",
     "wins": 0,
     "losses": 0,
@@ -3580,16 +3590,6 @@
     "streak": "-"
   },
   {
-    "team": "PEPP",
-    "name": "Pepperdine Waves",
-    "conference": "West Coast Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
     "team": "SEA",
     "name": "Seattle U Redhawks",
     "conference": "West Coast Conference",
@@ -3600,8 +3600,8 @@
     "streak": "-"
   },
   {
-    "team": "DEN",
-    "name": "Denver Pioneers",
+    "team": "PAC",
+    "name": "Pacific Tigers",
     "conference": "West Coast Conference",
     "wins": 0,
     "losses": 0,
@@ -3610,8 +3610,8 @@
     "streak": "-"
   },
   {
-    "team": "PAC",
-    "name": "Pacific Tigers",
+    "team": "DEN",
+    "name": "Denver Pioneers",
     "conference": "West Coast Conference",
     "wins": 0,
     "losses": 0,
