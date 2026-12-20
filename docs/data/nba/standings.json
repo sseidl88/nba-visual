@@ -33,11 +33,11 @@
     "team": "ATL",
     "name": "Atlanta Hawks",
     "conference": "Eastern Conference",
-    "wins": 16,
+    "wins": 17,
     "losses": 10,
-    "pct": 0.615,
-    "gb": "3",
-    "streak": "W1"
+    "pct": 0.63,
+    "gb": "2.5",
+    "streak": "W2"
   },
   {
     "team": "DET",
@@ -64,20 +64,20 @@
     "name": "Orlando Magic",
     "conference": "Eastern Conference",
     "wins": 14,
-    "losses": 12,
-    "pct": 0.538,
-    "gb": "5",
-    "streak": "W1"
+    "losses": 13,
+    "pct": 0.519,
+    "gb": "5.5",
+    "streak": "L1"
   },
   {
     "team": "CHI",
     "name": "Chicago Bulls",
     "conference": "Eastern Conference",
     "wins": 12,
-    "losses": 15,
-    "pct": 0.444,
-    "gb": "7.5",
-    "streak": "W2"
+    "losses": 16,
+    "pct": 0.429,
+    "gb": "8",
+    "streak": "L1"
   },
   {
     "team": "TOR",
@@ -120,16 +120,6 @@
     "streak": "W1"
   },
   {
-    "team": "CHA",
-    "name": "Charlotte Hornets",
-    "conference": "Eastern Conference",
-    "wins": 9,
-    "losses": 17,
-    "pct": 0.346,
-    "gb": "10",
-    "streak": "W4"
-  },
-  {
     "team": "BKN",
     "name": "Brooklyn Nets",
     "conference": "Eastern Conference",
@@ -138,6 +128,16 @@
     "pct": 0.333,
     "gb": "10.5",
     "streak": "L2"
+  },
+  {
+    "team": "CHA",
+    "name": "Charlotte Hornets",
+    "conference": "Eastern Conference",
+    "wins": 9,
+    "losses": 18,
+    "pct": 0.333,
+    "gb": "10.5",
+    "streak": "L1"
   },
   {
     "team": "MIL",
@@ -163,11 +163,11 @@
     "team": "LAL",
     "name": "Los Angeles Lakers",
     "conference": "Western Conference",
-    "wins": 21,
+    "wins": 22,
     "losses": 6,
-    "pct": 0.778,
-    "gb": "1",
-    "streak": "W3"
+    "pct": 0.786,
+    "gb": "0.5",
+    "streak": "W4"
   },
   {
     "team": "HOU",
@@ -203,6 +203,16 @@
     "team": "POR",
     "name": "Portland Trail Blazers",
     "conference": "Western Conference",
+    "wins": 17,
+    "losses": 11,
+    "pct": 0.607,
+    "gb": "5.5",
+    "streak": "W2"
+  },
+  {
+    "team": "DAL",
+    "name": "Dallas Mavericks",
+    "conference": "Western Conference",
     "wins": 16,
     "losses": 11,
     "pct": 0.593,
@@ -210,24 +220,14 @@
     "streak": "W1"
   },
   {
-    "team": "DAL",
-    "name": "Dallas Mavericks",
-    "conference": "Western Conference",
-    "wins": 15,
-    "losses": 11,
-    "pct": 0.577,
-    "gb": "6.5",
-    "streak": "L1"
-  },
-  {
     "team": "DEN",
     "name": "Denver Nuggets",
     "conference": "Western Conference",
     "wins": 14,
-    "losses": 11,
-    "pct": 0.56,
-    "gb": "7",
-    "streak": "L1"
+    "losses": 12,
+    "pct": 0.538,
+    "gb": "7.5",
+    "streak": "L2"
   },
   {
     "team": "OKC",
