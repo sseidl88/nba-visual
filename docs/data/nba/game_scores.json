@@ -1,29 +1,65 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "games": [
     {
-      "home": "CHA",
+      "home": "BKN",
+      "home_score": 105,
+      "away": "WSH",
+      "away_score": 102
+    },
+    {
+      "home": "TOR",
       "home_score": 108,
-      "away": "POR",
-      "away_score": 119
+      "away": "HOU",
+      "away_score": 106
     },
     {
-      "home": "ATL",
-      "home_score": 99,
-      "away": "ORL",
-      "away_score": 91
+      "home": "MEM",
+      "home_score": 96,
+      "away": "PHX",
+      "away_score": 105
     },
     {
-      "home": "DAL",
-      "home_score": 128,
-      "away": "CHI",
+      "home": "CLE",
+      "home_score": 119,
+      "away": "UTAH",
+      "away_score": 115
+    },
+    {
+      "home": "MIA",
+      "home_score": 119,
+      "away": "SAC",
       "away_score": 107
     },
     {
-      "home": "DEN",
-      "home_score": 106,
-      "away": "LAL",
-      "away_score": 114
+      "home": "ATL",
+      "home_score": 110,
+      "away": "OKC",
+      "away_score": 120
+    },
+    {
+      "home": "NO",
+      "home_score": 96,
+      "away": "SA",
+      "away_score": 109
+    },
+    {
+      "home": "BOS",
+      "home_score": 118,
+      "away": "DET",
+      "away_score": 115
+    },
+    {
+      "home": "MIL",
+      "home_score": 101,
+      "away": "GS",
+      "away_score": 116
+    },
+    {
+      "home": "LAC",
+      "home_score": 124,
+      "away": "IND",
+      "away_score": 132
     }
   ]
 }
