@@ -690,6 +690,16 @@
     "streak": "-"
   },
   {
+    "team": "ASU",
+    "name": "Arizona State Sun Devils",
+    "conference": "Big 12 Conference",
+    "wins": 0,
+    "losses": 0,
+    "pct": 0.0,
+    "gb": "-",
+    "streak": "-"
+  },
+  {
     "team": "ISU",
     "name": "Iowa State Cyclones",
     "conference": "Big 12 Conference",
@@ -702,16 +712,6 @@
   {
     "team": "OKST",
     "name": "Oklahoma State Cowboys",
-    "conference": "Big 12 Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "-",
-    "streak": "-"
-  },
-  {
-    "team": "ASU",
-    "name": "Arizona State Sun Devils",
     "conference": "Big 12 Conference",
     "wins": 0,
     "losses": 0,
@@ -780,34 +780,44 @@
     "streak": "-"
   },
   {
-    "team": "HALL",
-    "name": "Seton Hall Pirates",
-    "conference": "Big East Conference",
-    "wins": 1,
-    "losses": 0,
-    "pct": 1.0,
-    "gb": "-",
-    "streak": "W9"
-  },
-  {
     "team": "SJU",
     "name": "St. John's Red Storm",
     "conference": "Big East Conference",
-    "wins": 1,
+    "wins": 2,
     "losses": 0,
     "pct": 1.0,
     "gb": "-",
-    "streak": "W1"
+    "streak": "W2"
   },
   {
     "team": "MARQ",
     "name": "Marquette Golden Eagles",
     "conference": "Big East Conference",
-    "wins": 1,
+    "wins": 2,
     "losses": 0,
     "pct": 1.0,
     "gb": "-",
-    "streak": "W5"
+    "streak": "W6"
+  },
+  {
+    "team": "CONN",
+    "name": "UConn Huskies",
+    "conference": "Big East Conference",
+    "wins": 1,
+    "losses": 0,
+    "pct": 1.0,
+    "gb": "0.5",
+    "streak": "W1"
+  },
+  {
+    "team": "HALL",
+    "name": "Seton Hall Pirates",
+    "conference": "Big East Conference",
+    "wins": 1,
+    "losses": 1,
+    "pct": 0.5,
+    "gb": "1",
+    "streak": "L1"
   },
   {
     "team": "XAV",
@@ -816,7 +826,7 @@
     "wins": 1,
     "losses": 1,
     "pct": 0.5,
-    "gb": "0.5",
+    "gb": "1",
     "streak": "W1"
   },
   {
@@ -826,7 +836,7 @@
     "wins": 1,
     "losses": 1,
     "pct": 0.5,
-    "gb": "0.5",
+    "gb": "1",
     "streak": "L1"
   },
   {
@@ -836,7 +846,7 @@
     "wins": 1,
     "losses": 1,
     "pct": 0.5,
-    "gb": "0.5",
+    "gb": "1",
     "streak": "W1"
   },
   {
@@ -846,18 +856,8 @@
     "wins": 1,
     "losses": 1,
     "pct": 0.5,
-    "gb": "0.5",
+    "gb": "1",
     "streak": "L2"
-  },
-  {
-    "team": "CONN",
-    "name": "UConn Huskies",
-    "conference": "Big East Conference",
-    "wins": 0,
-    "losses": 0,
-    "pct": 0.0,
-    "gb": "0.5",
-    "streak": "-"
   },
   {
     "team": "DEP",
@@ -866,7 +866,7 @@
     "wins": 0,
     "losses": 1,
     "pct": 0.0,
-    "gb": "1",
+    "gb": "1.5",
     "streak": "W1"
   },
   {
@@ -874,20 +874,20 @@
     "name": "Georgetown Hoyas",
     "conference": "Big East Conference",
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "pct": 0.0,
-    "gb": "1",
-    "streak": "L1"
+    "gb": "2",
+    "streak": "L2"
   },
   {
     "team": "BTLR",
     "name": "Butler Bulldogs",
     "conference": "Big East Conference",
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "pct": 0.0,
-    "gb": "1",
-    "streak": "W2"
+    "gb": "2",
+    "streak": "L1"
   },
   {
     "team": "PRST",
@@ -977,7 +977,7 @@
     "losses": 2,
     "pct": 0.0,
     "gb": "2",
-    "streak": "W1"
+    "streak": "L1"
   },
   {
     "team": "EWU",
@@ -1717,7 +1717,7 @@
     "losses": 2,
     "pct": 0.0,
     "gb": "2",
-    "streak": "L1"
+    "streak": "L2"
   },
   {
     "team": "MILW",
@@ -1987,7 +1987,7 @@
     "losses": 1,
     "pct": 0.75,
     "gb": "1",
-    "streak": "W4"
+    "streak": "W5"
   },
   {
     "team": "WMU",
@@ -2420,8 +2420,8 @@
     "streak": "-"
   },
   {
-    "team": "CHST",
-    "name": "Chicago State Cougars",
+    "team": "WAG",
+    "name": "Wagner Seahawks",
     "conference": "Northeast Conference",
     "wins": 0,
     "losses": 0,
@@ -2430,8 +2430,8 @@
     "streak": "-"
   },
   {
-    "team": "WAG",
-    "name": "Wagner Seahawks",
+    "team": "CHST",
+    "name": "Chicago State Cougars",
     "conference": "Northeast Conference",
     "wins": 0,
     "losses": 0,
@@ -2540,8 +2540,8 @@
     "streak": "W1"
   },
   {
-    "team": "ORST",
-    "name": "Oregon State Beavers",
+    "team": "TXST",
+    "name": "Texas State Bobcats",
     "conference": "Pac-12 Conference",
     "wins": 0,
     "losses": 0,
@@ -2550,8 +2550,8 @@
     "streak": "-"
   },
   {
-    "team": "TXST",
-    "name": "Texas State Bobcats",
+    "team": "ORST",
+    "name": "Oregon State Beavers",
     "conference": "Pac-12 Conference",
     "wins": 0,
     "losses": 0,
@@ -3037,7 +3037,7 @@
     "losses": 1,
     "pct": 0.75,
     "gb": "1",
-    "streak": "L1"
+    "streak": "L2"
   },
   {
     "team": "NWST",
@@ -3387,7 +3387,7 @@
     "losses": 1,
     "pct": 0.5,
     "gb": "1",
-    "streak": "L1"
+    "streak": "W1"
   },
   {
     "team": "GAST",

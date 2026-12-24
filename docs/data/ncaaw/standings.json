@@ -357,7 +357,7 @@
     "losses": 1,
     "pct": 0.0,
     "gb": "1",
-    "streak": "L2"
+    "streak": "W1"
   },
   {
     "team": "VT",
@@ -467,7 +467,7 @@
     "losses": 1,
     "pct": 0.5,
     "gb": "1",
-    "streak": "L1"
+    "streak": "W1"
   },
   {
     "team": "BC",
@@ -800,8 +800,8 @@
     "streak": "W8"
   },
   {
-    "team": "VILL",
-    "name": "Villanova Wildcats",
+    "team": "CONN",
+    "name": "UConn Huskies",
     "conference": "Big East Conference",
     "wins": 3,
     "losses": 0,
@@ -810,23 +810,33 @@
     "streak": "W1"
   },
   {
-    "team": "CONN",
-    "name": "UConn Huskies",
+    "team": "XAV",
+    "name": "Xavier Musketeers",
     "conference": "Big East Conference",
-    "wins": 2,
-    "losses": 0,
-    "pct": 1.0,
+    "wins": 3,
+    "losses": 1,
+    "pct": 0.75,
+    "gb": "1",
+    "streak": "W2"
+  },
+  {
+    "team": "VILL",
+    "name": "Villanova Wildcats",
+    "conference": "Big East Conference",
+    "wins": 3,
+    "losses": 1,
+    "pct": 0.75,
     "gb": "1",
     "streak": "L1"
   },
   {
-    "team": "XAV",
-    "name": "Xavier Musketeers",
+    "team": "GTWN",
+    "name": "Georgetown Hoyas",
     "conference": "Big East Conference",
     "wins": 2,
-    "losses": 1,
-    "pct": 0.667,
-    "gb": "1.5",
+    "losses": 2,
+    "pct": 0.5,
+    "gb": "2",
     "streak": "W1"
   },
   {
@@ -840,33 +850,13 @@
     "streak": "L1"
   },
   {
-    "team": "GTWN",
-    "name": "Georgetown Hoyas",
-    "conference": "Big East Conference",
-    "wins": 1,
-    "losses": 2,
-    "pct": 0.333,
-    "gb": "2.5",
-    "streak": "L2"
-  },
-  {
     "team": "HALL",
     "name": "Seton Hall Pirates",
     "conference": "Big East Conference",
     "wins": 1,
-    "losses": 2,
-    "pct": 0.333,
-    "gb": "2.5",
-    "streak": "W1"
-  },
-  {
-    "team": "PROV",
-    "name": "Providence Friars",
-    "conference": "Big East Conference",
-    "wins": 0,
     "losses": 3,
-    "pct": 0.0,
-    "gb": "3.5",
+    "pct": 0.25,
+    "gb": "3",
     "streak": "L1"
   },
   {
@@ -888,6 +878,16 @@
     "pct": 0.0,
     "gb": "4",
     "streak": "W1"
+  },
+  {
+    "team": "PROV",
+    "name": "Providence Friars",
+    "conference": "Big East Conference",
+    "wins": 0,
+    "losses": 4,
+    "pct": 0.0,
+    "gb": "4",
+    "streak": "L2"
   },
   {
     "team": "IDHO",
@@ -1010,8 +1010,8 @@
     "streak": "-"
   },
   {
-    "team": "HPU",
-    "name": "High Point Panthers",
+    "team": "RAD",
+    "name": "Radford Highlanders",
     "conference": "Big South Conference",
     "wins": 0,
     "losses": 0,
@@ -1020,8 +1020,8 @@
     "streak": "-"
   },
   {
-    "team": "RAD",
-    "name": "Radford Highlanders",
+    "team": "HPU",
+    "name": "High Point Panthers",
     "conference": "Big South Conference",
     "wins": 0,
     "losses": 0,
@@ -2070,8 +2070,8 @@
     "streak": "-"
   },
   {
-    "team": "SCST",
-    "name": "South Carolina State Lady Bulldogs",
+    "team": "NORF",
+    "name": "Norfolk State Spartans",
     "conference": "Mid-Eastern Athletic Conference",
     "wins": 0,
     "losses": 0,
@@ -2080,8 +2080,8 @@
     "streak": "-"
   },
   {
-    "team": "NORF",
-    "name": "Norfolk State Spartans",
+    "team": "SCST",
+    "name": "South Carolina State Lady Bulldogs",
     "conference": "Mid-Eastern Athletic Conference",
     "wins": 0,
     "losses": 0,
@@ -2560,8 +2560,8 @@
     "streak": "-"
   },
   {
-    "team": "CSU",
-    "name": "Colorado State Rams",
+    "team": "ORST",
+    "name": "Oregon State Beavers",
     "conference": "Pac-12 Conference",
     "wins": 0,
     "losses": 0,
@@ -2570,8 +2570,8 @@
     "streak": "-"
   },
   {
-    "team": "ORST",
-    "name": "Oregon State Beavers",
+    "team": "CSU",
+    "name": "Colorado State Rams",
     "conference": "Pac-12 Conference",
     "wins": 0,
     "losses": 0,
@@ -2987,7 +2987,7 @@
     "losses": 0,
     "pct": 1.0,
     "gb": "-",
-    "streak": "W6"
+    "streak": "L1"
   },
   {
     "team": "SFA",
