@@ -257,6 +257,45 @@
     }
   },
   {
+    "PLAYER_NAME": "Madison Booker",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5175792",
+    "PPG": 25.2,
+    "APG": 3.2,
+    "RPG": 6.2,
+    "BPG": 1.8,
+    "FG_PCT": 49.3,
+    "TS_PCT": 61.6,
+    "games": 4,
+    "w7": {
+      "PPG": 29.5,
+      "APG": 4.0,
+      "RPG": 7.0,
+      "BPG": 2.5,
+      "FG_PCT": 50.0,
+      "TS_PCT": 77.6,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 25.2,
+      "APG": 3.2,
+      "RPG": 6.2,
+      "BPG": 1.8,
+      "FG_PCT": 49.3,
+      "TS_PCT": 61.6,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 22.8,
+      "APG": 4.4,
+      "RPG": 6.2,
+      "BPG": 1.1,
+      "FG_PCT": 54.1,
+      "TS_PCT": 64.4,
+      "games": 8
+    }
+  },
+  {
     "PLAYER_NAME": "Nya Smith",
     "TEAM_ABBREVIATION": "UGA",
     "id": "5243531",
@@ -416,13 +455,13 @@
     "TS_PCT": 59.2,
     "games": 3,
     "w7": {
-      "PPG": 16.5,
-      "APG": 3.5,
-      "RPG": 3.0,
-      "BPG": 1.5,
-      "FG_PCT": 48.3,
-      "TS_PCT": 56.9,
-      "games": 2
+      "PPG": 15.0,
+      "APG": 3.0,
+      "RPG": 5.0,
+      "BPG": 3.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 24.0,
@@ -565,45 +604,6 @@
       "FG_PCT": 43.5,
       "TS_PCT": 52.2,
       "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Madison Booker",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5175792",
-    "PPG": 23.6,
-    "APG": 4.6,
-    "RPG": 6.6,
-    "BPG": 1.6,
-    "FG_PCT": 52.6,
-    "TS_PCT": 64.6,
-    "games": 5,
-    "w7": {
-      "PPG": 29.5,
-      "APG": 4.0,
-      "RPG": 7.0,
-      "BPG": 2.5,
-      "FG_PCT": 50.0,
-      "TS_PCT": 77.6,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 23.6,
-      "APG": 4.6,
-      "RPG": 6.6,
-      "BPG": 1.6,
-      "FG_PCT": 52.6,
-      "TS_PCT": 64.6,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 22.8,
-      "APG": 4.4,
-      "RPG": 6.2,
-      "BPG": 1.1,
-      "FG_PCT": 54.1,
-      "TS_PCT": 64.4,
-      "games": 8
     }
   },
   {
@@ -775,6 +775,37 @@
       "FG_PCT": 40.0,
       "TS_PCT": 55.1,
       "games": 1
+    }
+  },
+  {
+    "PLAYER_NAME": "Amina Gray",
+    "TEAM_ABBREVIATION": "ARST",
+    "id": "5175837",
+    "PPG": 23.0,
+    "APG": 5.0,
+    "RPG": 2.0,
+    "BPG": 0.0,
+    "FG_PCT": 47.1,
+    "TS_PCT": 67.6,
+    "games": 1,
+    "w7": null,
+    "w14": {
+      "PPG": 23.0,
+      "APG": 5.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 47.1,
+      "TS_PCT": 67.6,
+      "games": 1
+    },
+    "w30": {
+      "PPG": 15.0,
+      "APG": 2.5,
+      "RPG": 2.5,
+      "BPG": 0.0,
+      "FG_PCT": 38.5,
+      "TS_PCT": 55.8,
+      "games": 2
     }
   },
   {
@@ -1333,15 +1364,7 @@
     "FG_PCT": 50.0,
     "TS_PCT": 55.6,
     "games": 1,
-    "w7": {
-      "PPG": 20.0,
-      "APG": 1.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 55.6,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 20.0,
       "APG": 1.0,
@@ -1390,6 +1413,45 @@
       "FG_PCT": 63.6,
       "TS_PCT": 64.9,
       "games": 1
+    }
+  },
+  {
+    "PLAYER_NAME": "Clara Silva",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5239079",
+    "PPG": 19.5,
+    "APG": 1.5,
+    "RPG": 8.0,
+    "BPG": 1.5,
+    "FG_PCT": 54.2,
+    "TS_PCT": 64.7,
+    "games": 2,
+    "w7": {
+      "PPG": 22.0,
+      "APG": 0.0,
+      "RPG": 10.0,
+      "BPG": 1.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 68.8,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 19.5,
+      "APG": 1.5,
+      "RPG": 8.0,
+      "BPG": 1.5,
+      "FG_PCT": 54.2,
+      "TS_PCT": 64.7,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 18.8,
+      "APG": 0.6,
+      "RPG": 6.4,
+      "BPG": 1.6,
+      "FG_PCT": 60.3,
+      "TS_PCT": 64.7,
+      "games": 5
     }
   },
   {
@@ -1568,45 +1630,6 @@
       "BPG": 3.0,
       "FG_PCT": 49.2,
       "TS_PCT": 55.7,
-      "games": 5
-    }
-  },
-  {
-    "PLAYER_NAME": "Clara Silva",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5239079",
-    "PPG": 18.0,
-    "APG": 1.0,
-    "RPG": 6.3,
-    "BPG": 2.0,
-    "FG_PCT": 54.3,
-    "TS_PCT": 62.9,
-    "games": 3,
-    "w7": {
-      "PPG": 22.0,
-      "APG": 0.0,
-      "RPG": 10.0,
-      "BPG": 1.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 68.8,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 18.0,
-      "APG": 1.0,
-      "RPG": 6.3,
-      "BPG": 2.0,
-      "FG_PCT": 54.3,
-      "TS_PCT": 62.9,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 18.8,
-      "APG": 0.6,
-      "RPG": 6.4,
-      "BPG": 1.6,
-      "FG_PCT": 60.3,
-      "TS_PCT": 64.7,
       "games": 5
     }
   },
@@ -1805,6 +1828,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Aniyah Ruddock",
+    "TEAM_ABBREVIATION": "ARST",
+    "id": "5315034",
+    "PPG": 18.0,
+    "APG": 3.0,
+    "RPG": 2.0,
+    "BPG": 0.0,
+    "FG_PCT": 85.7,
+    "TS_PCT": 128.6,
+    "games": 1,
+    "w7": null,
+    "w14": {
+      "PPG": 18.0,
+      "APG": 3.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 85.7,
+      "TS_PCT": 128.6,
+      "games": 1
+    },
+    "w30": {
+      "PPG": 12.0,
+      "APG": 1.5,
+      "RPG": 1.5,
+      "BPG": 0.0,
+      "FG_PCT": 61.5,
+      "TS_PCT": 92.3,
+      "games": 2
+    }
+  },
+  {
     "PLAYER_NAME": "Sophia Mindermann",
     "TEAM_ABBREVIATION": "PAC",
     "id": "5315515",
@@ -1991,6 +2045,45 @@
     }
   },
   {
+    "PLAYER_NAME": "Gretchen Dolan",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5175679",
+    "PPG": 17.8,
+    "APG": 2.5,
+    "RPG": 5.8,
+    "BPG": 0.8,
+    "FG_PCT": 44.2,
+    "TS_PCT": 62.9,
+    "games": 4,
+    "w7": {
+      "PPG": 23.0,
+      "APG": 2.0,
+      "RPG": 5.3,
+      "BPG": 0.7,
+      "FG_PCT": 52.4,
+      "TS_PCT": 82.1,
+      "games": 3
+    },
+    "w14": {
+      "PPG": 17.8,
+      "APG": 2.5,
+      "RPG": 5.8,
+      "BPG": 0.8,
+      "FG_PCT": 44.2,
+      "TS_PCT": 62.9,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 16.1,
+      "APG": 1.9,
+      "RPG": 4.0,
+      "BPG": 0.5,
+      "FG_PCT": 47.4,
+      "TS_PCT": 62.9,
+      "games": 8
+    }
+  },
+  {
     "PLAYER_NAME": "Gal Raviv",
     "TEAM_ABBREVIATION": "MIA",
     "id": "5242255",
@@ -2033,13 +2126,13 @@
     "TS_PCT": 56.1,
     "games": 2,
     "w7": {
-      "PPG": 17.0,
-      "APG": 0.5,
-      "RPG": 1.5,
-      "BPG": 0.5,
-      "FG_PCT": 51.7,
-      "TS_PCT": 58.6,
-      "games": 2
+      "PPG": 13.0,
+      "APG": 1.0,
+      "RPG": 2.0,
+      "BPG": 1.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 65.0,
+      "games": 1
     },
     "w14": {
       "PPG": 17.0,
@@ -2232,6 +2325,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Crislyn Rose",
+    "TEAM_ABBREVIATION": "ARST",
+    "id": "5174718",
+    "PPG": 17.0,
+    "APG": 9.0,
+    "RPG": 4.0,
+    "BPG": 1.0,
+    "FG_PCT": 77.8,
+    "TS_PCT": 86.0,
+    "games": 1,
+    "w7": null,
+    "w14": {
+      "PPG": 17.0,
+      "APG": 9.0,
+      "RPG": 4.0,
+      "BPG": 1.0,
+      "FG_PCT": 77.8,
+      "TS_PCT": 86.0,
+      "games": 1
+    },
+    "w30": {
+      "PPG": 13.5,
+      "APG": 6.0,
+      "RPG": 3.0,
+      "BPG": 0.5,
+      "FG_PCT": 47.6,
+      "TS_PCT": 57.1,
+      "games": 2
+    }
+  },
+  {
     "PLAYER_NAME": "Lina Fimbo",
     "TEAM_ABBREVIATION": "RGV",
     "id": "5462344",
@@ -2260,84 +2384,6 @@
       "FG_PCT": 63.6,
       "TS_PCT": 74.3,
       "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Breya Cunningham",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5175870",
-    "PPG": 16.8,
-    "APG": 0.6,
-    "RPG": 7.0,
-    "BPG": 0.8,
-    "FG_PCT": 70.4,
-    "TS_PCT": 71.9,
-    "games": 5,
-    "w7": {
-      "PPG": 15.5,
-      "APG": 0.5,
-      "RPG": 6.0,
-      "BPG": 0.5,
-      "FG_PCT": 63.6,
-      "TS_PCT": 70.5,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 16.8,
-      "APG": 0.6,
-      "RPG": 7.0,
-      "BPG": 0.8,
-      "FG_PCT": 70.4,
-      "TS_PCT": 71.9,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 14.0,
-      "APG": 0.4,
-      "RPG": 6.8,
-      "BPG": 0.6,
-      "FG_PCT": 72.5,
-      "TS_PCT": 72.8,
-      "games": 8
-    }
-  },
-  {
-    "PLAYER_NAME": "Avery Howell",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5239666",
-    "PPG": 16.8,
-    "APG": 1.2,
-    "RPG": 4.5,
-    "BPG": 0.8,
-    "FG_PCT": 69.4,
-    "TS_PCT": 84.8,
-    "games": 4,
-    "w7": {
-      "PPG": 15.0,
-      "APG": 1.0,
-      "RPG": 1.5,
-      "BPG": 0.0,
-      "FG_PCT": 91.7,
-      "TS_PCT": 125.0,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 16.8,
-      "APG": 1.2,
-      "RPG": 4.5,
-      "BPG": 0.8,
-      "FG_PCT": 69.4,
-      "TS_PCT": 84.8,
-      "games": 4
-    },
-    "w30": {
-      "PPG": 17.7,
-      "APG": 1.0,
-      "RPG": 5.0,
-      "BPG": 0.5,
-      "FG_PCT": 60.0,
-      "TS_PCT": 74.9,
-      "games": 6
     }
   },
   {
@@ -2391,13 +2437,13 @@
     "TS_PCT": 52.1,
     "games": 3,
     "w7": {
-      "PPG": 15.5,
+      "PPG": 18.0,
       "APG": 2.0,
-      "RPG": 2.5,
+      "RPG": 2.0,
       "BPG": 0.0,
-      "FG_PCT": 40.7,
-      "TS_PCT": 57.4,
-      "games": 2
+      "FG_PCT": 40.0,
+      "TS_PCT": 60.0,
+      "games": 1
     },
     "w14": {
       "PPG": 16.7,
@@ -2458,42 +2504,81 @@
     }
   },
   {
-    "PLAYER_NAME": "Gretchen Dolan",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5175679",
-    "PPG": 16.2,
-    "APG": 2.2,
-    "RPG": 4.8,
-    "BPG": 0.6,
-    "FG_PCT": 43.1,
-    "TS_PCT": 58.4,
-    "games": 5,
+    "PLAYER_NAME": "Breya Cunningham",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5175870",
+    "PPG": 16.5,
+    "APG": 0.8,
+    "RPG": 7.8,
+    "BPG": 0.8,
+    "FG_PCT": 68.2,
+    "TS_PCT": 69.4,
+    "games": 4,
     "w7": {
-      "PPG": 23.0,
-      "APG": 2.0,
-      "RPG": 5.3,
-      "BPG": 0.7,
-      "FG_PCT": 52.4,
-      "TS_PCT": 82.1,
-      "games": 3
+      "PPG": 15.5,
+      "APG": 0.5,
+      "RPG": 6.0,
+      "BPG": 0.5,
+      "FG_PCT": 63.6,
+      "TS_PCT": 70.5,
+      "games": 2
     },
     "w14": {
-      "PPG": 16.2,
-      "APG": 2.2,
-      "RPG": 4.8,
-      "BPG": 0.6,
-      "FG_PCT": 43.1,
-      "TS_PCT": 58.4,
-      "games": 5
+      "PPG": 16.5,
+      "APG": 0.8,
+      "RPG": 7.8,
+      "BPG": 0.8,
+      "FG_PCT": 68.2,
+      "TS_PCT": 69.4,
+      "games": 4
     },
     "w30": {
-      "PPG": 16.1,
-      "APG": 1.9,
-      "RPG": 4.0,
-      "BPG": 0.5,
-      "FG_PCT": 47.4,
-      "TS_PCT": 62.9,
+      "PPG": 14.0,
+      "APG": 0.4,
+      "RPG": 6.8,
+      "BPG": 0.6,
+      "FG_PCT": 72.5,
+      "TS_PCT": 72.8,
       "games": 8
+    }
+  },
+  {
+    "PLAYER_NAME": "Avery Howell",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5239666",
+    "PPG": 16.3,
+    "APG": 1.3,
+    "RPG": 3.3,
+    "BPG": 0.0,
+    "FG_PCT": 66.7,
+    "TS_PCT": 81.4,
+    "games": 3,
+    "w7": {
+      "PPG": 1.0,
+      "APG": 1.0,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 16.3,
+      "APG": 1.3,
+      "RPG": 3.3,
+      "BPG": 0.0,
+      "FG_PCT": 66.7,
+      "TS_PCT": 81.4,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 17.7,
+      "APG": 1.0,
+      "RPG": 5.0,
+      "BPG": 0.5,
+      "FG_PCT": 60.0,
+      "TS_PCT": 74.9,
+      "games": 6
     }
   },
   {
@@ -3275,37 +3360,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Amina Gray",
-    "TEAM_ABBREVIATION": "ARST",
-    "id": "5175837",
-    "PPG": 15.0,
-    "APG": 2.5,
-    "RPG": 2.5,
-    "BPG": 0.0,
-    "FG_PCT": 38.5,
-    "TS_PCT": 55.8,
-    "games": 2,
-    "w7": null,
-    "w14": {
-      "PPG": 15.0,
-      "APG": 2.5,
-      "RPG": 2.5,
-      "BPG": 0.0,
-      "FG_PCT": 38.5,
-      "TS_PCT": 55.8,
-      "games": 2
-    },
-    "w30": {
-      "PPG": 15.0,
-      "APG": 2.5,
-      "RPG": 2.5,
-      "BPG": 0.0,
-      "FG_PCT": 38.5,
-      "TS_PCT": 55.8,
-      "games": 2
-    }
-  },
-  {
     "PLAYER_NAME": "Jania Akins",
     "TEAM_ABBREVIATION": "CAN",
     "id": "5243541",
@@ -3333,37 +3387,6 @@
       "BPG": 0.0,
       "FG_PCT": 55.6,
       "TS_PCT": 72.7,
-      "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Nevaeh Caffey",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5311540",
-    "PPG": 15.0,
-    "APG": 4.0,
-    "RPG": 1.0,
-    "BPG": 0.0,
-    "FG_PCT": 45.5,
-    "TS_PCT": 56.8,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 15.0,
-      "APG": 4.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 45.5,
-      "TS_PCT": 56.8,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 15.0,
-      "APG": 4.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 45.5,
-      "TS_PCT": 56.8,
       "games": 1
     }
   },
@@ -3676,45 +3699,6 @@
       "BPG": 2.8,
       "FG_PCT": 59.2,
       "TS_PCT": 64.2,
-      "games": 5
-    }
-  },
-  {
-    "PLAYER_NAME": "Lara Somfai",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5312419",
-    "PPG": 14.0,
-    "APG": 1.0,
-    "RPG": 8.3,
-    "BPG": 0.7,
-    "FG_PCT": 42.9,
-    "TS_PCT": 55.8,
-    "games": 3,
-    "w7": {
-      "PPG": 7.0,
-      "APG": 2.0,
-      "RPG": 8.0,
-      "BPG": 0.0,
-      "FG_PCT": 30.0,
-      "TS_PCT": 35.0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 14.0,
-      "APG": 1.0,
-      "RPG": 8.3,
-      "BPG": 0.7,
-      "FG_PCT": 42.9,
-      "TS_PCT": 55.8,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 10.2,
-      "APG": 0.8,
-      "RPG": 7.4,
-      "BPG": 1.4,
-      "FG_PCT": 37.0,
-      "TS_PCT": 50.6,
       "games": 5
     }
   },
@@ -4293,6 +4277,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Ta'Niyah Davis",
+    "TEAM_ABBREVIATION": "ARST",
+    "id": "5457688",
+    "PPG": 14.0,
+    "APG": 0.0,
+    "RPG": 3.0,
+    "BPG": 0.0,
+    "FG_PCT": 45.5,
+    "TS_PCT": 63.6,
+    "games": 1,
+    "w7": null,
+    "w14": {
+      "PPG": 14.0,
+      "APG": 0.0,
+      "RPG": 3.0,
+      "BPG": 0.0,
+      "FG_PCT": 45.5,
+      "TS_PCT": 63.6,
+      "games": 1
+    },
+    "w30": {
+      "PPG": 7.0,
+      "APG": 0.0,
+      "RPG": 3.5,
+      "BPG": 0.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 46.7,
+      "games": 2
+    }
+  },
+  {
     "PLAYER_NAME": "JoJo Nworie",
     "TEAM_ABBREVIATION": "PAC",
     "id": "5106172",
@@ -4386,34 +4401,42 @@
     }
   },
   {
-    "PLAYER_NAME": "McKenzie Mathurin",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5311557",
-    "PPG": 14.0,
-    "APG": 1.0,
-    "RPG": 1.0,
+    "PLAYER_NAME": "Aaliyah Guyton",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5240176",
+    "PPG": 13.8,
+    "APG": 4.8,
+    "RPG": 3.5,
     "BPG": 0.0,
-    "FG_PCT": 44.4,
-    "TS_PCT": 65.1,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 14.0,
-      "APG": 1.0,
-      "RPG": 1.0,
+    "FG_PCT": 42.1,
+    "TS_PCT": 60.5,
+    "games": 4,
+    "w7": {
+      "PPG": 16.0,
+      "APG": 4.3,
+      "RPG": 3.7,
       "BPG": 0.0,
-      "FG_PCT": 44.4,
-      "TS_PCT": 65.1,
-      "games": 1
+      "FG_PCT": 43.8,
+      "TS_PCT": 75.0,
+      "games": 3
+    },
+    "w14": {
+      "PPG": 13.8,
+      "APG": 4.8,
+      "RPG": 3.5,
+      "BPG": 0.0,
+      "FG_PCT": 42.1,
+      "TS_PCT": 60.5,
+      "games": 4
     },
     "w30": {
-      "PPG": 14.0,
-      "APG": 1.0,
-      "RPG": 1.0,
+      "PPG": 11.5,
+      "APG": 3.4,
+      "RPG": 2.8,
       "BPG": 0.0,
-      "FG_PCT": 44.4,
-      "TS_PCT": 65.1,
-      "games": 1
+      "FG_PCT": 44.1,
+      "TS_PCT": 58.2,
+      "games": 8
     }
   },
   {
@@ -4612,76 +4635,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Crislyn Rose",
-    "TEAM_ABBREVIATION": "ARST",
-    "id": "5174718",
-    "PPG": 13.5,
-    "APG": 6.0,
-    "RPG": 3.0,
-    "BPG": 0.5,
-    "FG_PCT": 47.6,
-    "TS_PCT": 57.1,
-    "games": 2,
-    "w7": null,
-    "w14": {
-      "PPG": 13.5,
-      "APG": 6.0,
-      "RPG": 3.0,
-      "BPG": 0.5,
-      "FG_PCT": 47.6,
-      "TS_PCT": 57.1,
-      "games": 2
-    },
-    "w30": {
-      "PPG": 13.5,
-      "APG": 6.0,
-      "RPG": 3.0,
-      "BPG": 0.5,
-      "FG_PCT": 47.6,
-      "TS_PCT": 57.1,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Maddie Webber",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5174765",
-    "PPG": 13.4,
-    "APG": 1.2,
-    "RPG": 4.2,
-    "BPG": 0.4,
-    "FG_PCT": 52.2,
-    "TS_PCT": 64.2,
-    "games": 5,
-    "w7": {
-      "PPG": 12.3,
-      "APG": 1.3,
-      "RPG": 4.3,
-      "BPG": 0.7,
-      "FG_PCT": 46.4,
-      "TS_PCT": 66.1,
-      "games": 3
-    },
-    "w14": {
-      "PPG": 13.4,
-      "APG": 1.2,
-      "RPG": 4.2,
-      "BPG": 0.4,
-      "FG_PCT": 52.2,
-      "TS_PCT": 64.2,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 10.2,
-      "APG": 1.2,
-      "RPG": 3.6,
-      "BPG": 0.4,
-      "FG_PCT": 46.0,
-      "TS_PCT": 57.8,
-      "games": 8
-    }
-  },
-  {
     "PLAYER_NAME": "Sahara Williams",
     "TEAM_ABBREVIATION": "OU",
     "id": "5175754",
@@ -4693,13 +4646,13 @@
     "TS_PCT": 64.8,
     "games": 3,
     "w7": {
-      "PPG": 14.0,
+      "PPG": 20.0,
       "APG": 2.0,
-      "RPG": 3.0,
-      "BPG": 0.5,
-      "FG_PCT": 61.1,
-      "TS_PCT": 77.8,
-      "games": 2
+      "RPG": 5.0,
+      "BPG": 1.0,
+      "FG_PCT": 58.3,
+      "TS_PCT": 83.3,
+      "games": 1
     },
     "w14": {
       "PPG": 13.3,
@@ -4732,13 +4685,13 @@
     "TS_PCT": 61.1,
     "games": 3,
     "w7": {
-      "PPG": 16.0,
-      "APG": 2.5,
-      "RPG": 6.5,
+      "PPG": 19.0,
+      "APG": 2.0,
+      "RPG": 7.0,
       "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 66.7,
-      "games": 2
+      "FG_PCT": 46.7,
+      "TS_PCT": 63.3,
+      "games": 1
     },
     "w14": {
       "PPG": 13.3,
@@ -4763,30 +4716,30 @@
     "PLAYER_NAME": "Sayvia Sellers",
     "TEAM_ABBREVIATION": "WASH",
     "id": "5175965",
-    "PPG": 13.2,
-    "APG": 5.5,
-    "RPG": 2.5,
+    "PPG": 13.3,
+    "APG": 5.3,
+    "RPG": 2.0,
     "BPG": 0.0,
-    "FG_PCT": 53.7,
-    "TS_PCT": 62.0,
-    "games": 4,
+    "FG_PCT": 56.2,
+    "TS_PCT": 60.8,
+    "games": 3,
     "w7": {
-      "PPG": 13.0,
-      "APG": 6.5,
+      "PPG": 4.0,
+      "APG": 6.0,
       "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 57.9,
-      "TS_PCT": 68.4,
-      "games": 2
+      "FG_PCT": 40.0,
+      "TS_PCT": 40.0,
+      "games": 1
     },
     "w14": {
-      "PPG": 13.2,
-      "APG": 5.5,
-      "RPG": 2.5,
+      "PPG": 13.3,
+      "APG": 5.3,
+      "RPG": 2.0,
       "BPG": 0.0,
-      "FG_PCT": 53.7,
-      "TS_PCT": 62.0,
-      "games": 4
+      "FG_PCT": 56.2,
+      "TS_PCT": 60.8,
+      "games": 3
     },
     "w30": {
       "PPG": 14.5,
@@ -4799,41 +4752,80 @@
     }
   },
   {
-    "PLAYER_NAME": "Aaliyah Guyton",
+    "PLAYER_NAME": "Destiny Jackson",
     "TEAM_ABBREVIATION": "ILL",
-    "id": "5240176",
-    "PPG": 13.0,
-    "APG": 4.2,
-    "RPG": 2.8,
-    "BPG": 0.0,
-    "FG_PCT": 44.7,
-    "TS_PCT": 59.7,
-    "games": 5,
+    "id": "5311535",
+    "PPG": 13.2,
+    "APG": 4.5,
+    "RPG": 8.0,
+    "BPG": 0.2,
+    "FG_PCT": 48.7,
+    "TS_PCT": 58.1,
+    "games": 4,
     "w7": {
-      "PPG": 16.0,
-      "APG": 4.3,
-      "RPG": 3.7,
-      "BPG": 0.0,
-      "FG_PCT": 43.8,
-      "TS_PCT": 75.0,
+      "PPG": 11.3,
+      "APG": 4.0,
+      "RPG": 8.3,
+      "BPG": 0.3,
+      "FG_PCT": 44.4,
+      "TS_PCT": 63.0,
+      "games": 3
+    },
+    "w14": {
+      "PPG": 13.2,
+      "APG": 4.5,
+      "RPG": 8.0,
+      "BPG": 0.2,
+      "FG_PCT": 48.7,
+      "TS_PCT": 58.1,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 11.0,
+      "APG": 4.6,
+      "RPG": 5.8,
+      "BPG": 0.1,
+      "FG_PCT": 46.2,
+      "TS_PCT": 56.3,
+      "games": 8
+    }
+  },
+  {
+    "PLAYER_NAME": "Maddie Webber",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5174765",
+    "PPG": 13.0,
+    "APG": 1.2,
+    "RPG": 4.0,
+    "BPG": 0.5,
+    "FG_PCT": 47.4,
+    "TS_PCT": 58.9,
+    "games": 4,
+    "w7": {
+      "PPG": 12.3,
+      "APG": 1.3,
+      "RPG": 4.3,
+      "BPG": 0.7,
+      "FG_PCT": 46.4,
+      "TS_PCT": 66.1,
       "games": 3
     },
     "w14": {
       "PPG": 13.0,
-      "APG": 4.2,
-      "RPG": 2.8,
-      "BPG": 0.0,
-      "FG_PCT": 44.7,
-      "TS_PCT": 59.7,
-      "games": 5
+      "APG": 1.2,
+      "RPG": 4.0,
+      "BPG": 0.5,
+      "FG_PCT": 47.4,
+      "TS_PCT": 58.9,
+      "games": 4
     },
     "w30": {
-      "PPG": 11.5,
-      "APG": 3.4,
-      "RPG": 2.8,
-      "BPG": 0.0,
-      "FG_PCT": 44.1,
-      "TS_PCT": 58.2,
+      "PPG": 10.2,
+      "APG": 1.2,
+      "RPG": 3.6,
+      "BPG": 0.4,
+      "FG_PCT": 46.0,
+      "TS_PCT": 57.8,
       "games": 8
     }
   },
@@ -5475,45 +5467,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Destiny Jackson",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5311535",
-    "PPG": 12.8,
-    "APG": 4.4,
-    "RPG": 7.0,
-    "BPG": 0.2,
-    "FG_PCT": 51.1,
-    "TS_PCT": 59.5,
-    "games": 5,
-    "w7": {
-      "PPG": 11.3,
-      "APG": 4.0,
-      "RPG": 8.3,
-      "BPG": 0.3,
-      "FG_PCT": 44.4,
-      "TS_PCT": 63.0,
-      "games": 3
-    },
-    "w14": {
-      "PPG": 12.8,
-      "APG": 4.4,
-      "RPG": 7.0,
-      "BPG": 0.2,
-      "FG_PCT": 51.1,
-      "TS_PCT": 59.5,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 11.0,
-      "APG": 4.6,
-      "RPG": 5.8,
-      "BPG": 0.1,
-      "FG_PCT": 46.2,
-      "TS_PCT": 56.3,
-      "games": 8
-    }
-  },
-  {
     "PLAYER_NAME": "Leila Wells",
     "TEAM_ABBREVIATION": "VT",
     "id": "5238319",
@@ -5564,13 +5517,13 @@
     "TS_PCT": 53.7,
     "games": 3,
     "w7": {
-      "PPG": 9.5,
-      "APG": 3.0,
-      "RPG": 5.0,
-      "BPG": 1.5,
-      "FG_PCT": 40.0,
-      "TS_PCT": 47.5,
-      "games": 2
+      "PPG": 12.0,
+      "APG": 5.0,
+      "RPG": 6.0,
+      "BPG": 1.0,
+      "FG_PCT": 45.5,
+      "TS_PCT": 54.5,
+      "games": 1
     },
     "w14": {
       "PPG": 12.7,
@@ -5627,6 +5580,45 @@
       "BPG": 0.8,
       "FG_PCT": 59.5,
       "TS_PCT": 58.9,
+      "games": 6
+    }
+  },
+  {
+    "PLAYER_NAME": "Tilda Trygger",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5238301",
+    "PPG": 12.7,
+    "APG": 1.3,
+    "RPG": 8.7,
+    "BPG": 0.0,
+    "FG_PCT": 56.7,
+    "TS_PCT": 57.4,
+    "games": 3,
+    "w7": {
+      "PPG": 15.0,
+      "APG": 1.0,
+      "RPG": 8.0,
+      "BPG": 0.0,
+      "FG_PCT": 70.0,
+      "TS_PCT": 75.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 12.7,
+      "APG": 1.3,
+      "RPG": 8.7,
+      "BPG": 0.0,
+      "FG_PCT": 56.7,
+      "TS_PCT": 57.4,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 12.2,
+      "APG": 1.8,
+      "RPG": 10.2,
+      "BPG": 0.2,
+      "FG_PCT": 58.8,
+      "TS_PCT": 65.4,
       "games": 6
     }
   },
@@ -5720,13 +5712,13 @@
     "TS_PCT": 42.5,
     "games": 2,
     "w7": {
-      "PPG": 12.5,
-      "APG": 1.0,
-      "RPG": 5.5,
-      "BPG": 2.0,
-      "FG_PCT": 41.4,
-      "TS_PCT": 43.1,
-      "games": 2
+      "PPG": 16.0,
+      "APG": 2.0,
+      "RPG": 3.0,
+      "BPG": 3.0,
+      "FG_PCT": 44.4,
+      "TS_PCT": 44.4,
+      "games": 1
     },
     "w14": {
       "PPG": 12.5,
@@ -5759,13 +5751,13 @@
     "TS_PCT": 46.4,
     "games": 2,
     "w7": {
-      "PPG": 12.5,
+      "PPG": 18.0,
       "APG": 1.0,
-      "RPG": 6.5,
+      "RPG": 5.0,
       "BPG": 0.0,
-      "FG_PCT": 39.1,
-      "TS_PCT": 54.3,
-      "games": 2
+      "FG_PCT": 57.1,
+      "TS_PCT": 64.3,
+      "games": 1
     },
     "w14": {
       "PPG": 12.5,
@@ -5837,13 +5829,13 @@
     "TS_PCT": 57.1,
     "games": 3,
     "w7": {
-      "PPG": 15.0,
-      "APG": 2.5,
-      "RPG": 5.0,
-      "BPG": 1.5,
-      "FG_PCT": 61.1,
-      "TS_PCT": 83.3,
-      "games": 2
+      "PPG": 18.0,
+      "APG": 3.0,
+      "RPG": 8.0,
+      "BPG": 3.0,
+      "FG_PCT": 66.7,
+      "TS_PCT": 100.0,
+      "games": 1
     },
     "w14": {
       "PPG": 12.3,
@@ -5861,6 +5853,45 @@
       "BPG": 1.3,
       "FG_PCT": 45.3,
       "TS_PCT": 56.2,
+      "games": 6
+    }
+  },
+  {
+    "PLAYER_NAME": "Brynn McGaughy",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5311756",
+    "PPG": 12.3,
+    "APG": 1.3,
+    "RPG": 7.0,
+    "BPG": 1.3,
+    "FG_PCT": 45.8,
+    "TS_PCT": 60.5,
+    "games": 3,
+    "w7": {
+      "PPG": 11.0,
+      "APG": 2.0,
+      "RPG": 9.0,
+      "BPG": 1.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 68.8,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 12.3,
+      "APG": 1.3,
+      "RPG": 7.0,
+      "BPG": 1.3,
+      "FG_PCT": 45.8,
+      "TS_PCT": 60.5,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 12.2,
+      "APG": 1.3,
+      "RPG": 5.7,
+      "BPG": 1.0,
+      "FG_PCT": 48.1,
+      "TS_PCT": 60.5,
       "games": 6
     }
   },
@@ -5901,6 +5932,45 @@
       "FG_PCT": 42.4,
       "TS_PCT": 54.5,
       "games": 7
+    }
+  },
+  {
+    "PLAYER_NAME": "Jasmine Brown-Hagger",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5174271",
+    "PPG": 12.0,
+    "APG": 1.8,
+    "RPG": 6.0,
+    "BPG": 0.2,
+    "FG_PCT": 42.9,
+    "TS_PCT": 52.7,
+    "games": 4,
+    "w7": {
+      "PPG": 10.7,
+      "APG": 2.0,
+      "RPG": 4.0,
+      "BPG": 0.0,
+      "FG_PCT": 47.6,
+      "TS_PCT": 76.2,
+      "games": 3
+    },
+    "w14": {
+      "PPG": 12.0,
+      "APG": 1.8,
+      "RPG": 6.0,
+      "BPG": 0.2,
+      "FG_PCT": 42.9,
+      "TS_PCT": 52.7,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 9.9,
+      "APG": 1.6,
+      "RPG": 4.2,
+      "BPG": 0.1,
+      "FG_PCT": 42.4,
+      "TS_PCT": 53.1,
+      "games": 8
     }
   },
   {
@@ -6627,33 +6697,33 @@
     }
   },
   {
-    "PLAYER_NAME": "Aniyah Ruddock",
+    "PLAYER_NAME": "Audreonia Benson",
     "TEAM_ABBREVIATION": "ARST",
-    "id": "5315034",
+    "id": "5312747",
     "PPG": 12.0,
-    "APG": 1.5,
-    "RPG": 1.5,
+    "APG": 3.0,
+    "RPG": 2.0,
     "BPG": 0.0,
-    "FG_PCT": 61.5,
-    "TS_PCT": 92.3,
-    "games": 2,
+    "FG_PCT": 57.1,
+    "TS_PCT": 68.5,
+    "games": 1,
     "w7": null,
     "w14": {
       "PPG": 12.0,
-      "APG": 1.5,
-      "RPG": 1.5,
+      "APG": 3.0,
+      "RPG": 2.0,
       "BPG": 0.0,
-      "FG_PCT": 61.5,
-      "TS_PCT": 92.3,
-      "games": 2
+      "FG_PCT": 57.1,
+      "TS_PCT": 68.5,
+      "games": 1
     },
     "w30": {
-      "PPG": 12.0,
+      "PPG": 9.0,
       "APG": 1.5,
-      "RPG": 1.5,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 61.5,
-      "TS_PCT": 92.3,
+      "FG_PCT": 43.8,
+      "TS_PCT": 50.7,
       "games": 2
     }
   },
@@ -6844,37 +6914,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Grace Slaughter",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5174274",
-    "PPG": 12.0,
-    "APG": 2.0,
-    "RPG": 3.0,
-    "BPG": 0.0,
-    "FG_PCT": 33.3,
-    "TS_PCT": 46.6,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 12.0,
-      "APG": 2.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 46.6,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 12.0,
-      "APG": 2.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 46.6,
-      "games": 1
-    }
-  },
-  {
     "PLAYER_NAME": "KK Bransford",
     "TEAM_ABBREVIATION": "UCLA",
     "id": "4565508",
@@ -6949,6 +6988,45 @@
       "BPG": 0.0,
       "FG_PCT": 36.5,
       "TS_PCT": 47.0,
+      "games": 6
+    }
+  },
+  {
+    "PLAYER_NAME": "Devin Coppinger",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5240010",
+    "PPG": 11.7,
+    "APG": 1.3,
+    "RPG": 1.3,
+    "BPG": 0.3,
+    "FG_PCT": 61.9,
+    "TS_PCT": 75.4,
+    "games": 3,
+    "w7": {
+      "PPG": 21.0,
+      "APG": 0.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 72.7,
+      "TS_PCT": 95.5,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 11.7,
+      "APG": 1.3,
+      "RPG": 1.3,
+      "BPG": 0.3,
+      "FG_PCT": 61.9,
+      "TS_PCT": 75.4,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 8.0,
+      "APG": 1.0,
+      "RPG": 2.0,
+      "BPG": 0.3,
+      "FG_PCT": 47.4,
+      "TS_PCT": 59.1,
       "games": 6
     }
   },
@@ -7042,13 +7120,13 @@
     "TS_PCT": 58.9,
     "games": 2,
     "w7": {
-      "PPG": 11.5,
-      "APG": 3.0,
-      "RPG": 1.5,
+      "PPG": 7.0,
+      "APG": 4.0,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 71.9,
-      "games": 2
+      "FG_PCT": 40.0,
+      "TS_PCT": 70.0,
+      "games": 1
     },
     "w14": {
       "PPG": 11.5,
@@ -7070,42 +7148,42 @@
     }
   },
   {
-    "PLAYER_NAME": "Tilda Trygger",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5238301",
+    "PLAYER_NAME": "Lanie Grant",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5238302",
     "PPG": 11.5,
-    "APG": 1.5,
-    "RPG": 9.2,
+    "APG": 2.0,
+    "RPG": 2.5,
     "BPG": 0.0,
-    "FG_PCT": 56.8,
-    "TS_PCT": 57.4,
-    "games": 4,
+    "FG_PCT": 40.9,
+    "TS_PCT": 51.2,
+    "games": 2,
     "w7": {
-      "PPG": 12.5,
-      "APG": 1.5,
-      "RPG": 8.5,
+      "PPG": 9.0,
+      "APG": 3.0,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 75.0,
-      "TS_PCT": 78.1,
-      "games": 2
+      "FG_PCT": 44.4,
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 11.5,
-      "APG": 1.5,
-      "RPG": 9.2,
+      "APG": 2.0,
+      "RPG": 2.5,
       "BPG": 0.0,
-      "FG_PCT": 56.8,
-      "TS_PCT": 57.4,
-      "games": 4
+      "FG_PCT": 40.9,
+      "TS_PCT": 51.2,
+      "games": 2
     },
     "w30": {
-      "PPG": 12.2,
-      "APG": 1.8,
-      "RPG": 10.2,
-      "BPG": 0.2,
-      "FG_PCT": 58.8,
-      "TS_PCT": 65.4,
-      "games": 6
+      "PPG": 11.2,
+      "APG": 1.6,
+      "RPG": 2.6,
+      "BPG": 0.4,
+      "FG_PCT": 34.7,
+      "TS_PCT": 49.6,
+      "games": 5
     }
   },
   {
@@ -7315,13 +7393,13 @@
     "TS_PCT": 63.0,
     "games": 3,
     "w7": {
-      "PPG": 12.0,
-      "APG": 1.5,
-      "RPG": 3.5,
+      "PPG": 7.0,
+      "APG": 2.0,
+      "RPG": 3.0,
       "BPG": 0.0,
-      "FG_PCT": 46.7,
-      "TS_PCT": 80.0,
-      "games": 2
+      "FG_PCT": 28.6,
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 11.0,
@@ -8042,37 +8120,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Idara Udo",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5175421",
-    "PPG": 11.0,
-    "APG": 2.0,
-    "RPG": 6.0,
-    "BPG": 1.0,
-    "FG_PCT": 25.0,
-    "TS_PCT": 36.5,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 11.0,
-      "APG": 2.0,
-      "RPG": 6.0,
-      "BPG": 1.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 36.5,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 11.0,
-      "APG": 3.0,
-      "RPG": 5.5,
-      "BPG": 0.5,
-      "FG_PCT": 35.0,
-      "TS_PCT": 44.3,
-      "games": 2
-    }
-  },
-  {
     "PLAYER_NAME": "Leah Macy",
     "TEAM_ABBREVIATION": "ND",
     "id": "5312310",
@@ -8229,45 +8276,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Brynn McGaughy",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5311756",
-    "PPG": 10.5,
-    "APG": 1.5,
-    "RPG": 7.2,
-    "BPG": 1.5,
-    "FG_PCT": 43.3,
-    "TS_PCT": 56.7,
-    "games": 4,
-    "w7": {
-      "PPG": 13.5,
-      "APG": 2.0,
-      "RPG": 7.0,
-      "BPG": 1.0,
-      "FG_PCT": 58.8,
-      "TS_PCT": 79.4,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 10.5,
-      "APG": 1.5,
-      "RPG": 7.2,
-      "BPG": 1.5,
-      "FG_PCT": 43.3,
-      "TS_PCT": 56.7,
-      "games": 4
-    },
-    "w30": {
-      "PPG": 12.2,
-      "APG": 1.3,
-      "RPG": 5.7,
-      "BPG": 1.0,
-      "FG_PCT": 48.1,
-      "TS_PCT": 60.5,
-      "games": 6
-    }
-  },
-  {
     "PLAYER_NAME": "Autumn Fleary",
     "TEAM_ABBREVIATION": "DUKE",
     "id": "5455227",
@@ -8346,45 +8354,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Devin Coppinger",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5240010",
-    "PPG": 10.2,
-    "APG": 1.0,
-    "RPG": 1.5,
-    "BPG": 0.2,
-    "FG_PCT": 59.3,
-    "TS_PCT": 70.2,
-    "games": 4,
-    "w7": {
-      "PPG": 13.0,
-      "APG": 1.0,
-      "RPG": 1.5,
-      "BPG": 0.5,
-      "FG_PCT": 66.7,
-      "TS_PCT": 86.7,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 10.2,
-      "APG": 1.0,
-      "RPG": 1.5,
-      "BPG": 0.2,
-      "FG_PCT": 59.3,
-      "TS_PCT": 70.2,
-      "games": 4
-    },
-    "w30": {
-      "PPG": 8.0,
-      "APG": 1.0,
-      "RPG": 2.0,
-      "BPG": 0.3,
-      "FG_PCT": 47.4,
-      "TS_PCT": 59.1,
-      "games": 6
-    }
-  },
-  {
     "PLAYER_NAME": "Dalanna Carter",
     "TEAM_ABBREVIATION": "ODU",
     "id": "5174726",
@@ -8421,45 +8390,6 @@
       "FG_PCT": 71.4,
       "TS_PCT": 63.5,
       "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Jasmine Brown-Hagger",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5174271",
-    "PPG": 10.0,
-    "APG": 1.4,
-    "RPG": 5.2,
-    "BPG": 0.2,
-    "FG_PCT": 42.1,
-    "TS_PCT": 51.5,
-    "games": 5,
-    "w7": {
-      "PPG": 10.7,
-      "APG": 2.0,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 47.6,
-      "TS_PCT": 76.2,
-      "games": 3
-    },
-    "w14": {
-      "PPG": 10.0,
-      "APG": 1.4,
-      "RPG": 5.2,
-      "BPG": 0.2,
-      "FG_PCT": 42.1,
-      "TS_PCT": 51.5,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 9.9,
-      "APG": 1.6,
-      "RPG": 4.2,
-      "BPG": 0.1,
-      "FG_PCT": 42.4,
-      "TS_PCT": 53.1,
-      "games": 8
     }
   },
   {
@@ -9372,6 +9302,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Jermesha Frierson",
+    "TEAM_ABBREVIATION": "ARST",
+    "id": "5178014",
+    "PPG": 10.0,
+    "APG": 2.0,
+    "RPG": 4.0,
+    "BPG": 0.0,
+    "FG_PCT": 57.1,
+    "TS_PCT": 63.5,
+    "games": 1,
+    "w7": null,
+    "w14": {
+      "PPG": 10.0,
+      "APG": 2.0,
+      "RPG": 4.0,
+      "BPG": 0.0,
+      "FG_PCT": 57.1,
+      "TS_PCT": 63.5,
+      "games": 1
+    },
+    "w30": {
+      "PPG": 7.0,
+      "APG": 2.5,
+      "RPG": 4.5,
+      "BPG": 0.5,
+      "FG_PCT": 46.2,
+      "TS_PCT": 50.4,
+      "games": 2
+    }
+  },
+  {
     "PLAYER_NAME": "Jana Vesic",
     "TEAM_ABBREVIATION": "NMSU",
     "id": "5314905",
@@ -9651,112 +9612,73 @@
     }
   },
   {
-    "PLAYER_NAME": "Kierra Merchant",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5175485",
-    "PPG": 10.0,
-    "APG": 1.0,
-    "RPG": 4.0,
+    "PLAYER_NAME": "Lara Somfai",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5312419",
+    "PPG": 9.5,
+    "APG": 1.5,
+    "RPG": 9.0,
     "BPG": 0.0,
-    "FG_PCT": 33.3,
-    "TS_PCT": 33.3,
-    "games": 1,
+    "FG_PCT": 28.6,
+    "TS_PCT": 40.2,
+    "games": 2,
+    "w7": {
+      "PPG": 7.0,
+      "APG": 2.0,
+      "RPG": 8.0,
+      "BPG": 0.0,
+      "FG_PCT": 30.0,
+      "TS_PCT": 35.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 9.5,
+      "APG": 1.5,
+      "RPG": 9.0,
+      "BPG": 0.0,
+      "FG_PCT": 28.6,
+      "TS_PCT": 40.2,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 10.2,
+      "APG": 0.8,
+      "RPG": 7.4,
+      "BPG": 1.4,
+      "FG_PCT": 37.0,
+      "TS_PCT": 50.6,
+      "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Taniya Lawson",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5109971",
+    "PPG": 9.5,
+    "APG": 0.5,
+    "RPG": 1.5,
+    "BPG": 1.5,
+    "FG_PCT": 36.4,
+    "TS_PCT": 43.2,
+    "games": 2,
     "w7": null,
     "w14": {
-      "PPG": 10.0,
-      "APG": 1.0,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 33.3,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 5.0,
-      "APG": 1.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 29.4,
-      "TS_PCT": 29.4,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Lanie Grant",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5238302",
-    "PPG": 9.7,
-    "APG": 2.0,
-    "RPG": 2.7,
-    "BPG": 0.7,
-    "FG_PCT": 42.3,
-    "TS_PCT": 52.2,
-    "games": 3,
-    "w7": {
-      "PPG": 9.0,
-      "APG": 3.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 44.4,
-      "TS_PCT": 50.0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 9.7,
-      "APG": 2.0,
-      "RPG": 2.7,
-      "BPG": 0.7,
-      "FG_PCT": 42.3,
-      "TS_PCT": 52.2,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 11.2,
-      "APG": 1.6,
-      "RPG": 2.6,
-      "BPG": 0.4,
-      "FG_PCT": 34.7,
-      "TS_PCT": 49.6,
-      "games": 5
-    }
-  },
-  {
-    "PLAYER_NAME": "Jayda Clark",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5455529",
-    "PPG": 9.4,
-    "APG": 1.0,
-    "RPG": 3.2,
-    "BPG": 0.0,
-    "FG_PCT": 37.2,
-    "TS_PCT": 49.6,
-    "games": 5,
-    "w7": {
-      "PPG": 5.5,
+      "PPG": 9.5,
       "APG": 0.5,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 21.4,
-      "TS_PCT": 39.3,
+      "RPG": 1.5,
+      "BPG": 1.5,
+      "FG_PCT": 36.4,
+      "TS_PCT": 43.2,
       "games": 2
     },
-    "w14": {
-      "PPG": 9.4,
-      "APG": 1.0,
-      "RPG": 3.2,
-      "BPG": 0.0,
-      "FG_PCT": 37.2,
-      "TS_PCT": 49.6,
-      "games": 5
-    },
     "w30": {
-      "PPG": 11.1,
-      "APG": 1.9,
-      "RPG": 3.1,
-      "BPG": 0.1,
-      "FG_PCT": 42.9,
-      "TS_PCT": 56.5,
-      "games": 8
+      "PPG": 8.3,
+      "APG": 0.7,
+      "RPG": 2.0,
+      "BPG": 1.0,
+      "FG_PCT": 35.5,
+      "TS_PCT": 40.3,
+      "games": 3
     }
   },
   {
@@ -9771,13 +9693,13 @@
     "TS_PCT": 49.1,
     "games": 3,
     "w7": {
-      "PPG": 7.5,
-      "APG": 1.0,
-      "RPG": 8.0,
-      "BPG": 0.5,
-      "FG_PCT": 29.4,
-      "TS_PCT": 44.1,
-      "games": 2
+      "PPG": 13.0,
+      "APG": 0.0,
+      "RPG": 10.0,
+      "BPG": 1.0,
+      "FG_PCT": 44.4,
+      "TS_PCT": 72.2,
+      "games": 1
     },
     "w14": {
       "PPG": 9.3,
@@ -9877,41 +9799,41 @@
     }
   },
   {
-    "PLAYER_NAME": "Berry Wallace",
+    "PLAYER_NAME": "Manuella Alves",
     "TEAM_ABBREVIATION": "ILL",
-    "id": "5240169",
+    "id": "5311537",
     "PPG": 9.2,
-    "APG": 0.8,
-    "RPG": 1.2,
-    "BPG": 0.4,
-    "FG_PCT": 64.3,
-    "TS_PCT": 73.0,
-    "games": 5,
+    "APG": 0.5,
+    "RPG": 3.8,
+    "BPG": 1.0,
+    "FG_PCT": 59.3,
+    "TS_PCT": 60.6,
+    "games": 4,
     "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
+      "PPG": 10.0,
+      "APG": 0.7,
+      "RPG": 3.3,
+      "BPG": 1.0,
+      "FG_PCT": 59.1,
+      "TS_PCT": 68.2,
       "games": 3
     },
     "w14": {
       "PPG": 9.2,
-      "APG": 0.8,
-      "RPG": 1.2,
-      "BPG": 0.4,
-      "FG_PCT": 64.3,
-      "TS_PCT": 73.0,
-      "games": 5
+      "APG": 0.5,
+      "RPG": 3.8,
+      "BPG": 1.0,
+      "FG_PCT": 59.3,
+      "TS_PCT": 60.6,
+      "games": 4
     },
     "w30": {
-      "PPG": 12.9,
-      "APG": 1.2,
-      "RPG": 3.0,
-      "BPG": 0.4,
-      "FG_PCT": 60.0,
-      "TS_PCT": 67.6,
+      "PPG": 6.2,
+      "APG": 0.2,
+      "RPG": 2.8,
+      "BPG": 1.0,
+      "FG_PCT": 55.6,
+      "TS_PCT": 58.1,
       "games": 8
     }
   },
@@ -10033,6 +9955,45 @@
     }
   },
   {
+    "PLAYER_NAME": "Bryanna Preston",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5239103",
+    "PPG": 9.2,
+    "APG": 2.5,
+    "RPG": 2.5,
+    "BPG": 0.5,
+    "FG_PCT": 57.7,
+    "TS_PCT": 59.1,
+    "games": 4,
+    "w7": {
+      "PPG": 5.5,
+      "APG": 2.5,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 35.7,
+      "TS_PCT": 39.3,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 9.2,
+      "APG": 2.5,
+      "RPG": 2.5,
+      "BPG": 0.5,
+      "FG_PCT": 57.7,
+      "TS_PCT": 59.1,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 10.8,
+      "APG": 3.6,
+      "RPG": 2.1,
+      "BPG": 0.2,
+      "FG_PCT": 53.4,
+      "TS_PCT": 62.3,
+      "games": 8
+    }
+  },
+  {
     "PLAYER_NAME": "Cate Carlson",
     "TEAM_ABBREVIATION": "RAD",
     "id": "5177802",
@@ -10083,13 +10044,13 @@
     "TS_PCT": 37.6,
     "games": 2,
     "w7": {
-      "PPG": 9.0,
-      "APG": 3.5,
-      "RPG": 3.5,
+      "PPG": 7.0,
+      "APG": 6.0,
+      "RPG": 4.0,
       "BPG": 1.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 45.0,
-      "games": 2
+      "FG_PCT": 18.2,
+      "TS_PCT": 31.8,
+      "games": 1
     },
     "w14": {
       "PPG": 9.0,
@@ -10279,12 +10240,12 @@
     "games": 2,
     "w7": {
       "PPG": 9.0,
-      "APG": 1.0,
-      "RPG": 1.5,
-      "BPG": 0.5,
-      "FG_PCT": 30.4,
-      "TS_PCT": 39.1,
-      "games": 2
+      "APG": 2.0,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 9.0,
@@ -10355,15 +10316,7 @@
     "FG_PCT": 33.3,
     "TS_PCT": 43.6,
     "games": 1,
-    "w7": {
-      "PPG": 9.0,
-      "APG": 0.0,
-      "RPG": 7.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 50.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 9.0,
       "APG": 0.0,
@@ -10394,15 +10347,7 @@
     "FG_PCT": 50.0,
     "TS_PCT": 56.2,
     "games": 1,
-    "w7": {
-      "PPG": 9.0,
-      "APG": 0.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 56.2,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 9.0,
       "APG": 0.0,
@@ -10433,15 +10378,7 @@
     "FG_PCT": 50.0,
     "TS_PCT": 56.2,
     "games": 1,
-    "w7": {
-      "PPG": 9.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 56.2,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 9.0,
       "APG": 0.0,
@@ -10927,33 +10864,33 @@
     }
   },
   {
-    "PLAYER_NAME": "Audreonia Benson",
+    "PLAYER_NAME": "Jaidyn Elam",
     "TEAM_ABBREVIATION": "ARST",
-    "id": "5312747",
+    "id": "5241134",
     "PPG": 9.0,
-    "APG": 1.5,
-    "RPG": 1.0,
-    "BPG": 0.0,
-    "FG_PCT": 43.8,
-    "TS_PCT": 50.7,
-    "games": 2,
+    "APG": 1.0,
+    "RPG": 5.0,
+    "BPG": 1.0,
+    "FG_PCT": 33.3,
+    "TS_PCT": 61.5,
+    "games": 1,
     "w7": null,
     "w14": {
       "PPG": 9.0,
-      "APG": 1.5,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 43.8,
-      "TS_PCT": 50.7,
-      "games": 2
+      "APG": 1.0,
+      "RPG": 5.0,
+      "BPG": 1.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 61.5,
+      "games": 1
     },
     "w30": {
-      "PPG": 9.0,
-      "APG": 1.5,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 43.8,
-      "TS_PCT": 50.7,
+      "PPG": 5.0,
+      "APG": 0.5,
+      "RPG": 4.0,
+      "BPG": 0.5,
+      "FG_PCT": 33.3,
+      "TS_PCT": 61.0,
       "games": 2
     }
   },
@@ -11144,65 +11081,42 @@
     }
   },
   {
-    "PLAYER_NAME": "Damara Allen",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5240953",
-    "PPG": 9.0,
-    "APG": 2.0,
-    "RPG": 2.0,
+    "PLAYER_NAME": "Jayda Clark",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5455529",
+    "PPG": 8.8,
+    "APG": 1.2,
+    "RPG": 3.2,
     "BPG": 0.0,
-    "FG_PCT": 75.0,
-    "TS_PCT": 92.2,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 9.0,
-      "APG": 2.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 75.0,
-      "TS_PCT": 92.2,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 6.0,
-      "APG": 1.5,
+    "FG_PCT": 35.3,
+    "TS_PCT": 47.2,
+    "games": 4,
+    "w7": {
+      "PPG": 5.5,
+      "APG": 0.5,
       "RPG": 3.0,
       "BPG": 0.0,
-      "FG_PCT": 27.3,
-      "TS_PCT": 44.0,
+      "FG_PCT": 21.4,
+      "TS_PCT": 39.3,
       "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Khloe Ford",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5455256",
-    "PPG": 9.0,
-    "APG": 0.0,
-    "RPG": 10.0,
-    "BPG": 1.0,
-    "FG_PCT": 57.1,
-    "TS_PCT": 60.5,
-    "games": 1,
-    "w7": null,
+    },
     "w14": {
-      "PPG": 9.0,
-      "APG": 0.0,
-      "RPG": 10.0,
-      "BPG": 1.0,
-      "FG_PCT": 57.1,
-      "TS_PCT": 60.5,
-      "games": 1
+      "PPG": 8.8,
+      "APG": 1.2,
+      "RPG": 3.2,
+      "BPG": 0.0,
+      "FG_PCT": 35.3,
+      "TS_PCT": 47.2,
+      "games": 4
     },
     "w30": {
-      "PPG": 9.0,
-      "APG": 0.0,
-      "RPG": 10.0,
-      "BPG": 1.0,
-      "FG_PCT": 57.1,
-      "TS_PCT": 60.5,
-      "games": 1
+      "PPG": 11.1,
+      "APG": 1.9,
+      "RPG": 3.1,
+      "BPG": 0.1,
+      "FG_PCT": 42.9,
+      "TS_PCT": 56.5,
+      "games": 8
     }
   },
   {
@@ -11474,13 +11388,13 @@
     "TS_PCT": 62.4,
     "games": 3,
     "w7": {
-      "PPG": 8.5,
-      "APG": 0.5,
-      "RPG": 6.0,
-      "BPG": 1.5,
-      "FG_PCT": 36.4,
-      "TS_PCT": 77.3,
-      "games": 2
+      "PPG": 6.0,
+      "APG": 1.0,
+      "RPG": 8.0,
+      "BPG": 2.0,
+      "FG_PCT": 20.0,
+      "TS_PCT": 60.0,
+      "games": 1
     },
     "w14": {
       "PPG": 8.3,
@@ -11619,45 +11533,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Taniya Lawson",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5109971",
-    "PPG": 8.3,
-    "APG": 0.7,
-    "RPG": 2.0,
-    "BPG": 1.0,
-    "FG_PCT": 35.5,
-    "TS_PCT": 40.3,
-    "games": 3,
-    "w7": {
-      "PPG": 7.0,
-      "APG": 0.0,
-      "RPG": 2.0,
-      "BPG": 3.0,
-      "FG_PCT": 20.0,
-      "TS_PCT": 23.3,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 8.3,
-      "APG": 0.7,
-      "RPG": 2.0,
-      "BPG": 1.0,
-      "FG_PCT": 35.5,
-      "TS_PCT": 40.3,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 8.3,
-      "APG": 0.7,
-      "RPG": 2.0,
-      "BPG": 1.0,
-      "FG_PCT": 35.5,
-      "TS_PCT": 40.3,
-      "games": 3
-    }
-  },
-  {
     "PLAYER_NAME": "Elina Aarnisalo",
     "TEAM_ABBREVIATION": "UCLA",
     "id": "5239704",
@@ -11694,45 +11569,6 @@
       "FG_PCT": 38.6,
       "TS_PCT": 51.3,
       "games": 6
-    }
-  },
-  {
-    "PLAYER_NAME": "Brihanna Crittendon",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5455526",
-    "PPG": 8.2,
-    "APG": 0.6,
-    "RPG": 3.8,
-    "BPG": 0.0,
-    "FG_PCT": 77.3,
-    "TS_PCT": 79.0,
-    "games": 5,
-    "w7": {
-      "PPG": 3.0,
-      "APG": 0.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 42.9,
-      "TS_PCT": 42.9,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 8.2,
-      "APG": 0.6,
-      "RPG": 3.8,
-      "BPG": 0.0,
-      "FG_PCT": 77.3,
-      "TS_PCT": 79.0,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 7.0,
-      "APG": 0.5,
-      "RPG": 3.2,
-      "BPG": 0.1,
-      "FG_PCT": 68.8,
-      "TS_PCT": 70.9,
-      "games": 8
     }
   },
   {
@@ -11811,45 +11647,6 @@
       "FG_PCT": 50.0,
       "TS_PCT": 58.1,
       "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Manuella Alves",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5311537",
-    "PPG": 8.0,
-    "APG": 0.4,
-    "RPG": 3.0,
-    "BPG": 0.8,
-    "FG_PCT": 60.7,
-    "TS_PCT": 61.7,
-    "games": 5,
-    "w7": {
-      "PPG": 10.0,
-      "APG": 0.7,
-      "RPG": 3.3,
-      "BPG": 1.0,
-      "FG_PCT": 59.1,
-      "TS_PCT": 68.2,
-      "games": 3
-    },
-    "w14": {
-      "PPG": 8.0,
-      "APG": 0.4,
-      "RPG": 3.0,
-      "BPG": 0.8,
-      "FG_PCT": 60.7,
-      "TS_PCT": 61.7,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 6.2,
-      "APG": 0.2,
-      "RPG": 2.8,
-      "BPG": 1.0,
-      "FG_PCT": 55.6,
-      "TS_PCT": 58.1,
-      "games": 8
     }
   },
   {
@@ -12371,13 +12168,13 @@
     "TS_PCT": 42.6,
     "games": 2,
     "w7": {
-      "PPG": 8.0,
-      "APG": 0.5,
-      "RPG": 7.5,
-      "BPG": 1.5,
-      "FG_PCT": 35.3,
-      "TS_PCT": 47.1,
-      "games": 2
+      "PPG": 5.0,
+      "APG": 1.0,
+      "RPG": 5.0,
+      "BPG": 0.0,
+      "FG_PCT": 20.0,
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 8.0,
@@ -12410,13 +12207,13 @@
     "TS_PCT": 48.7,
     "games": 2,
     "w7": {
-      "PPG": 8.0,
-      "APG": 5.5,
-      "RPG": 6.0,
+      "PPG": 7.0,
+      "APG": 4.0,
+      "RPG": 7.0,
       "BPG": 0.0,
-      "FG_PCT": 43.8,
+      "FG_PCT": 42.9,
       "TS_PCT": 50.0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 8.0,
@@ -12513,6 +12310,37 @@
       "FG_PCT": 35.3,
       "TS_PCT": 44.7,
       "games": 2
+    }
+  },
+  {
+    "PLAYER_NAME": "Deniya Thornton",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5250562",
+    "PPG": 8.0,
+    "APG": 1.0,
+    "RPG": 2.0,
+    "BPG": 0.0,
+    "FG_PCT": 21.1,
+    "TS_PCT": 37.0,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 8.0,
+      "APG": 1.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 21.1,
+      "TS_PCT": 37.0,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 5.3,
+      "APG": 1.0,
+      "RPG": 1.3,
+      "BPG": 0.0,
+      "FG_PCT": 16.7,
+      "TS_PCT": 30.0,
+      "games": 3
     }
   },
   {
@@ -13477,68 +13305,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Mia Hammonds",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5240954",
-    "PPG": 8.0,
-    "APG": 0.0,
-    "RPG": 10.0,
-    "BPG": 1.0,
-    "FG_PCT": 36.4,
-    "TS_PCT": 36.4,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 8.0,
-      "APG": 0.0,
-      "RPG": 10.0,
-      "BPG": 1.0,
-      "FG_PCT": 36.4,
-      "TS_PCT": 36.4,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 9.0,
-      "APG": 0.5,
-      "RPG": 7.0,
-      "BPG": 0.5,
-      "FG_PCT": 31.8,
-      "TS_PCT": 37.2,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Ellie Muller",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5455259",
-    "PPG": 8.0,
-    "APG": 1.0,
-    "RPG": 5.0,
-    "BPG": 1.0,
-    "FG_PCT": 75.0,
-    "TS_PCT": 100.0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 8.0,
-      "APG": 1.0,
-      "RPG": 5.0,
-      "BPG": 1.0,
-      "FG_PCT": 75.0,
-      "TS_PCT": 100.0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 8.0,
-      "APG": 1.0,
-      "RPG": 5.0,
-      "BPG": 1.0,
-      "FG_PCT": 75.0,
-      "TS_PCT": 100.0,
-      "games": 1
-    }
-  },
-  {
     "PLAYER_NAME": "Aniya Trent",
     "TEAM_ABBREVIATION": "VT",
     "id": "5312438",
@@ -13575,6 +13341,45 @@
       "FG_PCT": 77.3,
       "TS_PCT": 78.5,
       "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Brooke Carlson",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5242455",
+    "PPG": 7.7,
+    "APG": 3.3,
+    "RPG": 2.3,
+    "BPG": 1.3,
+    "FG_PCT": 50.0,
+    "TS_PCT": 61.7,
+    "games": 3,
+    "w7": {
+      "PPG": 12.0,
+      "APG": 5.0,
+      "RPG": 3.0,
+      "BPG": 3.0,
+      "FG_PCT": 62.5,
+      "TS_PCT": 75.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 7.7,
+      "APG": 3.3,
+      "RPG": 2.3,
+      "BPG": 1.3,
+      "FG_PCT": 50.0,
+      "TS_PCT": 61.7,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 5.0,
+      "APG": 2.5,
+      "RPG": 2.5,
+      "BPG": 0.7,
+      "FG_PCT": 45.5,
+      "TS_PCT": 55.9,
+      "games": 6
     }
   },
   {
@@ -13695,6 +13500,45 @@
     }
   },
   {
+    "PLAYER_NAME": "Brihanna Crittendon",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5455526",
+    "PPG": 7.5,
+    "APG": 0.5,
+    "RPG": 3.0,
+    "BPG": 0.0,
+    "FG_PCT": 76.5,
+    "TS_PCT": 81.9,
+    "games": 4,
+    "w7": {
+      "PPG": 3.0,
+      "APG": 0.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 42.9,
+      "TS_PCT": 42.9,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 7.5,
+      "APG": 0.5,
+      "RPG": 3.0,
+      "BPG": 0.0,
+      "FG_PCT": 76.5,
+      "TS_PCT": 81.9,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 7.0,
+      "APG": 0.5,
+      "RPG": 3.2,
+      "BPG": 0.1,
+      "FG_PCT": 68.8,
+      "TS_PCT": 70.9,
+      "games": 8
+    }
+  },
+  {
     "PLAYER_NAME": "Chazadi Wright",
     "TEAM_ABBREVIATION": "IOWA",
     "id": "5238283",
@@ -13730,6 +13574,45 @@
       "BPG": 0.0,
       "FG_PCT": 36.6,
       "TS_PCT": 50.3,
+      "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Clara Bielefeld",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5312749",
+    "PPG": 7.5,
+    "APG": 3.0,
+    "RPG": 1.0,
+    "BPG": 1.0,
+    "FG_PCT": 50.0,
+    "TS_PCT": 63.8,
+    "games": 2,
+    "w7": {
+      "PPG": 11.0,
+      "APG": 3.0,
+      "RPG": 1.0,
+      "BPG": 0.0,
+      "FG_PCT": 57.1,
+      "TS_PCT": 78.6,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 7.5,
+      "APG": 3.0,
+      "RPG": 1.0,
+      "BPG": 1.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 63.8,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 4.2,
+      "APG": 1.8,
+      "RPG": 3.4,
+      "BPG": 1.6,
+      "FG_PCT": 40.0,
+      "TS_PCT": 56.7,
       "games": 5
     }
   },
@@ -13835,84 +13718,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Bryanna Preston",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5239103",
-    "PPG": 7.4,
-    "APG": 2.0,
-    "RPG": 2.0,
-    "BPG": 0.4,
-    "FG_PCT": 57.7,
-    "TS_PCT": 59.1,
-    "games": 5,
-    "w7": {
-      "PPG": 5.5,
-      "APG": 2.5,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 35.7,
-      "TS_PCT": 39.3,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 7.4,
-      "APG": 2.0,
-      "RPG": 2.0,
-      "BPG": 0.4,
-      "FG_PCT": 57.7,
-      "TS_PCT": 59.1,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 10.8,
-      "APG": 3.6,
-      "RPG": 2.1,
-      "BPG": 0.2,
-      "FG_PCT": 53.4,
-      "TS_PCT": 62.3,
-      "games": 8
-    }
-  },
-  {
-    "PLAYER_NAME": "Isi Etute",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5455530",
-    "PPG": 7.4,
-    "APG": 0.8,
-    "RPG": 4.0,
-    "BPG": 0.0,
-    "FG_PCT": 56.0,
-    "TS_PCT": 57.7,
-    "games": 5,
-    "w7": {
-      "PPG": 4.5,
-      "APG": 0.0,
-      "RPG": 2.5,
-      "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 56.2,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 7.4,
-      "APG": 0.8,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 56.0,
-      "TS_PCT": 57.7,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 5.9,
-      "APG": 0.9,
-      "RPG": 3.5,
-      "BPG": 0.2,
-      "FG_PCT": 61.3,
-      "TS_PCT": 61.8,
-      "games": 8
-    }
-  },
-  {
     "PLAYER_NAME": "Jacy Abii",
     "TEAM_ABBREVIATION": "ND",
     "id": "5457123",
@@ -13963,13 +13768,13 @@
     "TS_PCT": 47.7,
     "games": 3,
     "w7": {
-      "PPG": 3.5,
-      "APG": 1.5,
-      "RPG": 1.0,
+      "PPG": 7.0,
+      "APG": 3.0,
+      "RPG": 2.0,
       "BPG": 0.0,
       "FG_PCT": 14.3,
       "TS_PCT": 50.0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 7.3,
@@ -14158,13 +13963,13 @@
     "TS_PCT": 44.1,
     "games": 2,
     "w7": {
-      "PPG": 7.0,
+      "PPG": 4.0,
       "APG": 0.0,
-      "RPG": 2.5,
+      "RPG": 5.0,
       "BPG": 0.0,
-      "FG_PCT": 46.7,
-      "TS_PCT": 46.7,
-      "games": 2
+      "FG_PCT": 28.6,
+      "TS_PCT": 28.6,
+      "games": 1
     },
     "w14": {
       "PPG": 7.0,
@@ -14197,13 +14002,13 @@
     "TS_PCT": 79.9,
     "games": 2,
     "w7": {
-      "PPG": 7.0,
-      "APG": 0.5,
-      "RPG": 6.5,
+      "PPG": 10.0,
+      "APG": 1.0,
+      "RPG": 7.0,
       "BPG": 0.0,
-      "FG_PCT": 85.7,
+      "FG_PCT": 100.0,
       "TS_PCT": 100.0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 7.0,
@@ -14587,13 +14392,13 @@
     "TS_PCT": 74.2,
     "games": 2,
     "w7": {
-      "PPG": 7.0,
-      "APG": 3.0,
-      "RPG": 6.0,
-      "BPG": 0.5,
-      "FG_PCT": 66.7,
-      "TS_PCT": 77.8,
-      "games": 2
+      "PPG": 6.0,
+      "APG": 5.0,
+      "RPG": 7.0,
+      "BPG": 1.0,
+      "FG_PCT": 60.0,
+      "TS_PCT": 60.0,
+      "games": 1
     },
     "w14": {
       "PPG": 7.0,
@@ -15096,64 +14901,33 @@
     }
   },
   {
-    "PLAYER_NAME": "Jermesha Frierson",
+    "PLAYER_NAME": "Jasmine Jordan",
     "TEAM_ABBREVIATION": "ARST",
-    "id": "5178014",
+    "id": "5315233",
     "PPG": 7.0,
-    "APG": 2.5,
-    "RPG": 4.5,
-    "BPG": 0.5,
-    "FG_PCT": 46.2,
-    "TS_PCT": 50.4,
-    "games": 2,
+    "APG": 1.0,
+    "RPG": 9.0,
+    "BPG": 1.0,
+    "FG_PCT": 50.0,
+    "TS_PCT": 50.9,
+    "games": 1,
     "w7": null,
     "w14": {
       "PPG": 7.0,
-      "APG": 2.5,
-      "RPG": 4.5,
-      "BPG": 0.5,
-      "FG_PCT": 46.2,
-      "TS_PCT": 50.4,
-      "games": 2
+      "APG": 1.0,
+      "RPG": 9.0,
+      "BPG": 1.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 50.9,
+      "games": 1
     },
     "w30": {
-      "PPG": 7.0,
-      "APG": 2.5,
-      "RPG": 4.5,
-      "BPG": 0.5,
-      "FG_PCT": 46.2,
-      "TS_PCT": 50.4,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Ta'Niyah Davis",
-    "TEAM_ABBREVIATION": "ARST",
-    "id": "5457688",
-    "PPG": 7.0,
-    "APG": 0.0,
-    "RPG": 3.5,
-    "BPG": 0.0,
-    "FG_PCT": 33.3,
-    "TS_PCT": 46.7,
-    "games": 2,
-    "w7": null,
-    "w14": {
-      "PPG": 7.0,
-      "APG": 0.0,
-      "RPG": 3.5,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 46.7,
-      "games": 2
-    },
-    "w30": {
-      "PPG": 7.0,
-      "APG": 0.0,
-      "RPG": 3.5,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 46.7,
+      "PPG": 3.5,
+      "APG": 0.5,
+      "RPG": 5.0,
+      "BPG": 1.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 50.9,
       "games": 2
     }
   },
@@ -15445,42 +15219,42 @@
     }
   },
   {
-    "PLAYER_NAME": "Brooke Carlson",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5242455",
+    "PLAYER_NAME": "Isi Etute",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5455530",
     "PPG": 6.8,
-    "APG": 3.0,
+    "APG": 0.2,
     "RPG": 3.0,
-    "BPG": 1.0,
-    "FG_PCT": 50.0,
-    "TS_PCT": 58.5,
+    "BPG": 0.0,
+    "FG_PCT": 56.2,
+    "TS_PCT": 59.7,
     "games": 4,
     "w7": {
-      "PPG": 9.5,
-      "APG": 3.5,
-      "RPG": 3.5,
-      "BPG": 1.5,
+      "PPG": 4.5,
+      "APG": 0.0,
+      "RPG": 2.5,
+      "BPG": 0.0,
       "FG_PCT": 50.0,
-      "TS_PCT": 67.9,
+      "TS_PCT": 56.2,
       "games": 2
     },
     "w14": {
       "PPG": 6.8,
-      "APG": 3.0,
+      "APG": 0.2,
       "RPG": 3.0,
-      "BPG": 1.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 58.5,
+      "BPG": 0.0,
+      "FG_PCT": 56.2,
+      "TS_PCT": 59.7,
       "games": 4
     },
     "w30": {
-      "PPG": 5.0,
-      "APG": 2.5,
-      "RPG": 2.5,
-      "BPG": 0.7,
-      "FG_PCT": 45.5,
-      "TS_PCT": 55.9,
-      "games": 6
+      "PPG": 5.9,
+      "APG": 0.9,
+      "RPG": 3.5,
+      "BPG": 0.2,
+      "FG_PCT": 61.3,
+      "TS_PCT": 61.8,
+      "games": 8
     }
   },
   {
@@ -15495,13 +15269,13 @@
     "TS_PCT": 64.8,
     "games": 3,
     "w7": {
-      "PPG": 5.5,
-      "APG": 0.5,
-      "RPG": 2.0,
-      "BPG": 0.5,
+      "PPG": 3.0,
+      "APG": 0.0,
+      "RPG": 1.0,
+      "BPG": 1.0,
       "FG_PCT": 50.0,
-      "TS_PCT": 68.8,
-      "games": 2
+      "TS_PCT": 75.0,
+      "games": 1
     },
     "w14": {
       "PPG": 6.7,
@@ -15676,6 +15450,37 @@
       "FG_PCT": 46.4,
       "TS_PCT": 50.0,
       "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Jestiny Dixon",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5315745",
+    "PPG": 6.5,
+    "APG": 1.0,
+    "RPG": 5.0,
+    "BPG": 0.0,
+    "FG_PCT": 35.3,
+    "TS_PCT": 37.3,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 6.5,
+      "APG": 1.0,
+      "RPG": 5.0,
+      "BPG": 0.0,
+      "FG_PCT": 35.3,
+      "TS_PCT": 37.3,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 4.3,
+      "APG": 0.7,
+      "RPG": 4.0,
+      "BPG": 0.0,
+      "FG_PCT": 25.0,
+      "TS_PCT": 26.6,
+      "games": 3
     }
   },
   {
@@ -16228,13 +16033,13 @@
     "TS_PCT": 62.0,
     "games": 3,
     "w7": {
-      "PPG": 8.0,
-      "APG": 4.0,
-      "RPG": 6.5,
-      "BPG": 0.5,
-      "FG_PCT": 66.7,
-      "TS_PCT": 88.9,
-      "games": 2
+      "PPG": 9.0,
+      "APG": 3.0,
+      "RPG": 3.0,
+      "BPG": 0.0,
+      "FG_PCT": 75.0,
+      "TS_PCT": 112.5,
+      "games": 1
     },
     "w14": {
       "PPG": 6.0,
@@ -18181,37 +17986,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Taylor Ross",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5240955",
-    "PPG": 6.0,
-    "APG": 1.0,
-    "RPG": 4.0,
-    "BPG": 0.0,
-    "FG_PCT": 33.3,
-    "TS_PCT": 43.6,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 6.0,
-      "APG": 1.0,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 43.6,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 4.5,
-      "APG": 0.5,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 37.5,
-      "TS_PCT": 46.1,
-      "games": 2
-    }
-  },
-  {
     "PLAYER_NAME": "Kate Sears",
     "TEAM_ABBREVIATION": "VT",
     "id": "5312436",
@@ -18262,13 +18036,13 @@
     "TS_PCT": 49.8,
     "games": 3,
     "w7": {
-      "PPG": 8.5,
-      "APG": 1.5,
-      "RPG": 3.5,
-      "BPG": 0.5,
-      "FG_PCT": 40.0,
-      "TS_PCT": 85.0,
-      "games": 2
+      "PPG": 8.0,
+      "APG": 2.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 66.7,
+      "games": 1
     },
     "w14": {
       "PPG": 5.7,
@@ -18287,84 +18061,6 @@
       "FG_PCT": 34.1,
       "TS_PCT": 51.0,
       "games": 6
-    }
-  },
-  {
-    "PLAYER_NAME": "Clara Bielefeld",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5312749",
-    "PPG": 5.7,
-    "APG": 2.7,
-    "RPG": 2.3,
-    "BPG": 1.7,
-    "FG_PCT": 46.2,
-    "TS_PCT": 57.6,
-    "games": 3,
-    "w7": {
-      "PPG": 11.0,
-      "APG": 3.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 57.1,
-      "TS_PCT": 78.6,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 5.7,
-      "APG": 2.7,
-      "RPG": 2.3,
-      "BPG": 1.7,
-      "FG_PCT": 46.2,
-      "TS_PCT": 57.6,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 4.2,
-      "APG": 1.8,
-      "RPG": 3.4,
-      "BPG": 1.6,
-      "FG_PCT": 40.0,
-      "TS_PCT": 56.7,
-      "games": 5
-    }
-  },
-  {
-    "PLAYER_NAME": "Addison Bjorn",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5455527",
-    "PPG": 5.6,
-    "APG": 1.4,
-    "RPG": 2.4,
-    "BPG": 0.4,
-    "FG_PCT": 39.3,
-    "TS_PCT": 43.2,
-    "games": 5,
-    "w7": {
-      "PPG": 3.0,
-      "APG": 0.5,
-      "RPG": 1.0,
-      "BPG": 0.5,
-      "FG_PCT": 20.0,
-      "TS_PCT": 30.0,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 5.6,
-      "APG": 1.4,
-      "RPG": 2.4,
-      "BPG": 0.4,
-      "FG_PCT": 39.3,
-      "TS_PCT": 43.2,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 5.1,
-      "APG": 1.0,
-      "RPG": 2.1,
-      "BPG": 0.2,
-      "FG_PCT": 41.5,
-      "TS_PCT": 45.2,
-      "games": 8
     }
   },
   {
@@ -18485,6 +18181,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Jocelyn Tate",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5243525",
+    "PPG": 5.5,
+    "APG": 1.0,
+    "RPG": 3.5,
+    "BPG": 1.0,
+    "FG_PCT": 33.3,
+    "TS_PCT": 33.7,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 5.5,
+      "APG": 1.0,
+      "RPG": 3.5,
+      "BPG": 1.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 33.7,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 5.0,
+      "APG": 1.0,
+      "RPG": 3.0,
+      "BPG": 0.7,
+      "FG_PCT": 36.8,
+      "TS_PCT": 35.4,
+      "games": 3
+    }
+  },
+  {
     "PLAYER_NAME": "Morgan Cochran",
     "TEAM_ABBREVIATION": "SCST",
     "id": "5462220",
@@ -18512,37 +18239,6 @@
       "BPG": 0.0,
       "FG_PCT": 57.1,
       "TS_PCT": 62.8,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Angela Carroll",
-    "TEAM_ABBREVIATION": "ARST",
-    "id": "5315202",
-    "PPG": 5.5,
-    "APG": 0.5,
-    "RPG": 5.5,
-    "BPG": 1.0,
-    "FG_PCT": 40.0,
-    "TS_PCT": 48.6,
-    "games": 2,
-    "w7": null,
-    "w14": {
-      "PPG": 5.5,
-      "APG": 0.5,
-      "RPG": 5.5,
-      "BPG": 1.0,
-      "FG_PCT": 40.0,
-      "TS_PCT": 48.6,
-      "games": 2
-    },
-    "w30": {
-      "PPG": 5.5,
-      "APG": 0.5,
-      "RPG": 5.5,
-      "BPG": 1.0,
-      "FG_PCT": 40.0,
-      "TS_PCT": 48.6,
       "games": 2
     }
   },
@@ -18583,45 +18279,6 @@
       "FG_PCT": 53.3,
       "TS_PCT": 55.1,
       "games": 6
-    }
-  },
-  {
-    "PLAYER_NAME": "Deniya Thornton",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5250562",
-    "PPG": 5.3,
-    "APG": 1.0,
-    "RPG": 1.3,
-    "BPG": 0.0,
-    "FG_PCT": 16.7,
-    "TS_PCT": 30.0,
-    "games": 3,
-    "w7": {
-      "PPG": 4.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 9.1,
-      "TS_PCT": 18.2,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 5.3,
-      "APG": 1.0,
-      "RPG": 1.3,
-      "BPG": 0.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 30.0,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 5.3,
-      "APG": 1.0,
-      "RPG": 1.3,
-      "BPG": 0.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 30.0,
-      "games": 3
     }
   },
   {
@@ -18937,45 +18594,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Zya Vann",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5239093",
-    "PPG": 5.0,
-    "APG": 2.6,
-    "RPG": 1.0,
-    "BPG": 0.4,
-    "FG_PCT": 26.5,
-    "TS_PCT": 33.7,
-    "games": 5,
-    "w7": {
-      "PPG": 7.0,
-      "APG": 2.0,
-      "RPG": 0.5,
-      "BPG": 0.5,
-      "FG_PCT": 38.5,
-      "TS_PCT": 53.8,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 5.0,
-      "APG": 2.6,
-      "RPG": 1.0,
-      "BPG": 0.4,
-      "FG_PCT": 26.5,
-      "TS_PCT": 33.7,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 6.5,
-      "APG": 2.5,
-      "RPG": 1.1,
-      "BPG": 0.2,
-      "FG_PCT": 33.9,
-      "TS_PCT": 39.2,
-      "games": 8
-    }
-  },
-  {
     "PLAYER_NAME": "Ashlynn Brooke",
     "TEAM_ABBREVIATION": "NIU",
     "id": "5180433",
@@ -19015,41 +18633,41 @@
     }
   },
   {
-    "PLAYER_NAME": "Laura Vilcinskas",
+    "PLAYER_NAME": "Claudia Contell",
     "TEAM_ABBREVIATION": "TCU",
-    "id": "5457353",
+    "id": "5457354",
     "PPG": 5.0,
-    "APG": 0.0,
-    "RPG": 2.0,
+    "APG": 0.5,
+    "RPG": 1.0,
     "BPG": 0.0,
-    "FG_PCT": 71.4,
-    "TS_PCT": 74.4,
-    "games": 3,
+    "FG_PCT": 75.0,
+    "TS_PCT": 86.8,
+    "games": 2,
     "w7": {
-      "PPG": 2.0,
+      "PPG": 6.0,
       "APG": 0.0,
       "RPG": 1.0,
       "BPG": 0.0,
       "FG_PCT": 100.0,
-      "TS_PCT": 100.0,
+      "TS_PCT": 150.0,
       "games": 1
     },
     "w14": {
       "PPG": 5.0,
-      "APG": 0.0,
-      "RPG": 2.0,
+      "APG": 0.5,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 71.4,
-      "TS_PCT": 74.4,
-      "games": 3
+      "FG_PCT": 75.0,
+      "TS_PCT": 86.8,
+      "games": 2
     },
     "w30": {
-      "PPG": 3.4,
-      "APG": 0.0,
-      "RPG": 1.2,
+      "PPG": 2.0,
+      "APG": 0.4,
+      "RPG": 0.4,
       "BPG": 0.0,
-      "FG_PCT": 66.7,
-      "TS_PCT": 70.4,
+      "FG_PCT": 60.0,
+      "TS_PCT": 74.0,
       "games": 5
     }
   },
@@ -19104,13 +18722,13 @@
     "TS_PCT": 62.5,
     "games": 2,
     "w7": {
-      "PPG": 5.0,
-      "APG": 0.5,
-      "RPG": 0.5,
+      "PPG": 3.0,
+      "APG": 0.0,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 62.5,
-      "games": 2
+      "FG_PCT": 33.3,
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 5.0,
@@ -19298,15 +18916,7 @@
     "FG_PCT": 66.7,
     "TS_PCT": 64.4,
     "games": 1,
-    "w7": {
-      "PPG": 5.0,
-      "APG": 0.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 66.7,
-      "TS_PCT": 83.3,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 5.0,
       "APG": 0.0,
@@ -19337,15 +18947,7 @@
     "FG_PCT": 25.0,
     "TS_PCT": 31.2,
     "games": 1,
-    "w7": {
-      "PPG": 5.0,
-      "APG": 3.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 31.2,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 5.0,
       "APG": 3.0,
@@ -19376,15 +18978,7 @@
     "FG_PCT": 28.6,
     "TS_PCT": 35.7,
     "games": 1,
-    "w7": {
-      "PPG": 5.0,
-      "APG": 1.0,
-      "RPG": 1.0,
-      "BPG": 2.0,
-      "FG_PCT": 28.6,
-      "TS_PCT": 35.7,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 5.0,
       "APG": 1.0,
@@ -19402,45 +18996,6 @@
       "FG_PCT": 28.6,
       "TS_PCT": 35.7,
       "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Jocelyn Tate",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5243525",
-    "PPG": 5.0,
-    "APG": 1.0,
-    "RPG": 3.0,
-    "BPG": 0.7,
-    "FG_PCT": 36.8,
-    "TS_PCT": 35.4,
-    "games": 3,
-    "w7": {
-      "PPG": 9.0,
-      "APG": 2.0,
-      "RPG": 5.0,
-      "BPG": 0.0,
-      "FG_PCT": 57.1,
-      "TS_PCT": 64.3,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 5.0,
-      "APG": 1.0,
-      "RPG": 3.0,
-      "BPG": 0.7,
-      "FG_PCT": 36.8,
-      "TS_PCT": 35.4,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 5.0,
-      "APG": 1.0,
-      "RPG": 3.0,
-      "BPG": 0.7,
-      "FG_PCT": 36.8,
-      "TS_PCT": 35.4,
-      "games": 3
     }
   },
   {
@@ -19971,33 +19526,33 @@
     }
   },
   {
-    "PLAYER_NAME": "Jaidyn Elam",
+    "PLAYER_NAME": "Maya Chocano",
     "TEAM_ABBREVIATION": "ARST",
-    "id": "5241134",
+    "id": "5177871",
     "PPG": 5.0,
-    "APG": 0.5,
-    "RPG": 4.0,
-    "BPG": 0.5,
-    "FG_PCT": 33.3,
-    "TS_PCT": 61.0,
-    "games": 2,
+    "APG": 2.0,
+    "RPG": 6.0,
+    "BPG": 0.0,
+    "FG_PCT": 16.7,
+    "TS_PCT": 19.4,
+    "games": 1,
     "w7": null,
     "w14": {
       "PPG": 5.0,
-      "APG": 0.5,
-      "RPG": 4.0,
-      "BPG": 0.5,
-      "FG_PCT": 33.3,
-      "TS_PCT": 61.0,
-      "games": 2
+      "APG": 2.0,
+      "RPG": 6.0,
+      "BPG": 0.0,
+      "FG_PCT": 16.7,
+      "TS_PCT": 19.4,
+      "games": 1
     },
     "w30": {
-      "PPG": 5.0,
-      "APG": 0.5,
-      "RPG": 4.0,
-      "BPG": 0.5,
-      "FG_PCT": 33.3,
-      "TS_PCT": 61.0,
+      "PPG": 2.5,
+      "APG": 1.0,
+      "RPG": 4.5,
+      "BPG": 0.0,
+      "FG_PCT": 15.4,
+      "TS_PCT": 18.0,
       "games": 2
     }
   },
@@ -20475,42 +20030,81 @@
     }
   },
   {
-    "PLAYER_NAME": "Bella Hines",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5311612",
-    "PPG": 4.7,
-    "APG": 1.0,
-    "RPG": 1.3,
+    "PLAYER_NAME": "Berry Wallace",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5240169",
+    "PPG": 4.8,
+    "APG": 0.5,
+    "RPG": 1.0,
     "BPG": 0.0,
-    "FG_PCT": 18.8,
-    "TS_PCT": 35.9,
-    "games": 3,
+    "FG_PCT": 61.5,
+    "TS_PCT": 68.4,
+    "games": 4,
     "w7": {
-      "PPG": 4.0,
-      "APG": 2.0,
-      "RPG": 2.0,
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 50.0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 4.7,
-      "APG": 1.0,
-      "RPG": 1.3,
-      "BPG": 0.0,
-      "FG_PCT": 18.8,
-      "TS_PCT": 35.9,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
       "games": 3
     },
-    "w30": {
-      "PPG": 3.8,
-      "APG": 0.8,
-      "RPG": 1.4,
+    "w14": {
+      "PPG": 4.8,
+      "APG": 0.5,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 23.8,
-      "TS_PCT": 38.7,
-      "games": 5
+      "FG_PCT": 61.5,
+      "TS_PCT": 68.4,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 12.9,
+      "APG": 1.2,
+      "RPG": 3.0,
+      "BPG": 0.4,
+      "FG_PCT": 60.0,
+      "TS_PCT": 67.6,
+      "games": 8
+    }
+  },
+  {
+    "PLAYER_NAME": "Addison Bjorn",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5455527",
+    "PPG": 4.8,
+    "APG": 1.5,
+    "RPG": 1.8,
+    "BPG": 0.2,
+    "FG_PCT": 36.4,
+    "TS_PCT": 39.3,
+    "games": 4,
+    "w7": {
+      "PPG": 3.0,
+      "APG": 0.5,
+      "RPG": 1.0,
+      "BPG": 0.5,
+      "FG_PCT": 20.0,
+      "TS_PCT": 30.0,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 4.8,
+      "APG": 1.5,
+      "RPG": 1.8,
+      "BPG": 0.2,
+      "FG_PCT": 36.4,
+      "TS_PCT": 39.3,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 5.1,
+      "APG": 1.0,
+      "RPG": 2.1,
+      "BPG": 0.2,
+      "FG_PCT": 41.5,
+      "TS_PCT": 45.2,
+      "games": 8
     }
   },
   {
@@ -20681,13 +20275,13 @@
     "TS_PCT": 112.5,
     "games": 2,
     "w7": {
-      "PPG": 4.5,
+      "PPG": 6.0,
       "APG": 0.0,
       "RPG": 0.0,
-      "BPG": 0.5,
-      "FG_PCT": 75.0,
-      "TS_PCT": 112.5,
-      "games": 2
+      "BPG": 0.0,
+      "FG_PCT": 100.0,
+      "TS_PCT": 150.0,
+      "games": 1
     },
     "w14": {
       "PPG": 4.5,
@@ -20706,6 +20300,76 @@
       "FG_PCT": 75.0,
       "TS_PCT": 112.5,
       "games": 2
+    }
+  },
+  {
+    "PLAYER_NAME": "Bella Hines",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5311612",
+    "PPG": 4.5,
+    "APG": 1.5,
+    "RPG": 2.0,
+    "BPG": 0.0,
+    "FG_PCT": 20.0,
+    "TS_PCT": 38.3,
+    "games": 2,
+    "w7": {
+      "PPG": 4.0,
+      "APG": 2.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 0.0,
+      "TS_PCT": 50.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 4.5,
+      "APG": 1.5,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 20.0,
+      "TS_PCT": 38.3,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 3.8,
+      "APG": 0.8,
+      "RPG": 1.4,
+      "BPG": 0.0,
+      "FG_PCT": 23.8,
+      "TS_PCT": 38.7,
+      "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Alisha Nunley",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5315163",
+    "PPG": 4.5,
+    "APG": 0.5,
+    "RPG": 2.0,
+    "BPG": 0.0,
+    "FG_PCT": 40.0,
+    "TS_PCT": 45.0,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 4.5,
+      "APG": 0.5,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 40.0,
+      "TS_PCT": 45.0,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 3.0,
+      "APG": 0.3,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 36.4,
+      "TS_PCT": 40.9,
+      "games": 3
     }
   },
   {
@@ -20829,13 +20493,13 @@
     "TS_PCT": 63.0,
     "games": 3,
     "w7": {
-      "PPG": 6.5,
-      "APG": 3.0,
-      "RPG": 7.0,
-      "BPG": 0.5,
-      "FG_PCT": 71.4,
-      "TS_PCT": 92.9,
-      "games": 2
+      "PPG": 2.0,
+      "APG": 2.0,
+      "RPG": 6.0,
+      "BPG": 0.0,
+      "FG_PCT": 0.0,
+      "TS_PCT": 100.0,
+      "games": 1
     },
     "w14": {
       "PPG": 4.3,
@@ -20893,45 +20557,6 @@
       "FG_PCT": 50.0,
       "TS_PCT": 62.2,
       "games": 6
-    }
-  },
-  {
-    "PLAYER_NAME": "Jestiny Dixon",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5315745",
-    "PPG": 4.3,
-    "APG": 0.7,
-    "RPG": 4.0,
-    "BPG": 0.0,
-    "FG_PCT": 25.0,
-    "TS_PCT": 26.6,
-    "games": 3,
-    "w7": {
-      "PPG": 8.0,
-      "APG": 0.0,
-      "RPG": 7.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 33.3,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 4.3,
-      "APG": 0.7,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 26.6,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 4.3,
-      "APG": 0.7,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 26.6,
-      "games": 3
     }
   },
   {
@@ -21364,6 +20989,45 @@
     }
   },
   {
+    "PLAYER_NAME": "Zya Vann",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5239093",
+    "PPG": 4.0,
+    "APG": 2.0,
+    "RPG": 0.5,
+    "BPG": 0.2,
+    "FG_PCT": 24.0,
+    "TS_PCT": 30.4,
+    "games": 4,
+    "w7": {
+      "PPG": 7.0,
+      "APG": 2.0,
+      "RPG": 0.5,
+      "BPG": 0.5,
+      "FG_PCT": 38.5,
+      "TS_PCT": 53.8,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 4.0,
+      "APG": 2.0,
+      "RPG": 0.5,
+      "BPG": 0.2,
+      "FG_PCT": 24.0,
+      "TS_PCT": 30.4,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 6.5,
+      "APG": 2.5,
+      "RPG": 1.1,
+      "BPG": 0.2,
+      "FG_PCT": 33.9,
+      "TS_PCT": 39.2,
+      "games": 8
+    }
+  },
+  {
     "PLAYER_NAME": "Anna Minaeva",
     "TEAM_ABBREVIATION": "LSU",
     "id": "5455247",
@@ -21559,6 +21223,45 @@
     }
   },
   {
+    "PLAYER_NAME": "Jessie-May Hall",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5457352",
+    "PPG": 4.0,
+    "APG": 1.0,
+    "RPG": 2.0,
+    "BPG": 0.5,
+    "FG_PCT": 16.7,
+    "TS_PCT": 46.3,
+    "games": 2,
+    "w7": {
+      "PPG": 8.0,
+      "APG": 2.0,
+      "RPG": 4.0,
+      "BPG": 1.0,
+      "FG_PCT": 16.7,
+      "TS_PCT": 66.7,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 4.0,
+      "APG": 1.0,
+      "RPG": 2.0,
+      "BPG": 0.5,
+      "FG_PCT": 16.7,
+      "TS_PCT": 46.3,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 4.0,
+      "APG": 2.0,
+      "RPG": 2.6,
+      "BPG": 0.2,
+      "FG_PCT": 27.8,
+      "TS_PCT": 43.8,
+      "games": 5
+    }
+  },
+  {
     "PLAYER_NAME": "Emma Zuniga",
     "TEAM_ABBREVIATION": "PRST",
     "id": "5457896",
@@ -21648,13 +21351,13 @@
     "TS_PCT": 66.7,
     "games": 2,
     "w7": {
-      "PPG": 4.0,
-      "APG": 1.0,
-      "RPG": 5.0,
-      "BPG": 1.0,
+      "PPG": 8.0,
+      "APG": 2.0,
+      "RPG": 10.0,
+      "BPG": 2.0,
       "FG_PCT": 50.0,
       "TS_PCT": 66.7,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 4.0,
@@ -21687,13 +21390,13 @@
     "TS_PCT": 75.2,
     "games": 2,
     "w7": {
-      "PPG": 4.0,
-      "APG": 0.5,
-      "RPG": 0.5,
+      "PPG": 6.0,
+      "APG": 1.0,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 75.0,
+      "FG_PCT": 66.7,
       "TS_PCT": 100.0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 4.0,
@@ -22076,15 +21779,7 @@
     "FG_PCT": 40.0,
     "TS_PCT": 36.8,
     "games": 1,
-    "w7": {
-      "PPG": 4.0,
-      "APG": 1.0,
-      "RPG": 2.0,
-      "BPG": 1.0,
-      "FG_PCT": 40.0,
-      "TS_PCT": 40.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 4.0,
       "APG": 1.0,
@@ -22115,15 +21810,7 @@
     "FG_PCT": 25.0,
     "TS_PCT": 41.0,
     "games": 1,
-    "w7": {
-      "PPG": 4.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 50.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 4.0,
       "APG": 0.0,
@@ -23043,6 +22730,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Angela Carroll",
+    "TEAM_ABBREVIATION": "ARST",
+    "id": "5315202",
+    "PPG": 4.0,
+    "APG": 1.0,
+    "RPG": 7.0,
+    "BPG": 1.0,
+    "FG_PCT": 20.0,
+    "TS_PCT": 34.0,
+    "games": 1,
+    "w7": null,
+    "w14": {
+      "PPG": 4.0,
+      "APG": 1.0,
+      "RPG": 7.0,
+      "BPG": 1.0,
+      "FG_PCT": 20.0,
+      "TS_PCT": 34.0,
+      "games": 1
+    },
+    "w30": {
+      "PPG": 5.5,
+      "APG": 0.5,
+      "RPG": 5.5,
+      "BPG": 1.0,
+      "FG_PCT": 40.0,
+      "TS_PCT": 48.6,
+      "games": 2
+    }
+  },
+  {
     "PLAYER_NAME": "Noelle Mulvanny",
     "TEAM_ABBREVIATION": "UCSD",
     "id": "5458175",
@@ -23384,107 +23102,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Adriana Robles",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5315341",
-    "PPG": 4.0,
-    "APG": 3.0,
-    "RPG": 2.0,
-    "BPG": 0.0,
-    "FG_PCT": 28.6,
-    "TS_PCT": 28.6,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 4.0,
-      "APG": 3.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 28.6,
-      "TS_PCT": 28.6,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 7.0,
-      "APG": 3.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 31.2,
-      "TS_PCT": 39.4,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Tanyuel Welch",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5107560",
-    "PPG": 4.0,
-    "APG": 5.0,
-    "RPG": 5.0,
-    "BPG": 0.0,
-    "FG_PCT": 25.0,
-    "TS_PCT": 25.0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 4.0,
-      "APG": 5.0,
-      "RPG": 5.0,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 25.0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 4.0,
-      "APG": 5.0,
-      "RPG": 5.0,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 25.0,
-      "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Lizzy Spaight",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5455528",
-    "PPG": 3.8,
-    "APG": 2.6,
-    "RPG": 1.8,
-    "BPG": 0.0,
-    "FG_PCT": 58.3,
-    "TS_PCT": 71.3,
-    "games": 5,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.5,
-      "RPG": 0.5,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 3.8,
-      "APG": 2.6,
-      "RPG": 1.8,
-      "BPG": 0.0,
-      "FG_PCT": 58.3,
-      "TS_PCT": 71.3,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 2.6,
-      "APG": 1.6,
-      "RPG": 1.4,
-      "BPG": 0.0,
-      "FG_PCT": 61.5,
-      "TS_PCT": 73.3,
-      "games": 8
-    }
-  },
-  {
     "PLAYER_NAME": "Caya Smith",
     "TEAM_ABBREVIATION": "OU",
     "id": "5239094",
@@ -23496,13 +23113,13 @@
     "TS_PCT": 58.5,
     "games": 3,
     "w7": {
-      "PPG": 5.5,
-      "APG": 2.0,
-      "RPG": 2.5,
-      "BPG": 0.5,
+      "PPG": 2.0,
+      "APG": 1.0,
+      "RPG": 5.0,
+      "BPG": 1.0,
       "FG_PCT": 50.0,
-      "TS_PCT": 137.5,
-      "games": 2
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 3.7,
@@ -23560,6 +23177,45 @@
       "FG_PCT": 17.9,
       "TS_PCT": 24.8,
       "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Kaelyn Carroll",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5311619",
+    "PPG": 3.7,
+    "APG": 1.3,
+    "RPG": 2.7,
+    "BPG": 0.0,
+    "FG_PCT": 57.1,
+    "TS_PCT": 78.6,
+    "games": 3,
+    "w7": {
+      "PPG": 6.0,
+      "APG": 3.0,
+      "RPG": 4.0,
+      "BPG": 0.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 75.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 3.7,
+      "APG": 1.3,
+      "RPG": 2.7,
+      "BPG": 0.0,
+      "FG_PCT": 57.1,
+      "TS_PCT": 78.6,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 2.3,
+      "APG": 0.7,
+      "RPG": 1.5,
+      "BPG": 0.3,
+      "FG_PCT": 38.5,
+      "TS_PCT": 53.8,
+      "games": 6
     }
   },
   {
@@ -23680,42 +23336,34 @@
     }
   },
   {
-    "PLAYER_NAME": "Kaelyn Carroll",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5311619",
+    "PLAYER_NAME": "DeMya Porter",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5243528",
     "PPG": 3.5,
-    "APG": 1.0,
-    "RPG": 2.2,
-    "BPG": 0.5,
-    "FG_PCT": 38.5,
-    "TS_PCT": 53.8,
-    "games": 4,
-    "w7": {
-      "PPG": 5.5,
-      "APG": 2.0,
-      "RPG": 3.5,
-      "BPG": 0.0,
-      "FG_PCT": 57.1,
-      "TS_PCT": 78.6,
-      "games": 2
-    },
+    "APG": 0.0,
+    "RPG": 3.0,
+    "BPG": 0.0,
+    "FG_PCT": 18.8,
+    "TS_PCT": 20.7,
+    "games": 2,
+    "w7": null,
     "w14": {
       "PPG": 3.5,
-      "APG": 1.0,
-      "RPG": 2.2,
-      "BPG": 0.5,
-      "FG_PCT": 38.5,
-      "TS_PCT": 53.8,
-      "games": 4
+      "APG": 0.0,
+      "RPG": 3.0,
+      "BPG": 0.0,
+      "FG_PCT": 18.8,
+      "TS_PCT": 20.7,
+      "games": 2
     },
     "w30": {
-      "PPG": 2.3,
-      "APG": 0.7,
-      "RPG": 1.5,
-      "BPG": 0.3,
-      "FG_PCT": 38.5,
-      "TS_PCT": 53.8,
-      "games": 6
+      "PPG": 3.0,
+      "APG": 0.0,
+      "RPG": 3.3,
+      "BPG": 0.0,
+      "FG_PCT": 16.7,
+      "TS_PCT": 17.5,
+      "games": 3
     }
   },
   {
@@ -23781,37 +23429,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Jasmine Jordan",
-    "TEAM_ABBREVIATION": "ARST",
-    "id": "5315233",
-    "PPG": 3.5,
-    "APG": 0.5,
-    "RPG": 5.0,
-    "BPG": 1.0,
-    "FG_PCT": 50.0,
-    "TS_PCT": 50.9,
-    "games": 2,
-    "w7": null,
-    "w14": {
-      "PPG": 3.5,
-      "APG": 0.5,
-      "RPG": 5.0,
-      "BPG": 1.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 50.9,
-      "games": 2
-    },
-    "w30": {
-      "PPG": 3.5,
-      "APG": 0.5,
-      "RPG": 5.0,
-      "BPG": 1.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 50.9,
-      "games": 2
-    }
-  },
-  {
     "PLAYER_NAME": "Aloni Oliver",
     "TEAM_ABBREVIATION": "CSUB",
     "id": "5242460",
@@ -23840,45 +23457,6 @@
       "FG_PCT": 40.0,
       "TS_PCT": 59.5,
       "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Lety Vasconcelos",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5175473",
-    "PPG": 3.4,
-    "APG": 0.6,
-    "RPG": 7.4,
-    "BPG": 1.4,
-    "FG_PCT": 46.7,
-    "TS_PCT": 43.8,
-    "games": 5,
-    "w7": {
-      "PPG": 4.3,
-      "APG": 0.0,
-      "RPG": 6.7,
-      "BPG": 1.3,
-      "FG_PCT": 62.5,
-      "TS_PCT": 81.2,
-      "games": 3
-    },
-    "w14": {
-      "PPG": 3.4,
-      "APG": 0.6,
-      "RPG": 7.4,
-      "BPG": 1.4,
-      "FG_PCT": 46.7,
-      "TS_PCT": 43.8,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 3.8,
-      "APG": 0.5,
-      "RPG": 7.2,
-      "BPG": 1.1,
-      "FG_PCT": 44.8,
-      "TS_PCT": 41.1,
-      "games": 8
     }
   },
   {
@@ -23917,45 +23495,6 @@
       "BPG": 0.6,
       "FG_PCT": 66.7,
       "TS_PCT": 74.3,
-      "games": 5
-    }
-  },
-  {
-    "PLAYER_NAME": "Claudia Contell",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5457354",
-    "PPG": 3.3,
-    "APG": 0.7,
-    "RPG": 0.7,
-    "BPG": 0.0,
-    "FG_PCT": 60.0,
-    "TS_PCT": 74.0,
-    "games": 3,
-    "w7": {
-      "PPG": 6.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 100.0,
-      "TS_PCT": 150.0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 3.3,
-      "APG": 0.7,
-      "RPG": 0.7,
-      "BPG": 0.0,
-      "FG_PCT": 60.0,
-      "TS_PCT": 74.0,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 2.0,
-      "APG": 0.4,
-      "RPG": 0.4,
-      "BPG": 0.0,
-      "FG_PCT": 60.0,
-      "TS_PCT": 74.0,
       "games": 5
     }
   },
@@ -24035,6 +23574,45 @@
       "FG_PCT": 38.5,
       "TS_PCT": 48.9,
       "games": 7
+    }
+  },
+  {
+    "PLAYER_NAME": "Lety Vasconcelos",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5175473",
+    "PPG": 3.2,
+    "APG": 0.0,
+    "RPG": 6.2,
+    "BPG": 1.2,
+    "FG_PCT": 45.5,
+    "TS_PCT": 47.7,
+    "games": 4,
+    "w7": {
+      "PPG": 4.3,
+      "APG": 0.0,
+      "RPG": 6.7,
+      "BPG": 1.3,
+      "FG_PCT": 62.5,
+      "TS_PCT": 81.2,
+      "games": 3
+    },
+    "w14": {
+      "PPG": 3.2,
+      "APG": 0.0,
+      "RPG": 6.2,
+      "BPG": 1.2,
+      "FG_PCT": 45.5,
+      "TS_PCT": 47.7,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 3.8,
+      "APG": 0.5,
+      "RPG": 7.2,
+      "BPG": 1.1,
+      "FG_PCT": 44.8,
+      "TS_PCT": 41.1,
+      "games": 8
     }
   },
   {
@@ -24974,41 +24552,41 @@
     }
   },
   {
-    "PLAYER_NAME": "Jadyn Wooten",
+    "PLAYER_NAME": "Laura Vilcinskas",
     "TEAM_ABBREVIATION": "TCU",
-    "id": "5239469",
+    "id": "5457353",
     "PPG": 3.0,
-    "APG": 7.0,
-    "RPG": 4.3,
-    "BPG": 0.3,
-    "FG_PCT": 26.7,
-    "TS_PCT": 27.6,
-    "games": 3,
+    "APG": 0.0,
+    "RPG": 2.5,
+    "BPG": 0.0,
+    "FG_PCT": 50.0,
+    "TS_PCT": 52.1,
+    "games": 2,
     "w7": {
       "PPG": 2.0,
-      "APG": 4.0,
-      "RPG": 3.0,
+      "APG": 0.0,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 33.3,
+      "FG_PCT": 100.0,
+      "TS_PCT": 100.0,
       "games": 1
     },
     "w14": {
       "PPG": 3.0,
-      "APG": 7.0,
-      "RPG": 4.3,
-      "BPG": 0.3,
-      "FG_PCT": 26.7,
-      "TS_PCT": 27.6,
-      "games": 3
+      "APG": 0.0,
+      "RPG": 2.5,
+      "BPG": 0.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 52.1,
+      "games": 2
     },
     "w30": {
-      "PPG": 7.2,
-      "APG": 5.8,
-      "RPG": 4.2,
-      "BPG": 0.2,
-      "FG_PCT": 41.2,
-      "TS_PCT": 46.3,
+      "PPG": 3.4,
+      "APG": 0.0,
+      "RPG": 1.2,
+      "BPG": 0.0,
+      "FG_PCT": 66.7,
+      "TS_PCT": 70.4,
       "games": 5
     }
   },
@@ -25049,6 +24627,45 @@
       "FG_PCT": 25.0,
       "TS_PCT": 28.2,
       "games": 2
+    }
+  },
+  {
+    "PLAYER_NAME": "Petra Toman",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5456433",
+    "PPG": 3.0,
+    "APG": 0.7,
+    "RPG": 1.3,
+    "BPG": 1.0,
+    "FG_PCT": 33.3,
+    "TS_PCT": 50.0,
+    "games": 3,
+    "w7": {
+      "PPG": 6.0,
+      "APG": 1.0,
+      "RPG": 1.0,
+      "BPG": 1.0,
+      "FG_PCT": 40.0,
+      "TS_PCT": 60.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 3.0,
+      "APG": 0.7,
+      "RPG": 1.3,
+      "BPG": 1.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 50.0,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 1.5,
+      "APG": 0.5,
+      "RPG": 1.0,
+      "BPG": 0.5,
+      "FG_PCT": 30.0,
+      "TS_PCT": 45.0,
+      "games": 6
     }
   },
   {
@@ -25439,84 +25056,6 @@
       "FG_PCT": 14.3,
       "TS_PCT": 34.2,
       "games": 4
-    }
-  },
-  {
-    "PLAYER_NAME": "DeMya Porter",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5243528",
-    "PPG": 3.0,
-    "APG": 0.0,
-    "RPG": 3.3,
-    "BPG": 0.0,
-    "FG_PCT": 16.7,
-    "TS_PCT": 17.5,
-    "games": 3,
-    "w7": {
-      "PPG": 4.0,
-      "APG": 0.0,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 22.2,
-      "TS_PCT": 22.2,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 3.0,
-      "APG": 0.0,
-      "RPG": 3.3,
-      "BPG": 0.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 17.5,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 3.0,
-      "APG": 0.0,
-      "RPG": 3.3,
-      "BPG": 0.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 17.5,
-      "games": 3
-    }
-  },
-  {
-    "PLAYER_NAME": "Alisha Nunley",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5315163",
-    "PPG": 3.0,
-    "APG": 0.3,
-    "RPG": 2.0,
-    "BPG": 0.0,
-    "FG_PCT": 36.4,
-    "TS_PCT": 40.9,
-    "games": 3,
-    "w7": {
-      "PPG": 5.0,
-      "APG": 0.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 100.0,
-      "TS_PCT": 125.0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 3.0,
-      "APG": 0.3,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 36.4,
-      "TS_PCT": 40.9,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 3.0,
-      "APG": 0.3,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 36.4,
-      "TS_PCT": 40.9,
-      "games": 3
     }
   },
   {
@@ -26977,37 +26516,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Jada Maples",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5455258",
-    "PPG": 3.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 100.0,
-    "TS_PCT": 150.0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 3.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 100.0,
-      "TS_PCT": 150.0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 3.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 100.0,
-      "TS_PCT": 150.0,
-      "games": 1
-    }
-  },
-  {
     "PLAYER_NAME": "Somto Okafor",
     "TEAM_ABBREVIATION": "UCLA",
     "id": "5456428",
@@ -27136,13 +26644,13 @@
     "TS_PCT": 36.4,
     "games": 3,
     "w7": {
-      "PPG": 1.5,
-      "APG": 2.0,
-      "RPG": 1.5,
+      "PPG": 3.0,
+      "APG": 0.0,
+      "RPG": 1.0,
       "BPG": 0.0,
-      "FG_PCT": 14.3,
-      "TS_PCT": 21.4,
-      "games": 2
+      "FG_PCT": 33.3,
+      "TS_PCT": 50.0,
+      "games": 1
     },
     "w14": {
       "PPG": 2.7,
@@ -27175,13 +26683,13 @@
     "TS_PCT": 45.0,
     "games": 3,
     "w7": {
-      "PPG": 3.0,
+      "PPG": 0.0,
       "APG": 0.0,
-      "RPG": 4.0,
+      "RPG": 5.0,
       "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 50.0,
-      "games": 2
+      "FG_PCT": 0.0,
+      "TS_PCT": 0.0,
+      "games": 1
     },
     "w14": {
       "PPG": 2.7,
@@ -27214,13 +26722,13 @@
     "TS_PCT": 50.8,
     "games": 3,
     "w7": {
-      "PPG": 3.0,
-      "APG": 0.5,
-      "RPG": 3.0,
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 50.0,
-      "games": 2
+      "FG_PCT": 0.0,
+      "TS_PCT": 0.0,
+      "games": 1
     },
     "w14": {
       "PPG": 2.7,
@@ -27242,42 +26750,42 @@
     }
   },
   {
-    "PLAYER_NAME": "Jessie-May Hall",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5457352",
+    "PLAYER_NAME": "Macey Huard",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5175995",
     "PPG": 2.7,
-    "APG": 0.7,
-    "RPG": 1.3,
-    "BPG": 0.3,
-    "FG_PCT": 16.7,
-    "TS_PCT": 46.3,
+    "APG": 0.3,
+    "RPG": 2.7,
+    "BPG": 0.0,
+    "FG_PCT": 42.9,
+    "TS_PCT": 50.8,
     "games": 3,
     "w7": {
       "PPG": 8.0,
-      "APG": 2.0,
-      "RPG": 4.0,
-      "BPG": 1.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 66.7,
+      "APG": 1.0,
+      "RPG": 7.0,
+      "BPG": 0.0,
+      "FG_PCT": 60.0,
+      "TS_PCT": 80.0,
       "games": 1
     },
     "w14": {
       "PPG": 2.7,
-      "APG": 0.7,
-      "RPG": 1.3,
-      "BPG": 0.3,
-      "FG_PCT": 16.7,
-      "TS_PCT": 46.3,
+      "APG": 0.3,
+      "RPG": 2.7,
+      "BPG": 0.0,
+      "FG_PCT": 42.9,
+      "TS_PCT": 50.8,
       "games": 3
     },
     "w30": {
-      "PPG": 4.0,
-      "APG": 2.0,
-      "RPG": 2.6,
-      "BPG": 0.2,
-      "FG_PCT": 27.8,
-      "TS_PCT": 43.8,
-      "games": 5
+      "PPG": 1.7,
+      "APG": 0.2,
+      "RPG": 1.7,
+      "BPG": 0.0,
+      "FG_PCT": 42.9,
+      "TS_PCT": 57.1,
+      "games": 6
     }
   },
   {
@@ -27359,45 +26867,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Divine Bourrage",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5311613",
-    "PPG": 2.6,
-    "APG": 0.6,
-    "RPG": 4.6,
-    "BPG": 0.0,
-    "FG_PCT": 42.9,
-    "TS_PCT": 46.4,
-    "games": 5,
-    "w7": {
-      "PPG": 1.7,
-      "APG": 0.7,
-      "RPG": 5.3,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 31.2,
-      "games": 3
-    },
-    "w14": {
-      "PPG": 2.6,
-      "APG": 0.6,
-      "RPG": 4.6,
-      "BPG": 0.0,
-      "FG_PCT": 42.9,
-      "TS_PCT": 46.4,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 2.4,
-      "APG": 0.5,
-      "RPG": 3.6,
-      "BPG": 0.0,
-      "FG_PCT": 45.0,
-      "TS_PCT": 44.6,
-      "games": 8
-    }
-  },
-  {
     "PLAYER_NAME": "Courtney Ogden",
     "TEAM_ABBREVIATION": "MICH",
     "id": "5175936",
@@ -27468,37 +26937,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Maya Chocano",
-    "TEAM_ABBREVIATION": "ARST",
-    "id": "5177871",
-    "PPG": 2.5,
-    "APG": 1.0,
-    "RPG": 4.5,
-    "BPG": 0.0,
-    "FG_PCT": 15.4,
-    "TS_PCT": 18.0,
-    "games": 2,
-    "w7": null,
-    "w14": {
-      "PPG": 2.5,
-      "APG": 1.0,
-      "RPG": 4.5,
-      "BPG": 0.0,
-      "FG_PCT": 15.4,
-      "TS_PCT": 18.0,
-      "games": 2
-    },
-    "w30": {
-      "PPG": 2.5,
-      "APG": 1.0,
-      "RPG": 4.5,
-      "BPG": 0.0,
-      "FG_PCT": 15.4,
-      "TS_PCT": 18.0,
-      "games": 2
-    }
-  },
-  {
     "PLAYER_NAME": "Ayse Melek Demirer",
     "TEAM_ABBREVIATION": "LOU",
     "id": "5456856",
@@ -27510,13 +26948,13 @@
     "TS_PCT": 73.5,
     "games": 3,
     "w7": {
-      "PPG": 3.5,
-      "APG": 0.5,
-      "RPG": 1.0,
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 66.7,
-      "TS_PCT": 116.7,
-      "games": 2
+      "FG_PCT": 0.0,
+      "TS_PCT": 0.0,
+      "games": 1
     },
     "w14": {
       "PPG": 2.3,
@@ -27535,6 +26973,84 @@
       "FG_PCT": 40.0,
       "TS_PCT": 52.4,
       "games": 7
+    }
+  },
+  {
+    "PLAYER_NAME": "Daniella McLean",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5311755",
+    "PPG": 2.3,
+    "APG": 0.3,
+    "RPG": 1.3,
+    "BPG": 0.0,
+    "FG_PCT": 50.0,
+    "TS_PCT": 50.9,
+    "games": 3,
+    "w7": {
+      "PPG": 7.0,
+      "APG": 1.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 60.0,
+      "TS_PCT": 70.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 2.3,
+      "APG": 0.3,
+      "RPG": 1.3,
+      "BPG": 0.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 50.9,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 1.3,
+      "APG": 0.2,
+      "RPG": 1.0,
+      "BPG": 0.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 51.5,
+      "games": 6
+    }
+  },
+  {
+    "PLAYER_NAME": "Divine Bourrage",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5311613",
+    "PPG": 2.2,
+    "APG": 0.8,
+    "RPG": 4.8,
+    "BPG": 0.0,
+    "FG_PCT": 33.3,
+    "TS_PCT": 37.5,
+    "games": 4,
+    "w7": {
+      "PPG": 1.7,
+      "APG": 0.7,
+      "RPG": 5.3,
+      "BPG": 0.0,
+      "FG_PCT": 25.0,
+      "TS_PCT": 31.2,
+      "games": 3
+    },
+    "w14": {
+      "PPG": 2.2,
+      "APG": 0.8,
+      "RPG": 4.8,
+      "BPG": 0.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 37.5,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 2.4,
+      "APG": 0.5,
+      "RPG": 3.6,
+      "BPG": 0.0,
+      "FG_PCT": 45.0,
+      "TS_PCT": 44.6,
+      "games": 8
     }
   },
   {
@@ -27574,45 +27090,6 @@
       "FG_PCT": 21.1,
       "TS_PCT": 33.7,
       "games": 7
-    }
-  },
-  {
-    "PLAYER_NAME": "Petra Toman",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5456433",
-    "PPG": 2.2,
-    "APG": 0.8,
-    "RPG": 1.5,
-    "BPG": 0.8,
-    "FG_PCT": 33.3,
-    "TS_PCT": 50.0,
-    "games": 4,
-    "w7": {
-      "PPG": 3.0,
-      "APG": 1.0,
-      "RPG": 2.0,
-      "BPG": 1.5,
-      "FG_PCT": 25.0,
-      "TS_PCT": 37.5,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 2.2,
-      "APG": 0.8,
-      "RPG": 1.5,
-      "BPG": 0.8,
-      "FG_PCT": 33.3,
-      "TS_PCT": 50.0,
-      "games": 4
-    },
-    "w30": {
-      "PPG": 1.5,
-      "APG": 0.5,
-      "RPG": 1.0,
-      "BPG": 0.5,
-      "FG_PCT": 30.0,
-      "TS_PCT": 45.0,
-      "games": 6
     }
   },
   {
@@ -28474,6 +27951,84 @@
     }
   },
   {
+    "PLAYER_NAME": "Jadyn Wooten",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5239469",
+    "PPG": 2.0,
+    "APG": 5.0,
+    "RPG": 4.5,
+    "BPG": 0.5,
+    "FG_PCT": 28.6,
+    "TS_PCT": 26.9,
+    "games": 2,
+    "w7": {
+      "PPG": 2.0,
+      "APG": 4.0,
+      "RPG": 3.0,
+      "BPG": 0.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 33.3,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 2.0,
+      "APG": 5.0,
+      "RPG": 4.5,
+      "BPG": 0.5,
+      "FG_PCT": 28.6,
+      "TS_PCT": 26.9,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 7.2,
+      "APG": 5.8,
+      "RPG": 4.2,
+      "BPG": 0.2,
+      "FG_PCT": 41.2,
+      "TS_PCT": 46.3,
+      "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Camille Williams",
+    "TEAM_ABBREVIATION": "TCU",
+    "id": "5312392",
+    "PPG": 2.0,
+    "APG": 0.0,
+    "RPG": 2.0,
+    "BPG": 0.0,
+    "FG_PCT": 50.0,
+    "TS_PCT": 53.2,
+    "games": 2,
+    "w7": {
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 2.0,
+      "APG": 0.0,
+      "RPG": 2.0,
+      "BPG": 0.0,
+      "FG_PCT": 50.0,
+      "TS_PCT": 53.2,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 0.8,
+      "APG": 0.0,
+      "RPG": 0.8,
+      "BPG": 0.0,
+      "FG_PCT": 33.3,
+      "TS_PCT": 42.0,
+      "games": 5
+    }
+  },
+  {
     "PLAYER_NAME": "Tylissa Henderson",
     "TEAM_ABBREVIATION": "GRAM",
     "id": "5315039",
@@ -28626,84 +28181,6 @@
       "BPG": 0.0,
       "FG_PCT": 75.0,
       "TS_PCT": 90.1,
-      "games": 6
-    }
-  },
-  {
-    "PLAYER_NAME": "Daniella McLean",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5311755",
-    "PPG": 2.0,
-    "APG": 0.2,
-    "RPG": 1.5,
-    "BPG": 0.0,
-    "FG_PCT": 50.0,
-    "TS_PCT": 51.5,
-    "games": 4,
-    "w7": {
-      "PPG": 3.5,
-      "APG": 0.5,
-      "RPG": 1.5,
-      "BPG": 0.0,
-      "FG_PCT": 60.0,
-      "TS_PCT": 70.0,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 2.0,
-      "APG": 0.2,
-      "RPG": 1.5,
-      "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 51.5,
-      "games": 4
-    },
-    "w30": {
-      "PPG": 1.3,
-      "APG": 0.2,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 51.5,
-      "games": 6
-    }
-  },
-  {
-    "PLAYER_NAME": "Macey Huard",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5175995",
-    "PPG": 2.0,
-    "APG": 0.2,
-    "RPG": 2.0,
-    "BPG": 0.0,
-    "FG_PCT": 42.9,
-    "TS_PCT": 50.8,
-    "games": 4,
-    "w7": {
-      "PPG": 4.0,
-      "APG": 0.5,
-      "RPG": 3.5,
-      "BPG": 0.0,
-      "FG_PCT": 42.9,
-      "TS_PCT": 57.1,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 2.0,
-      "APG": 0.2,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 42.9,
-      "TS_PCT": 50.8,
-      "games": 4
-    },
-    "w30": {
-      "PPG": 1.7,
-      "APG": 0.2,
-      "RPG": 1.7,
-      "BPG": 0.0,
-      "FG_PCT": 42.9,
-      "TS_PCT": 57.1,
       "games": 6
     }
   },
@@ -28991,15 +28468,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 25.8,
     "games": 1,
-    "w7": {
-      "PPG": 2.0,
-      "APG": 2.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 33.3,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 2.0,
       "APG": 2.0,
@@ -29030,15 +28499,7 @@
     "FG_PCT": 100.0,
     "TS_PCT": 100.0,
     "games": 1,
-    "w7": {
-      "PPG": 2.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 1.0,
-      "FG_PCT": 100.0,
-      "TS_PCT": 100.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 2.0,
       "APG": 0.0,
@@ -29069,15 +28530,7 @@
     "FG_PCT": 25.0,
     "TS_PCT": 25.0,
     "games": 1,
-    "w7": {
-      "PPG": 2.0,
-      "APG": 1.0,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 25.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 2.0,
       "APG": 1.0,
@@ -29108,15 +28561,7 @@
     "FG_PCT": 20.0,
     "TS_PCT": 20.0,
     "games": 1,
-    "w7": {
-      "PPG": 2.0,
-      "APG": 1.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 20.0,
-      "TS_PCT": 20.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 2.0,
       "APG": 1.0,
@@ -29134,6 +28579,37 @@
       "FG_PCT": 20.0,
       "TS_PCT": 20.0,
       "games": 1
+    }
+  },
+  {
+    "PLAYER_NAME": "Taelar Felton",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5462236",
+    "PPG": 2.0,
+    "APG": 1.5,
+    "RPG": 1.5,
+    "BPG": 0.0,
+    "FG_PCT": 25.0,
+    "TS_PCT": 37.6,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 2.0,
+      "APG": 1.5,
+      "RPG": 1.5,
+      "BPG": 0.0,
+      "FG_PCT": 25.0,
+      "TS_PCT": 37.6,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 1.7,
+      "APG": 1.0,
+      "RPG": 1.7,
+      "BPG": 0.0,
+      "FG_PCT": 20.0,
+      "TS_PCT": 34.7,
+      "games": 3
     }
   },
   {
@@ -30408,6 +29884,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Allyson Ferguson",
+    "TEAM_ABBREVIATION": "ARST",
+    "id": "5315035",
+    "PPG": 2.0,
+    "APG": 1.0,
+    "RPG": 3.0,
+    "BPG": 1.0,
+    "FG_PCT": 100.0,
+    "TS_PCT": 100.0,
+    "games": 1,
+    "w7": null,
+    "w14": {
+      "PPG": 2.0,
+      "APG": 1.0,
+      "RPG": 3.0,
+      "BPG": 1.0,
+      "FG_PCT": 100.0,
+      "TS_PCT": 100.0,
+      "games": 1
+    },
+    "w30": {
+      "PPG": 1.5,
+      "APG": 0.5,
+      "RPG": 1.5,
+      "BPG": 0.5,
+      "FG_PCT": 100.0,
+      "TS_PCT": 79.8,
+      "games": 2
+    }
+  },
+  {
     "PLAYER_NAME": "Marina Radocaj",
     "TEAM_ABBREVIATION": "PAC",
     "id": "5175871",
@@ -30842,76 +30349,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Natalya Hodge",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5455255",
-    "PPG": 2.0,
-    "APG": 0.0,
-    "RPG": 2.0,
-    "BPG": 0.0,
-    "FG_PCT": 33.3,
-    "TS_PCT": 33.3,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 2.0,
-      "APG": 0.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 33.3,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 2.0,
-      "APG": 0.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 33.3,
-      "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Amayah Garcia",
-    "TEAM_ABBREVIATION": "WASH",
-    "id": "5456432",
-    "PPG": 1.8,
-    "APG": 1.2,
-    "RPG": 2.2,
-    "BPG": 0.2,
-    "FG_PCT": 21.4,
-    "TS_PCT": 25.0,
-    "games": 4,
-    "w7": {
-      "PPG": 1.0,
-      "APG": 2.5,
-      "RPG": 3.5,
-      "BPG": 0.0,
-      "FG_PCT": 14.3,
-      "TS_PCT": 14.3,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 1.8,
-      "APG": 1.2,
-      "RPG": 2.2,
-      "BPG": 0.2,
-      "FG_PCT": 21.4,
-      "TS_PCT": 25.0,
-      "games": 4
-    },
-    "w30": {
-      "PPG": 1.5,
-      "APG": 1.0,
-      "RPG": 2.3,
-      "BPG": 0.2,
-      "FG_PCT": 19.0,
-      "TS_PCT": 21.4,
-      "games": 6
-    }
-  },
-  {
     "PLAYER_NAME": "Lola Lampley",
     "TEAM_ABBREVIATION": "LSU",
     "id": "5455245",
@@ -30948,6 +30385,45 @@
       "FG_PCT": 40.0,
       "TS_PCT": 53.7,
       "games": 5
+    }
+  },
+  {
+    "PLAYER_NAME": "Amayah Garcia",
+    "TEAM_ABBREVIATION": "WASH",
+    "id": "5456432",
+    "PPG": 1.7,
+    "APG": 1.7,
+    "RPG": 2.3,
+    "BPG": 0.0,
+    "FG_PCT": 22.2,
+    "TS_PCT": 27.8,
+    "games": 3,
+    "w7": {
+      "PPG": 0.0,
+      "APG": 1.0,
+      "RPG": 4.0,
+      "BPG": 0.0,
+      "FG_PCT": 0.0,
+      "TS_PCT": 0.0,
+      "games": 1
+    },
+    "w14": {
+      "PPG": 1.7,
+      "APG": 1.7,
+      "RPG": 2.3,
+      "BPG": 0.0,
+      "FG_PCT": 22.2,
+      "TS_PCT": 27.8,
+      "games": 3
+    },
+    "w30": {
+      "PPG": 1.5,
+      "APG": 1.0,
+      "RPG": 2.3,
+      "BPG": 0.2,
+      "FG_PCT": 19.0,
+      "TS_PCT": 21.4,
+      "games": 6
     }
   },
   {
@@ -31026,123 +30502,6 @@
       "FG_PCT": 75.0,
       "TS_PCT": 66.5,
       "games": 6
-    }
-  },
-  {
-    "PLAYER_NAME": "Taelar Felton",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5462236",
-    "PPG": 1.7,
-    "APG": 1.0,
-    "RPG": 1.7,
-    "BPG": 0.0,
-    "FG_PCT": 20.0,
-    "TS_PCT": 34.7,
-    "games": 3,
-    "w7": {
-      "PPG": 1.0,
-      "APG": 2.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 25.0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 1.7,
-      "APG": 1.0,
-      "RPG": 1.7,
-      "BPG": 0.0,
-      "FG_PCT": 20.0,
-      "TS_PCT": 34.7,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 1.7,
-      "APG": 1.0,
-      "RPG": 1.7,
-      "BPG": 0.0,
-      "FG_PCT": 20.0,
-      "TS_PCT": 34.7,
-      "games": 3
-    }
-  },
-  {
-    "PLAYER_NAME": "Zaria Hurston",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5106186",
-    "PPG": 1.7,
-    "APG": 0.3,
-    "RPG": 3.0,
-    "BPG": 0.0,
-    "FG_PCT": 10.0,
-    "TS_PCT": 12.0,
-    "games": 3,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 1.7,
-      "APG": 0.3,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 10.0,
-      "TS_PCT": 12.0,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 1.7,
-      "APG": 0.3,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 10.0,
-      "TS_PCT": 12.0,
-      "games": 3
-    }
-  },
-  {
-    "PLAYER_NAME": "Diamond Hunter",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "4705035",
-    "PPG": 1.7,
-    "APG": 0.3,
-    "RPG": 2.3,
-    "BPG": 0.0,
-    "FG_PCT": 16.7,
-    "TS_PCT": 20.8,
-    "games": 3,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 1.7,
-      "APG": 0.3,
-      "RPG": 2.3,
-      "BPG": 0.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 20.8,
-      "games": 3
-    },
-    "w30": {
-      "PPG": 1.7,
-      "APG": 0.3,
-      "RPG": 2.3,
-      "BPG": 0.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 20.8,
-      "games": 3
     }
   },
   {
@@ -31341,6 +30700,45 @@
     }
   },
   {
+    "PLAYER_NAME": "Lizzy Spaight",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5455528",
+    "PPG": 1.5,
+    "APG": 1.2,
+    "RPG": 1.2,
+    "BPG": 0.0,
+    "FG_PCT": 75.0,
+    "TS_PCT": 75.0,
+    "games": 4,
+    "w7": {
+      "PPG": 0.0,
+      "APG": 0.5,
+      "RPG": 0.5,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 1.5,
+      "APG": 1.2,
+      "RPG": 1.2,
+      "BPG": 0.0,
+      "FG_PCT": 75.0,
+      "TS_PCT": 75.0,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 2.6,
+      "APG": 1.6,
+      "RPG": 1.4,
+      "BPG": 0.0,
+      "FG_PCT": 61.5,
+      "TS_PCT": 73.3,
+      "games": 8
+    }
+  },
+  {
     "PLAYER_NAME": "Maddyn Greenway",
     "TEAM_ABBREVIATION": "UK",
     "id": "5454845",
@@ -31458,6 +30856,37 @@
     }
   },
   {
+    "PLAYER_NAME": "Zaria Hurston",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5106186",
+    "PPG": 1.5,
+    "APG": 0.5,
+    "RPG": 3.0,
+    "BPG": 0.0,
+    "FG_PCT": 12.5,
+    "TS_PCT": 16.9,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 1.5,
+      "APG": 0.5,
+      "RPG": 3.0,
+      "BPG": 0.0,
+      "FG_PCT": 12.5,
+      "TS_PCT": 16.9,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 1.7,
+      "APG": 0.3,
+      "RPG": 3.0,
+      "BPG": 0.0,
+      "FG_PCT": 10.0,
+      "TS_PCT": 12.0,
+      "games": 3
+    }
+  },
+  {
     "PLAYER_NAME": "Mojca Jelenc",
     "TEAM_ABBREVIATION": "OKST",
     "id": "5455216",
@@ -31486,37 +30915,6 @@
       "FG_PCT": 50.0,
       "TS_PCT": 75.0,
       "games": 3
-    }
-  },
-  {
-    "PLAYER_NAME": "Allyson Ferguson",
-    "TEAM_ABBREVIATION": "ARST",
-    "id": "5315035",
-    "PPG": 1.5,
-    "APG": 0.5,
-    "RPG": 1.5,
-    "BPG": 0.5,
-    "FG_PCT": 100.0,
-    "TS_PCT": 79.8,
-    "games": 2,
-    "w7": null,
-    "w14": {
-      "PPG": 1.5,
-      "APG": 0.5,
-      "RPG": 1.5,
-      "BPG": 0.5,
-      "FG_PCT": 100.0,
-      "TS_PCT": 79.8,
-      "games": 2
-    },
-    "w30": {
-      "PPG": 1.5,
-      "APG": 0.5,
-      "RPG": 1.5,
-      "BPG": 0.5,
-      "FG_PCT": 100.0,
-      "TS_PCT": 79.8,
-      "games": 2
     }
   },
   {
@@ -31582,16 +30980,16 @@
     }
   },
   {
-    "PLAYER_NAME": "Camille Williams",
-    "TEAM_ABBREVIATION": "TCU",
-    "id": "5312392",
-    "PPG": 1.3,
-    "APG": 0.0,
-    "RPG": 1.3,
+    "PLAYER_NAME": "Grace Prenter",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5311567",
+    "PPG": 1.2,
+    "APG": 0.2,
+    "RPG": 0.0,
     "BPG": 0.0,
-    "FG_PCT": 33.3,
-    "TS_PCT": 42.0,
-    "games": 3,
+    "FG_PCT": 0,
+    "TS_PCT": 113.6,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -31599,25 +30997,25 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 1
+      "games": 2
     },
     "w14": {
-      "PPG": 1.3,
-      "APG": 0.0,
-      "RPG": 1.3,
+      "PPG": 1.2,
+      "APG": 0.2,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 42.0,
-      "games": 3
+      "FG_PCT": 0,
+      "TS_PCT": 113.6,
+      "games": 4
     },
     "w30": {
-      "PPG": 0.8,
-      "APG": 0.0,
-      "RPG": 0.8,
+      "PPG": 1.4,
+      "APG": 0.2,
+      "RPG": 0.4,
       "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 42.0,
-      "games": 5
+      "FG_PCT": 22.2,
+      "TS_PCT": 49.1,
+      "games": 8
     }
   },
   {
@@ -31944,13 +31342,13 @@
     "TS_PCT": 50.0,
     "games": 3,
     "w7": {
-      "PPG": 1.5,
+      "PPG": 3.0,
       "APG": 0.0,
-      "RPG": 0.5,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 50.0,
-      "games": 2
+      "FG_PCT": 50.0,
+      "TS_PCT": 75.0,
+      "games": 1
     },
     "w14": {
       "PPG": 1.0,
@@ -32011,16 +31409,16 @@
     }
   },
   {
-    "PLAYER_NAME": "Lovisa Asbrink Hose",
+    "PLAYER_NAME": "Sarah Graves",
     "TEAM_ABBREVIATION": "TEX",
-    "id": "5240913",
+    "id": "5122915",
     "PPG": 1.0,
     "APG": 0.0,
-    "RPG": 0.4,
-    "BPG": 0.2,
-    "FG_PCT": 33.3,
-    "TS_PCT": 36.3,
-    "games": 5,
+    "RPG": 0.2,
+    "BPG": 0.0,
+    "FG_PCT": 50.0,
+    "TS_PCT": 69.4,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -32032,59 +31430,20 @@
     },
     "w14": {
       "PPG": 1.0,
-      "APG": 0.0,
-      "RPG": 0.4,
-      "BPG": 0.2,
-      "FG_PCT": 33.3,
-      "TS_PCT": 36.3,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 1.2,
       "APG": 0.0,
       "RPG": 0.2,
-      "BPG": 0.2,
+      "BPG": 0.0,
       "FG_PCT": 50.0,
-      "TS_PCT": 51.2,
-      "games": 8
-    }
-  },
-  {
-    "PLAYER_NAME": "Grace Prenter",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5311567",
-    "PPG": 1.0,
-    "APG": 0.2,
-    "RPG": 0.6,
-    "BPG": 0.0,
-    "FG_PCT": 0.0,
-    "TS_PCT": 34.7,
-    "games": 5,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 1.0,
-      "APG": 0.2,
-      "RPG": 0.6,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 34.7,
-      "games": 5
+      "TS_PCT": 69.4,
+      "games": 4
     },
     "w30": {
-      "PPG": 1.4,
+      "PPG": 1.0,
       "APG": 0.2,
-      "RPG": 0.4,
+      "RPG": 0.2,
       "BPG": 0.0,
-      "FG_PCT": 22.2,
-      "TS_PCT": 49.1,
+      "FG_PCT": 66.7,
+      "TS_PCT": 84.0,
       "games": 8
     }
   },
@@ -32178,13 +31537,13 @@
     "TS_PCT": 30.0,
     "games": 3,
     "w7": {
-      "PPG": 1.5,
-      "APG": 0.5,
-      "RPG": 0.5,
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 20.0,
-      "TS_PCT": 30.0,
-      "games": 2
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 1
     },
     "w14": {
       "PPG": 1.0,
@@ -32217,13 +31576,13 @@
     "TS_PCT": 25.0,
     "games": 3,
     "w7": {
-      "PPG": 1.5,
+      "PPG": 0.0,
       "APG": 0.0,
-      "RPG": 0.5,
+      "RPG": 0.0,
       "BPG": 0.0,
-      "FG_PCT": 16.7,
-      "TS_PCT": 25.0,
-      "games": 2
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 1
     },
     "w14": {
       "PPG": 1.0,
@@ -32450,15 +31809,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 26.6,
     "games": 1,
-    "w7": {
-      "PPG": 1.0,
-      "APG": 0.0,
-      "RPG": 3.0,
-      "BPG": 2.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 50.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 1.0,
       "APG": 0.0,
@@ -32483,29 +31834,21 @@
     "TEAM_ABBREVIATION": "SOU",
     "id": "5243526",
     "PPG": 1.0,
-    "APG": 0.7,
-    "RPG": 3.0,
+    "APG": 0.5,
+    "RPG": 3.5,
     "BPG": 0.0,
-    "FG_PCT": 25.0,
-    "TS_PCT": 30.7,
-    "games": 3,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 4.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "FG_PCT": 50.0,
+    "TS_PCT": 50.0,
+    "games": 2,
+    "w7": null,
     "w14": {
       "PPG": 1.0,
-      "APG": 0.7,
-      "RPG": 3.0,
+      "APG": 0.5,
+      "RPG": 3.5,
       "BPG": 0.0,
-      "FG_PCT": 25.0,
-      "TS_PCT": 30.7,
-      "games": 3
+      "FG_PCT": 50.0,
+      "TS_PCT": 50.0,
+      "games": 2
     },
     "w30": {
       "PPG": 1.0,
@@ -33107,37 +32450,6 @@
     }
   },
   {
-    "PLAYER_NAME": "Abbey Schreacke",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5174277",
-    "PPG": 1.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0.0,
-    "TS_PCT": 11.6,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 1.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 11.6,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 1.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 11.6,
-      "games": 1
-    }
-  },
-  {
     "PLAYER_NAME": "Maya Anderson",
     "TEAM_ABBREVIATION": "MISS",
     "id": "5178152",
@@ -33174,45 +32486,6 @@
       "FG_PCT": 25.0,
       "TS_PCT": 37.5,
       "games": 7
-    }
-  },
-  {
-    "PLAYER_NAME": "Sarah Graves",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5122915",
-    "PPG": 0.8,
-    "APG": 0.0,
-    "RPG": 0.4,
-    "BPG": 0.0,
-    "FG_PCT": 50.0,
-    "TS_PCT": 69.4,
-    "games": 5,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 0.8,
-      "APG": 0.0,
-      "RPG": 0.4,
-      "BPG": 0.0,
-      "FG_PCT": 50.0,
-      "TS_PCT": 69.4,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 1.0,
-      "APG": 0.2,
-      "RPG": 0.2,
-      "BPG": 0.0,
-      "FG_PCT": 66.7,
-      "TS_PCT": 84.0,
-      "games": 8
     }
   },
   {
@@ -33372,42 +32645,42 @@
     }
   },
   {
-    "PLAYER_NAME": "Anaja Hall",
-    "TEAM_ABBREVIATION": "SOU",
-    "id": "5177916",
-    "PPG": 0.7,
-    "APG": 0.0,
-    "RPG": 0.7,
+    "PLAYER_NAME": "Irene Noya Catoira",
+    "TEAM_ABBREVIATION": "ILL",
+    "id": "5240167",
+    "PPG": 0.5,
+    "APG": 0.5,
+    "RPG": 0.5,
     "BPG": 0.0,
-    "FG_PCT": 20.0,
-    "TS_PCT": 20.0,
-    "games": 3,
+    "FG_PCT": 12.5,
+    "TS_PCT": 12.5,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
+      "APG": 0.3,
+      "RPG": 0.3,
       "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
+      "FG_PCT": 0.0,
+      "TS_PCT": 0.0,
+      "games": 3
     },
     "w14": {
-      "PPG": 0.7,
-      "APG": 0.0,
-      "RPG": 0.7,
+      "PPG": 0.5,
+      "APG": 0.5,
+      "RPG": 0.5,
       "BPG": 0.0,
-      "FG_PCT": 20.0,
-      "TS_PCT": 20.0,
-      "games": 3
+      "FG_PCT": 12.5,
+      "TS_PCT": 12.5,
+      "games": 4
     },
     "w30": {
-      "PPG": 0.7,
-      "APG": 0.0,
-      "RPG": 0.7,
+      "PPG": 0.2,
+      "APG": 0.4,
+      "RPG": 0.6,
       "BPG": 0.0,
-      "FG_PCT": 20.0,
-      "TS_PCT": 20.0,
-      "games": 3
+      "FG_PCT": 12.5,
+      "TS_PCT": 12.5,
+      "games": 8
     }
   },
   {
@@ -33447,6 +32720,45 @@
       "FG_PCT": 50.0,
       "TS_PCT": 52.1,
       "games": 7
+    }
+  },
+  {
+    "PLAYER_NAME": "Lovisa Asbrink Hose",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5240913",
+    "PPG": 0.5,
+    "APG": 0.0,
+    "RPG": 0.2,
+    "BPG": 0.2,
+    "FG_PCT": 33.3,
+    "TS_PCT": 33.3,
+    "games": 4,
+    "w7": {
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 0.5,
+      "APG": 0.0,
+      "RPG": 0.2,
+      "BPG": 0.2,
+      "FG_PCT": 33.3,
+      "TS_PCT": 33.3,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 1.2,
+      "APG": 0.0,
+      "RPG": 0.2,
+      "BPG": 0.2,
+      "FG_PCT": 50.0,
+      "TS_PCT": 51.2,
+      "games": 8
     }
   },
   {
@@ -33500,13 +32812,13 @@
     "TS_PCT": 56.8,
     "games": 2,
     "w7": {
-      "PPG": 0.5,
-      "APG": 0.5,
-      "RPG": 2.0,
+      "PPG": 1.0,
+      "APG": 1.0,
+      "RPG": 1.0,
       "BPG": 1.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.5,
@@ -33525,84 +32837,6 @@
       "FG_PCT": 0,
       "TS_PCT": 56.8,
       "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Irene Noya Catoira",
-    "TEAM_ABBREVIATION": "ILL",
-    "id": "5240167",
-    "PPG": 0.4,
-    "APG": 0.4,
-    "RPG": 0.4,
-    "BPG": 0.0,
-    "FG_PCT": 12.5,
-    "TS_PCT": 12.5,
-    "games": 5,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.3,
-      "RPG": 0.3,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 3
-    },
-    "w14": {
-      "PPG": 0.4,
-      "APG": 0.4,
-      "RPG": 0.4,
-      "BPG": 0.0,
-      "FG_PCT": 12.5,
-      "TS_PCT": 12.5,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 0.2,
-      "APG": 0.4,
-      "RPG": 0.6,
-      "BPG": 0.0,
-      "FG_PCT": 12.5,
-      "TS_PCT": 12.5,
-      "games": 8
-    }
-  },
-  {
-    "PLAYER_NAME": "Amalia Holguin",
-    "TEAM_ABBREVIATION": "TEX",
-    "id": "5455525",
-    "PPG": 0.4,
-    "APG": 0.2,
-    "RPG": 0.4,
-    "BPG": 0.4,
-    "FG_PCT": 16.7,
-    "TS_PCT": 14.5,
-    "games": 5,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    },
-    "w14": {
-      "PPG": 0.4,
-      "APG": 0.2,
-      "RPG": 0.4,
-      "BPG": 0.4,
-      "FG_PCT": 16.7,
-      "TS_PCT": 14.5,
-      "games": 5
-    },
-    "w30": {
-      "PPG": 0.6,
-      "APG": 0.1,
-      "RPG": 0.2,
-      "BPG": 0.2,
-      "FG_PCT": 25.0,
-      "TS_PCT": 28.2,
-      "games": 8
     }
   },
   {
@@ -34044,7 +33278,7 @@
     "BPG": 0.0,
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
-    "games": 5,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -34061,7 +33295,7 @@
       "BPG": 0.0,
       "FG_PCT": 0.0,
       "TS_PCT": 0.0,
-      "games": 5
+      "games": 4
     },
     "w30": {
       "PPG": 0.0,
@@ -34083,7 +33317,7 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 5,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -34100,7 +33334,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 5
+      "games": 4
     },
     "w30": {
       "PPG": 0.0,
@@ -34122,7 +33356,7 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 5,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -34139,7 +33373,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 5
+      "games": 4
     },
     "w30": {
       "PPG": 0.0,
@@ -34161,7 +33395,7 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 5,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -34178,7 +33412,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 5
+      "games": 4
     },
     "w30": {
       "PPG": 3.4,
@@ -34200,7 +33434,7 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 5,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -34217,7 +33451,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 5
+      "games": 4
     },
     "w30": {
       "PPG": 0.0,
@@ -35685,12 +34919,12 @@
     "games": 3,
     "w7": {
       "PPG": 0.0,
-      "APG": 2.0,
-      "RPG": 3.0,
+      "APG": 3.0,
+      "RPG": 1.0,
       "BPG": 0.0,
       "FG_PCT": 0.0,
       "TS_PCT": 0.0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -35725,11 +34959,11 @@
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
-      "RPG": 2.0,
-      "BPG": 0.5,
+      "RPG": 4.0,
+      "BPG": 1.0,
       "FG_PCT": 0.0,
       "TS_PCT": 0.0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -35764,11 +34998,11 @@
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
-      "RPG": 0.5,
+      "RPG": 0.0,
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -35807,7 +35041,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -36036,12 +35270,12 @@
     "games": 2,
     "w7": {
       "PPG": 0.0,
-      "APG": 1.5,
-      "RPG": 1.5,
+      "APG": 0.0,
+      "RPG": 0.0,
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -36080,7 +35314,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -36119,7 +35353,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -36158,7 +35392,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -36193,11 +35427,11 @@
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
-      "RPG": 0.5,
+      "RPG": 0.0,
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -36232,11 +35466,11 @@
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
-      "RPG": 0.5,
-      "BPG": 0.5,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 2
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -36618,7 +35852,7 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 5,
+    "games": 4,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -36635,7 +35869,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 5
+      "games": 4
     },
     "w30": {
       "PPG": 0.0,
@@ -36644,6 +35878,45 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
+      "games": 8
+    }
+  },
+  {
+    "PLAYER_NAME": "Amalia Holguin",
+    "TEAM_ABBREVIATION": "TEX",
+    "id": "5455525",
+    "PPG": 0.0,
+    "APG": 0.2,
+    "RPG": 0.0,
+    "BPG": 0.0,
+    "FG_PCT": 0.0,
+    "TS_PCT": 0.0,
+    "games": 4,
+    "w7": {
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 2
+    },
+    "w14": {
+      "PPG": 0.0,
+      "APG": 0.2,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0.0,
+      "TS_PCT": 0.0,
+      "games": 4
+    },
+    "w30": {
+      "PPG": 0.6,
+      "APG": 0.1,
+      "RPG": 0.2,
+      "BPG": 0.2,
+      "FG_PCT": 25.0,
+      "TS_PCT": 28.2,
       "games": 8
     }
   },
@@ -37718,7 +36991,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -37757,7 +37030,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -37979,11 +37252,11 @@
     "id": "5312748",
     "PPG": 0.0,
     "APG": 0.0,
-    "RPG": 0.7,
+    "RPG": 1.0,
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 3,
+    "games": 2,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -37996,11 +37269,11 @@
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
-      "RPG": 0.7,
+      "RPG": 1.0,
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 3
+      "games": 2
     },
     "w30": {
       "PPG": 0.0,
@@ -38022,7 +37295,7 @@
     "BPG": 0.0,
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
-    "games": 3,
+    "games": 2,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -38039,7 +37312,7 @@
       "BPG": 0.0,
       "FG_PCT": 0.0,
       "TS_PCT": 0.0,
-      "games": 3
+      "games": 2
     },
     "w30": {
       "PPG": 0.0,
@@ -38802,7 +38075,7 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 4,
+    "games": 3,
     "w7": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -38810,7 +38083,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -38819,7 +38092,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 4
+      "games": 3
     },
     "w30": {
       "PPG": 0.0,
@@ -38927,7 +38200,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -38966,7 +38239,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -39005,7 +38278,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w14": {
       "PPG": 0.0,
@@ -40987,15 +40260,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 1.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 1.0,
@@ -41026,15 +40291,7 @@
     "FG_PCT": 0,
     "TS_PCT": 0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41065,15 +40322,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41104,15 +40353,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41143,15 +40384,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 3.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41182,15 +40415,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41221,15 +40446,7 @@
     "FG_PCT": 0,
     "TS_PCT": 0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41260,15 +40477,7 @@
     "FG_PCT": 0,
     "TS_PCT": 0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 1.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 1.0,
@@ -41299,15 +40508,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41338,15 +40539,7 @@
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41377,15 +40570,7 @@
     "FG_PCT": 0,
     "TS_PCT": 0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41416,15 +40601,7 @@
     "FG_PCT": 0,
     "TS_PCT": 0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41455,15 +40632,7 @@
     "FG_PCT": 0,
     "TS_PCT": 0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41494,15 +40663,7 @@
     "FG_PCT": 0,
     "TS_PCT": 0,
     "games": 1,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41527,29 +40688,21 @@
     "TEAM_ABBREVIATION": "SOU",
     "id": "5242918",
     "PPG": 0.0,
-    "APG": 0.3,
-    "RPG": 1.3,
+    "APG": 0.5,
+    "RPG": 2.0,
     "BPG": 0.0,
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
-    "games": 3,
-    "w7": {
+    "games": 2,
+    "w7": null,
+    "w14": {
       "PPG": 0.0,
-      "APG": 1.0,
+      "APG": 0.5,
       "RPG": 2.0,
       "BPG": 0.0,
       "FG_PCT": 0.0,
       "TS_PCT": 0.0,
-      "games": 1
-    },
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.3,
-      "RPG": 1.3,
-      "BPG": 0.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 3
+      "games": 2
     },
     "w30": {
       "PPG": 0.0,
@@ -41571,16 +40724,8 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 3,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "games": 2,
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41588,7 +40733,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 3
+      "games": 2
     },
     "w30": {
       "PPG": 0.0,
@@ -41597,6 +40742,37 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
+      "games": 3
+    }
+  },
+  {
+    "PLAYER_NAME": "Anaja Hall",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "5177916",
+    "PPG": 0.0,
+    "APG": 0.0,
+    "RPG": 0.0,
+    "BPG": 0.0,
+    "FG_PCT": 0,
+    "TS_PCT": 0,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 0.7,
+      "APG": 0.0,
+      "RPG": 0.7,
+      "BPG": 0.0,
+      "FG_PCT": 20.0,
+      "TS_PCT": 20.0,
       "games": 3
     }
   },
@@ -41610,16 +40786,8 @@
     "BPG": 0.0,
     "FG_PCT": 0.0,
     "TS_PCT": 0.0,
-    "games": 3,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "games": 2,
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41627,7 +40795,7 @@
       "BPG": 0.0,
       "FG_PCT": 0.0,
       "TS_PCT": 0.0,
-      "games": 3
+      "games": 2
     },
     "w30": {
       "PPG": 0.0,
@@ -41649,16 +40817,8 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 3,
-    "w7": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
+    "games": 2,
+    "w7": null,
     "w14": {
       "PPG": 0.0,
       "APG": 0.0,
@@ -41666,7 +40826,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 3
+      "games": 2
     },
     "w30": {
       "PPG": 0.0,
@@ -41675,6 +40835,37 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
+      "games": 3
+    }
+  },
+  {
+    "PLAYER_NAME": "Diamond Hunter",
+    "TEAM_ABBREVIATION": "SOU",
+    "id": "4705035",
+    "PPG": 0.0,
+    "APG": 0.0,
+    "RPG": 0.0,
+    "BPG": 0.0,
+    "FG_PCT": 0,
+    "TS_PCT": 0,
+    "games": 2,
+    "w7": null,
+    "w14": {
+      "PPG": 0.0,
+      "APG": 0.0,
+      "RPG": 0.0,
+      "BPG": 0.0,
+      "FG_PCT": 0,
+      "TS_PCT": 0,
+      "games": 2
+    },
+    "w30": {
+      "PPG": 1.7,
+      "APG": 0.3,
+      "RPG": 2.3,
+      "BPG": 0.0,
+      "FG_PCT": 16.7,
+      "TS_PCT": 20.8,
       "games": 3
     }
   },
@@ -49004,7 +48195,7 @@
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0,
-    "games": 2,
+    "games": 1,
     "w7": null,
     "w14": {
       "PPG": 0.0,
@@ -49013,7 +48204,7 @@
       "BPG": 0.0,
       "FG_PCT": 0,
       "TS_PCT": 0,
-      "games": 2
+      "games": 1
     },
     "w30": {
       "PPG": 0.0,
@@ -53022,440 +52213,6 @@
       "FG_PCT": 66.7,
       "TS_PCT": 72.7,
       "games": 4
-    }
-  },
-  {
-    "PLAYER_NAME": "Praise Egharevba",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5106161",
-    "PPG": 0.0,
-    "APG": 2.0,
-    "RPG": 1.0,
-    "BPG": 1.0,
-    "FG_PCT": 0.0,
-    "TS_PCT": 0.0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 2.0,
-      "RPG": 1.0,
-      "BPG": 1.0,
-      "FG_PCT": 0.0,
-      "TS_PCT": 0.0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 2.0,
-      "APG": 1.0,
-      "RPG": 2.5,
-      "BPG": 0.5,
-      "FG_PCT": 40.0,
-      "TS_PCT": 40.0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Sanaa Bean",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5315340",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 1.0,
-      "APG": 0.0,
-      "RPG": 0.5,
-      "BPG": 0.5,
-      "FG_PCT": 100.0,
-      "TS_PCT": 69.4,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Emily Hunter",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5312750",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 1.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 2.0,
-      "APG": 0.5,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 100.0,
-      "TS_PCT": 100.0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Maya Linton",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5108350",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 2.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 2.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 2.0,
-      "APG": 0.5,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 33.3,
-      "TS_PCT": 51.5,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Amaya McDonald",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5462402",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Sema Udo",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5315338",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Jana Ros",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5462401",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Rihyana Kinsey",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5462403",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Marie Han",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5326279",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Bhret Clay",
-    "TEAM_ABBREVIATION": "UTSA",
-    "id": "5314984",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 2
-    }
-  },
-  {
-    "PLAYER_NAME": "Averi Kroenke",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "4858657",
-    "PPG": 0.0,
-    "APG": 1.0,
-    "RPG": 1.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 1.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 1.0,
-      "RPG": 1.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Cecilie Brandimore",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5455257",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Reka Toman",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5311599",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    }
-  },
-  {
-    "PLAYER_NAME": "Sydney Mains",
-    "TEAM_ABBREVIATION": "MIZ",
-    "id": "5240914",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0,
-    "games": 1,
-    "w7": null,
-    "w14": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
-    },
-    "w30": {
-      "PPG": 0.0,
-      "APG": 0.0,
-      "RPG": 0.0,
-      "BPG": 0.0,
-      "FG_PCT": 0,
-      "TS_PCT": 0,
-      "games": 1
     }
   }
 ]

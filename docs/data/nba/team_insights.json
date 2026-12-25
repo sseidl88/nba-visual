@@ -1,4 +1,1052 @@
 {
+  "SA": {
+    "trending_up": {
+      "PLAYER_NAME": "David Jones Garcia",
+      "TEAM_ABBREVIATION": "SA",
+      "id": "4713010",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 1.0,
+        "APG": 1.5,
+        "RPG": 2.0,
+        "BPG": 0.5,
+        "FG_PCT": 50.0
+      },
+      "avg": {
+        "PPG": 0.4,
+        "APG": 0.6,
+        "RPG": 1.0,
+        "BPG": 0.2,
+        "FG_PCT": 33.3
+      },
+      "delta": {
+        "PPG": 0.6,
+        "APG": 0.9,
+        "RPG": 1.0,
+        "BPG": 0.3,
+        "FG_PCT": 16.7
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Ja'Kobi Gillespie",
+      "TEAM_ABBREVIATION": "SA",
+      "id": "5107968",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 1.0,
+        "APG": 0.8,
+        "RPG": 0.2,
+        "BPG": 0.0,
+        "FG_PCT": 25.0
+      },
+      "avg": {
+        "PPG": 3.4,
+        "APG": 1.0,
+        "RPG": 0.4,
+        "BPG": 0.1,
+        "FG_PCT": 47.1
+      },
+      "delta": {
+        "PPG": -2.4,
+        "APG": -0.2,
+        "RPG": -0.2,
+        "BPG": -0.1,
+        "FG_PCT": -22.1
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Victor Wembanyama",
+        "TEAM_ABBREVIATION": "SA",
+        "pts": 25,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Victor Wembanyama",
+          "TEAM_ABBREVIATION": "SA",
+          "pts": 25,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Dylan Harper",
+          "TEAM_ABBREVIATION": "SA",
+          "pts": 30,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Victor Wembanyama",
+          "TEAM_ABBREVIATION": "SA",
+          "pts": 27,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Victor Wembanyama",
+          "TEAM_ABBREVIATION": "SA",
+          "pts": 28,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Victor Wembanyama",
+          "TEAM_ABBREVIATION": "SA",
+          "pts": 26,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Victor Wembanyama",
+          "TEAM_ABBREVIATION": "SA",
+          "pts": 39,
+          "date": "2026-12-15"
+        },
+        {
+          "PLAYER_NAME": "Victor Wembanyama",
+          "TEAM_ABBREVIATION": "SA",
+          "pts": 46,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "BOS": {
+    "trending_up": {
+      "PLAYER_NAME": "Paul George",
+      "TEAM_ABBREVIATION": "BOS",
+      "id": "4251",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 24.7,
+        "APG": 1.3,
+        "RPG": 2.7,
+        "BPG": 0.0,
+        "FG_PCT": 53.7
+      },
+      "avg": {
+        "PPG": 16.8,
+        "APG": 2.0,
+        "RPG": 2.2,
+        "BPG": 0.0,
+        "FG_PCT": 49.2
+      },
+      "delta": {
+        "PPG": 7.9,
+        "APG": -0.7,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": 4.5
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Mike Conley",
+      "TEAM_ABBREVIATION": "BOS",
+      "id": "3195",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 3.0,
+        "APG": 3.0,
+        "RPG": 1.0,
+        "BPG": 0.0,
+        "FG_PCT": 35.7
+      },
+      "delta": {
+        "PPG": -3.0,
+        "APG": -3.0,
+        "RPG": -1.0,
+        "BPG": 0.0,
+        "FG_PCT": -35.7
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Jayson Tatum",
+        "TEAM_ABBREVIATION": "BOS",
+        "pts": 26,
+        "date": "2026-12-23",
+        "streak": 4
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Jayson Tatum",
+          "TEAM_ABBREVIATION": "BOS",
+          "pts": 26,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Jayson Tatum",
+          "TEAM_ABBREVIATION": "BOS",
+          "pts": 35,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Jayson Tatum",
+          "TEAM_ABBREVIATION": "BOS",
+          "pts": 35,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Jayson Tatum",
+          "TEAM_ABBREVIATION": "BOS",
+          "pts": 36,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Baylor Scheierman",
+          "TEAM_ABBREVIATION": "BOS",
+          "pts": 25,
+          "date": "2026-12-14"
+        },
+        {
+          "PLAYER_NAME": "Jayson Tatum",
+          "TEAM_ABBREVIATION": "BOS",
+          "pts": 36,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "IND": {
+    "trending_up": {
+      "PLAYER_NAME": "Jarace Walker",
+      "TEAM_ABBREVIATION": "IND",
+      "id": "5106060",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 1.0,
+        "APG": 0.0,
+        "RPG": 0.3,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "avg": {
+        "PPG": 1.5,
+        "APG": 0.3,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": 75.0
+      },
+      "delta": {
+        "PPG": -0.5,
+        "APG": -0.3,
+        "RPG": -0.2,
+        "BPG": 0.0,
+        "FG_PCT": 25.0
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Kobe Brown",
+      "TEAM_ABBREVIATION": "IND",
+      "id": "4431752",
+      "recent_games": 2,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 0.7,
+        "APG": 0.0,
+        "RPG": 0.3,
+        "BPG": 0.0,
+        "FG_PCT": 50.0
+      },
+      "delta": {
+        "PPG": -0.7,
+        "APG": 0.0,
+        "RPG": -0.3,
+        "BPG": 0.0,
+        "FG_PCT": -50.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Obi Toppin",
+        "TEAM_ABBREVIATION": "IND",
+        "pts": 25,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Obi Toppin",
+          "TEAM_ABBREVIATION": "IND",
+          "pts": 25,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Aaron Nesmith",
+          "TEAM_ABBREVIATION": "IND",
+          "pts": 23,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Pascal Siakam",
+          "TEAM_ABBREVIATION": "IND",
+          "pts": 24,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Aaron Nesmith",
+          "TEAM_ABBREVIATION": "IND",
+          "pts": 22,
+          "date": "2026-12-17"
+        },
+        {
+          "PLAYER_NAME": "Kelly Oubre Jr.",
+          "TEAM_ABBREVIATION": "IND",
+          "pts": 33,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Aaron Nesmith",
+          "TEAM_ABBREVIATION": "IND",
+          "pts": 32,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "MIL": {
+    "trending_up": {
+      "PLAYER_NAME": "Jericho Sims",
+      "TEAM_ABBREVIATION": "MIL",
+      "id": "4277922",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 2.0,
+        "APG": 0.5,
+        "RPG": 2.2,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "avg": {
+        "PPG": 2.0,
+        "APG": 0.9,
+        "RPG": 3.1,
+        "BPG": 0.0,
+        "FG_PCT": 60.0
+      },
+      "delta": {
+        "PPG": 0.0,
+        "APG": -0.4,
+        "RPG": -0.9,
+        "BPG": 0.0,
+        "FG_PCT": 40.0
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Tyler Herro",
+      "TEAM_ABBREVIATION": "MIL",
+      "id": "4395725",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 10.0,
+        "APG": 2.5,
+        "RPG": 1.2,
+        "BPG": 0.2,
+        "FG_PCT": 30.4
+      },
+      "delta": {
+        "PPG": -10.0,
+        "APG": -2.5,
+        "RPG": -1.2,
+        "BPG": -0.2,
+        "FG_PCT": -30.4
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Kyle Kuzma",
+        "TEAM_ABBREVIATION": "MIL",
+        "pts": 23,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Kyle Kuzma",
+          "TEAM_ABBREVIATION": "MIL",
+          "pts": 23,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Ryan Rollins",
+          "TEAM_ABBREVIATION": "MIL",
+          "pts": 20,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Gary Trent Jr.",
+          "TEAM_ABBREVIATION": "MIL",
+          "pts": 26,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Kel'el Ware",
+          "TEAM_ABBREVIATION": "MIL",
+          "pts": 27,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Brayden Burries",
+          "TEAM_ABBREVIATION": "MIL",
+          "pts": 18,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Ryan Rollins",
+          "TEAM_ABBREVIATION": "MIL",
+          "pts": 24,
+          "date": "2026-12-14"
+        },
+        {
+          "PLAYER_NAME": "Jaime Jaquez Jr.",
+          "TEAM_ABBREVIATION": "MIL",
+          "pts": 22,
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "ORL": {
+    "trending_up": {
+      "PLAYER_NAME": "Alex Morales",
+      "TEAM_ABBREVIATION": "ORL",
+      "id": "4593034",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 1.2,
+        "APG": 0.2,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "avg": {
+        "PPG": 0.8,
+        "APG": 0.3,
+        "RPG": 0.2,
+        "BPG": 0.0,
+        "FG_PCT": 66.7
+      },
+      "delta": {
+        "PPG": 0.4,
+        "APG": -0.1,
+        "RPG": -0.2,
+        "BPG": 0.0,
+        "FG_PCT": 33.3
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Jevon Carter",
+      "TEAM_ABBREVIATION": "ORL",
+      "id": "3133635",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 0.5,
+        "APG": 1.0,
+        "RPG": 1.0,
+        "BPG": 0.2,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 2.2,
+        "APG": 1.7,
+        "RPG": 0.8,
+        "BPG": 0.2,
+        "FG_PCT": 30.8
+      },
+      "delta": {
+        "PPG": -1.7,
+        "APG": -0.7,
+        "RPG": 0.2,
+        "BPG": 0.0,
+        "FG_PCT": -30.8
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Desmond Bane",
+        "TEAM_ABBREVIATION": "ORL",
+        "pts": 28,
+        "date": "2026-12-23",
+        "streak": 3
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Desmond Bane",
+          "TEAM_ABBREVIATION": "ORL",
+          "pts": 28,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Desmond Bane",
+          "TEAM_ABBREVIATION": "ORL",
+          "pts": 30,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Desmond Bane",
+          "TEAM_ABBREVIATION": "ORL",
+          "pts": 22,
+          "date": "2026-12-19"
+        },
+        {
+          "PLAYER_NAME": "Jalen Suggs",
+          "TEAM_ABBREVIATION": "ORL",
+          "pts": 45,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Desmond Bane",
+          "TEAM_ABBREVIATION": "ORL",
+          "pts": 22,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Jalen Suggs",
+          "TEAM_ABBREVIATION": "ORL",
+          "pts": 26,
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "DET": {
+    "trending_up": {
+      "PLAYER_NAME": "Tolu Smith",
+      "TEAM_ABBREVIATION": "DET",
+      "id": "4397882",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 2.8,
+        "APG": 0.2,
+        "RPG": 2.0,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "avg": {
+        "PPG": 3.0,
+        "APG": 1.3,
+        "RPG": 4.4,
+        "BPG": 0.4,
+        "FG_PCT": 53.3
+      },
+      "delta": {
+        "PPG": -0.2,
+        "APG": -1.1,
+        "RPG": -2.4,
+        "BPG": -0.4,
+        "FG_PCT": 46.7
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Chaz Lanier",
+      "TEAM_ABBREVIATION": "DET",
+      "id": "4700852",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 0.8,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 20.0
+      },
+      "avg": {
+        "PPG": 3.1,
+        "APG": 0.4,
+        "RPG": 0.1,
+        "BPG": 0.0,
+        "FG_PCT": 53.3
+      },
+      "delta": {
+        "PPG": -2.3,
+        "APG": -0.4,
+        "RPG": -0.1,
+        "BPG": 0.0,
+        "FG_PCT": -33.3
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Isaiah Joe",
+        "TEAM_ABBREVIATION": "DET",
+        "pts": 17,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Isaiah Joe",
+          "TEAM_ABBREVIATION": "DET",
+          "pts": 17,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Duncan Robinson",
+          "TEAM_ABBREVIATION": "DET",
+          "pts": 22,
+          "date": "2026-12-22"
+        },
+        {
+          "PLAYER_NAME": "Daniss Jenkins",
+          "TEAM_ABBREVIATION": "DET",
+          "pts": 23,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Ausar Thompson",
+          "TEAM_ABBREVIATION": "DET",
+          "pts": 18,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Duncan Robinson",
+          "TEAM_ABBREVIATION": "DET",
+          "pts": 17,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Daniss Jenkins",
+          "TEAM_ABBREVIATION": "DET",
+          "pts": 21,
+          "date": "2026-12-14"
+        },
+        {
+          "PLAYER_NAME": "Daniss Jenkins",
+          "TEAM_ABBREVIATION": "DET",
+          "pts": 23,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "TOR": {
+    "trending_up": {
+      "PLAYER_NAME": "Collin Murray-Boyles",
+      "TEAM_ABBREVIATION": "TOR",
+      "id": "5093267",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 18.2,
+        "APG": 5.0,
+        "RPG": 8.0,
+        "BPG": 2.5,
+        "FG_PCT": 53.1
+      },
+      "avg": {
+        "PPG": 14.6,
+        "APG": 4.0,
+        "RPG": 6.4,
+        "BPG": 2.0,
+        "FG_PCT": 53.1
+      },
+      "delta": {
+        "PPG": 3.6,
+        "APG": 1.0,
+        "RPG": 1.6,
+        "BPG": 0.5,
+        "FG_PCT": 0.0
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Malachi Smith",
+      "TEAM_ABBREVIATION": "TOR",
+      "id": "4397784",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 0.8,
+        "APG": 1.0,
+        "RPG": 0.8,
+        "BPG": 0.0,
+        "FG_PCT": 11.1
+      },
+      "avg": {
+        "PPG": 2.8,
+        "APG": 0.8,
+        "RPG": 1.0,
+        "BPG": 0.2,
+        "FG_PCT": 31.2
+      },
+      "delta": {
+        "PPG": -2.0,
+        "APG": 0.2,
+        "RPG": -0.2,
+        "BPG": -0.2,
+        "FG_PCT": -20.1
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Nate Bittle",
+        "TEAM_ABBREVIATION": "TOR",
+        "pts": 20,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Nate Bittle",
+          "TEAM_ABBREVIATION": "TOR",
+          "pts": 20,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Immanuel Quickley",
+          "TEAM_ABBREVIATION": "TOR",
+          "pts": 40,
+          "date": "2026-12-22"
+        },
+        {
+          "PLAYER_NAME": "Collin Murray-Boyles",
+          "TEAM_ABBREVIATION": "TOR",
+          "pts": 20,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Immanuel Quickley",
+          "TEAM_ABBREVIATION": "TOR",
+          "pts": 30,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Jakob Poeltl",
+          "TEAM_ABBREVIATION": "TOR",
+          "pts": 24,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Scottie Barnes",
+          "TEAM_ABBREVIATION": "TOR",
+          "pts": 29,
+          "date": "2026-12-14"
+        },
+        {
+          "PLAYER_NAME": "Scottie Barnes",
+          "TEAM_ABBREVIATION": "TOR",
+          "pts": 24,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "SAC": {
+    "trending_up": {
+      "PLAYER_NAME": "Domantas Sabonis",
+      "TEAM_ABBREVIATION": "SAC",
+      "id": "3155942",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 16.2,
+        "APG": 2.8,
+        "RPG": 12.5,
+        "BPG": 0.2,
+        "FG_PCT": 63.0
+      },
+      "avg": {
+        "PPG": 13.8,
+        "APG": 2.3,
+        "RPG": 11.2,
+        "BPG": 0.5,
+        "FG_PCT": 58.1
+      },
+      "delta": {
+        "PPG": 2.4,
+        "APG": 0.5,
+        "RPG": 1.3,
+        "BPG": -0.3,
+        "FG_PCT": 4.9
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Maxime Raynaud",
+      "TEAM_ABBREVIATION": "SAC",
+      "id": "4898371",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 5.8,
+        "APG": 2.2,
+        "RPG": 4.0,
+        "BPG": 0.2,
+        "FG_PCT": 55.6
+      },
+      "avg": {
+        "PPG": 8.2,
+        "APG": 2.3,
+        "RPG": 5.2,
+        "BPG": 0.3,
+        "FG_PCT": 63.6
+      },
+      "delta": {
+        "PPG": -2.4,
+        "APG": -0.1,
+        "RPG": -1.2,
+        "BPG": -0.1,
+        "FG_PCT": -8.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Darius Acuff Jr.",
+        "TEAM_ABBREVIATION": "SAC",
+        "pts": 28,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Darius Acuff Jr.",
+          "TEAM_ABBREVIATION": "SAC",
+          "pts": 28,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "De'Andre Hunter",
+          "TEAM_ABBREVIATION": "SAC",
+          "pts": 18,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Darius Acuff Jr.",
+          "TEAM_ABBREVIATION": "SAC",
+          "pts": 25,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Zach LaVine",
+          "TEAM_ABBREVIATION": "SAC",
+          "pts": 24,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "De'Andre Hunter",
+          "TEAM_ABBREVIATION": "SAC",
+          "pts": 14,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Darius Acuff Jr.",
+          "TEAM_ABBREVIATION": "SAC",
+          "pts": 36,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "POR": {
+    "trending_up": {
+      "PLAYER_NAME": "Robert Williams III",
+      "TEAM_ABBREVIATION": "POR",
+      "id": "4066211",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 5.7,
+        "APG": 0.7,
+        "RPG": 7.0,
+        "BPG": 1.3,
+        "FG_PCT": 80.0
+      },
+      "avg": {
+        "PPG": 5.4,
+        "APG": 0.6,
+        "RPG": 7.0,
+        "BPG": 1.0,
+        "FG_PCT": 65.0
+      },
+      "delta": {
+        "PPG": 0.3,
+        "APG": 0.1,
+        "RPG": 0.0,
+        "BPG": 0.3,
+        "FG_PCT": 15.0
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "John Tonje",
+      "TEAM_ABBREVIATION": "POR",
+      "id": "4593043",
+      "recent_games": 1,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 1.0,
+        "APG": 0.0,
+        "RPG": 0.3,
+        "BPG": 0.0,
+        "FG_PCT": 100.0
+      },
+      "delta": {
+        "PPG": -1.0,
+        "APG": 0.0,
+        "RPG": -0.3,
+        "BPG": 0.0,
+        "FG_PCT": -100.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Deni Avdija",
+        "TEAM_ABBREVIATION": "POR",
+        "pts": 27,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Deni Avdija",
+          "TEAM_ABBREVIATION": "POR",
+          "pts": 27,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Jrue Holiday",
+          "TEAM_ABBREVIATION": "POR",
+          "pts": 14,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Ja Morant",
+          "TEAM_ABBREVIATION": "POR",
+          "pts": 31,
+          "date": "2026-12-19"
+        },
+        {
+          "PLAYER_NAME": "Deni Avdija",
+          "TEAM_ABBREVIATION": "POR",
+          "pts": 22,
+          "date": "2026-12-17"
+        },
+        {
+          "PLAYER_NAME": "Deni Avdija",
+          "TEAM_ABBREVIATION": "POR",
+          "pts": 25,
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "DAL": {
+    "trending_up": {
+      "PLAYER_NAME": "Morez Johnson Jr.",
+      "TEAM_ABBREVIATION": "DAL",
+      "id": "4873153",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 14.7,
+        "APG": 3.0,
+        "RPG": 9.0,
+        "BPG": 1.3,
+        "FG_PCT": 69.2
+      },
+      "avg": {
+        "PPG": 10.2,
+        "APG": 2.0,
+        "RPG": 7.7,
+        "BPG": 1.2,
+        "FG_PCT": 53.1
+      },
+      "delta": {
+        "PPG": 4.5,
+        "APG": 1.0,
+        "RPG": 1.3,
+        "BPG": 0.1,
+        "FG_PCT": 16.1
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Santi Aldama",
+      "TEAM_ABBREVIATION": "DAL",
+      "id": "4593125",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 5.0,
+        "APG": 3.0,
+        "RPG": 5.3,
+        "BPG": 0.3,
+        "FG_PCT": 30.0
+      },
+      "avg": {
+        "PPG": 8.5,
+        "APG": 2.8,
+        "RPG": 4.5,
+        "BPG": 0.5,
+        "FG_PCT": 48.8
+      },
+      "delta": {
+        "PPG": -3.5,
+        "APG": 0.2,
+        "RPG": 0.8,
+        "BPG": -0.2,
+        "FG_PCT": -18.8
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Cooper Flagg",
+        "TEAM_ABBREVIATION": "DAL",
+        "pts": 39,
+        "date": "2026-12-23",
+        "streak": 3
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Cooper Flagg",
+          "TEAM_ABBREVIATION": "DAL",
+          "pts": 39,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Cooper Flagg",
+          "TEAM_ABBREVIATION": "DAL",
+          "pts": 29,
+          "date": "2026-12-22"
+        },
+        {
+          "PLAYER_NAME": "Cooper Flagg",
+          "TEAM_ABBREVIATION": "DAL",
+          "pts": 48,
+          "date": "2026-12-19"
+        },
+        {
+          "PLAYER_NAME": "Santi Aldama",
+          "TEAM_ABBREVIATION": "DAL",
+          "pts": 23,
+          "date": "2026-12-17"
+        },
+        {
+          "PLAYER_NAME": "Cooper Flagg",
+          "TEAM_ABBREVIATION": "DAL",
+          "pts": 35,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Cooper Flagg",
+          "TEAM_ABBREVIATION": "DAL",
+          "pts": 35,
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  },
   "NO": {
     "trending_up": {
       "PLAYER_NAME": "Saddiq Bey",
@@ -108,104 +1156,207 @@
       ]
     }
   },
-  "DAL": {
+  "WSH": {
     "trending_up": {
-      "PLAYER_NAME": "Max Christie",
-      "TEAM_ABBREVIATION": "DAL",
-      "id": "4432582",
+      "PLAYER_NAME": "Bilal Coulibaly",
+      "TEAM_ABBREVIATION": "WSH",
+      "id": "5104155",
       "recent_games": 4,
       "recent": {
-        "PPG": 9.2,
+        "PPG": 7.8,
         "APG": 0.8,
-        "RPG": 1.8,
-        "BPG": 0.0,
-        "FG_PCT": 54.2
+        "RPG": 3.5,
+        "BPG": 0.8,
+        "FG_PCT": 63.2
       },
       "avg": {
-        "PPG": 7.2,
-        "APG": 0.5,
-        "RPG": 1.5,
-        "BPG": 0.2,
+        "PPG": 6.2,
+        "APG": 0.8,
+        "RPG": 3.0,
+        "BPG": 0.5,
         "FG_PCT": 50.0
       },
       "delta": {
-        "PPG": 2.0,
-        "APG": 0.3,
-        "RPG": 0.3,
-        "BPG": -0.2,
-        "FG_PCT": 4.2
+        "PPG": 1.6,
+        "APG": 0.0,
+        "RPG": 0.5,
+        "BPG": 0.3,
+        "FG_PCT": 13.2
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Naji Marshall",
-      "TEAM_ABBREVIATION": "DAL",
-      "id": "4278594",
-      "recent_games": 4,
+      "PLAYER_NAME": "Felix Okpara",
+      "TEAM_ABBREVIATION": "WSH",
+      "id": "5105841",
+      "recent_games": 2,
       "recent": {
-        "PPG": 7.0,
-        "APG": 1.0,
-        "RPG": 2.2,
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
         "BPG": 0.0,
-        "FG_PCT": 47.8
+        "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 9.2,
-        "APG": 1.2,
-        "RPG": 2.0,
+        "PPG": 1.0,
+        "APG": 0.0,
+        "RPG": 0.0,
         "BPG": 0.0,
-        "FG_PCT": 50.0
+        "FG_PCT": 100.0
       },
       "delta": {
-        "PPG": -2.2,
-        "APG": -0.2,
-        "RPG": 0.2,
+        "PPG": -1.0,
+        "APG": 0.0,
+        "RPG": 0.0,
         "BPG": 0.0,
-        "FG_PCT": -2.2
+        "FG_PCT": -100.0
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Cooper Flagg",
-        "TEAM_ABBREVIATION": "DAL",
-        "pts": 39,
+        "PLAYER_NAME": "Kyshawn George",
+        "TEAM_ABBREVIATION": "WSH",
+        "pts": 26,
         "date": "2026-12-23",
-        "streak": 3
+        "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Cooper Flagg",
-          "TEAM_ABBREVIATION": "DAL",
-          "pts": 39,
+          "PLAYER_NAME": "Kyshawn George",
+          "TEAM_ABBREVIATION": "WSH",
+          "pts": 26,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "Cooper Flagg",
-          "TEAM_ABBREVIATION": "DAL",
-          "pts": 29,
+          "PLAYER_NAME": "AJ Dybantsa",
+          "TEAM_ABBREVIATION": "WSH",
+          "pts": 23,
           "date": "2026-12-22"
         },
         {
-          "PLAYER_NAME": "Cooper Flagg",
-          "TEAM_ABBREVIATION": "DAL",
-          "pts": 48,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Santi Aldama",
-          "TEAM_ABBREVIATION": "DAL",
+          "PLAYER_NAME": "Anthony Davis",
+          "TEAM_ABBREVIATION": "WSH",
           "pts": 23,
-          "date": "2026-12-17"
+          "date": "2026-12-20"
         },
         {
-          "PLAYER_NAME": "Cooper Flagg",
-          "TEAM_ABBREVIATION": "DAL",
-          "pts": 35,
+          "PLAYER_NAME": "AJ Dybantsa",
+          "TEAM_ABBREVIATION": "WSH",
+          "pts": 18,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Anthony Davis",
+          "TEAM_ABBREVIATION": "WSH",
+          "pts": 31,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "Cooper Flagg",
-          "TEAM_ABBREVIATION": "DAL",
-          "pts": 35,
+          "PLAYER_NAME": "Anthony Davis",
+          "TEAM_ABBREVIATION": "WSH",
+          "pts": 25,
+          "date": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "LAL": {
+    "trending_up": {
+      "PLAYER_NAME": "Ziaire Williams",
+      "TEAM_ABBREVIATION": "LAL",
+      "id": "4433137",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 9.5,
+        "APG": 1.0,
+        "RPG": 2.8,
+        "BPG": 0.2,
+        "FG_PCT": 60.9
+      },
+      "avg": {
+        "PPG": 7.5,
+        "APG": 1.2,
+        "RPG": 2.8,
+        "BPG": 0.2,
+        "FG_PCT": 56.7
+      },
+      "delta": {
+        "PPG": 2.0,
+        "APG": -0.2,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 4.2
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Matisse Thybulle",
+      "TEAM_ABBREVIATION": "LAL",
+      "id": "3907498",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 1.0,
+        "APG": 1.0,
+        "RPG": 1.7,
+        "BPG": 0.7,
+        "FG_PCT": 20.0
+      },
+      "avg": {
+        "PPG": 2.4,
+        "APG": 1.0,
+        "RPG": 2.2,
+        "BPG": 0.4,
+        "FG_PCT": 33.3
+      },
+      "delta": {
+        "PPG": -1.4,
+        "APG": 0.0,
+        "RPG": -0.5,
+        "BPG": 0.3,
+        "FG_PCT": -13.3
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Luka Doncic",
+        "TEAM_ABBREVIATION": "LAL",
+        "pts": 24,
+        "date": "2026-12-23",
+        "streak": 2
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Luka Doncic",
+          "TEAM_ABBREVIATION": "LAL",
+          "pts": 24,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Luka Doncic",
+          "TEAM_ABBREVIATION": "LAL",
+          "pts": 39,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Austin Reaves",
+          "TEAM_ABBREVIATION": "LAL",
+          "pts": 27,
+          "date": "2026-12-19"
+        },
+        {
+          "PLAYER_NAME": "Luka Doncic",
+          "TEAM_ABBREVIATION": "LAL",
+          "pts": 42,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Luka Doncic",
+          "TEAM_ABBREVIATION": "LAL",
+          "pts": 42,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Austin Reaves",
+          "TEAM_ABBREVIATION": "LAL",
+          "pts": 31,
           "date": "2026-12-14"
         }
       ]
@@ -314,105 +1465,305 @@
       ]
     }
   },
-  "IND": {
+  "DEN": {
     "trending_up": {
-      "PLAYER_NAME": "Jarace Walker",
-      "TEAM_ABBREVIATION": "IND",
-      "id": "5106060",
-      "recent_games": 4,
+      "PLAYER_NAME": "Kris Dunn",
+      "TEAM_ABBREVIATION": "DEN",
+      "id": "2991139",
+      "recent_games": 3,
       "recent": {
-        "PPG": 0.8,
-        "APG": 0.0,
-        "RPG": 0.2,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
+        "PPG": 6.7,
+        "APG": 4.7,
+        "RPG": 2.0,
+        "BPG": 0.7,
+        "FG_PCT": 53.8
       },
       "avg": {
-        "PPG": 1.5,
-        "APG": 0.3,
-        "RPG": 0.5,
-        "BPG": 0.0,
-        "FG_PCT": 75.0
+        "PPG": 4.8,
+        "APG": 3.6,
+        "RPG": 1.6,
+        "BPG": 0.4,
+        "FG_PCT": 45.0
       },
       "delta": {
-        "PPG": -0.7,
-        "APG": -0.3,
-        "RPG": -0.3,
-        "BPG": 0.0,
-        "FG_PCT": 25.0
+        "PPG": 1.9,
+        "APG": 1.1,
+        "RPG": 0.4,
+        "BPG": 0.3,
+        "FG_PCT": 8.8
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Kelly Oubre Jr.",
-      "TEAM_ABBREVIATION": "IND",
-      "id": "3133603",
-      "recent_games": 4,
+      "PLAYER_NAME": "DeMar DeRozan",
+      "TEAM_ABBREVIATION": "DEN",
+      "id": "3978",
+      "recent_games": 3,
       "recent": {
-        "PPG": 9.5,
-        "APG": 0.5,
-        "RPG": 3.5,
-        "BPG": 1.5,
-        "FG_PCT": 33.3
+        "PPG": 4.3,
+        "APG": 1.3,
+        "RPG": 3.0,
+        "BPG": 0.3,
+        "FG_PCT": 18.8
       },
       "avg": {
-        "PPG": 13.2,
-        "APG": 0.8,
-        "RPG": 3.3,
-        "BPG": 1.5,
-        "FG_PCT": 40.0
+        "PPG": 8.4,
+        "APG": 1.8,
+        "RPG": 3.4,
+        "BPG": 0.4,
+        "FG_PCT": 33.3
       },
       "delta": {
-        "PPG": -3.7,
-        "APG": -0.3,
-        "RPG": 0.2,
-        "BPG": 0.0,
-        "FG_PCT": -6.7
+        "PPG": -4.1,
+        "APG": -0.5,
+        "RPG": -0.4,
+        "BPG": -0.1,
+        "FG_PCT": -14.5
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Obi Toppin",
-        "TEAM_ABBREVIATION": "IND",
-        "pts": 25,
+        "PLAYER_NAME": "Jamal Murray",
+        "TEAM_ABBREVIATION": "DEN",
+        "pts": 39,
         "date": "2026-12-23",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Obi Toppin",
-          "TEAM_ABBREVIATION": "IND",
-          "pts": 25,
+          "PLAYER_NAME": "Jamal Murray",
+          "TEAM_ABBREVIATION": "DEN",
+          "pts": 39,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "Aaron Nesmith",
-          "TEAM_ABBREVIATION": "IND",
+          "PLAYER_NAME": "Rui Hachimura",
+          "TEAM_ABBREVIATION": "DEN",
           "pts": 23,
           "date": "2026-12-21"
         },
         {
-          "PLAYER_NAME": "Pascal Siakam",
-          "TEAM_ABBREVIATION": "IND",
-          "pts": 24,
-          "date": "2026-12-20"
+          "PLAYER_NAME": "Jamal Murray",
+          "TEAM_ABBREVIATION": "DEN",
+          "pts": 29,
+          "date": "2026-12-19"
         },
         {
-          "PLAYER_NAME": "Aaron Nesmith",
-          "TEAM_ABBREVIATION": "IND",
-          "pts": 22,
+          "PLAYER_NAME": "Jamal Murray",
+          "TEAM_ABBREVIATION": "DEN",
+          "pts": 33,
           "date": "2026-12-17"
         },
         {
-          "PLAYER_NAME": "Kelly Oubre Jr.",
-          "TEAM_ABBREVIATION": "IND",
-          "pts": 33,
+          "PLAYER_NAME": "Nikola Jokic",
+          "TEAM_ABBREVIATION": "DEN",
+          "pts": 30,
+          "date": "2026-12-15"
+        }
+      ]
+    }
+  },
+  "MEM": {
+    "trending_up": {
+      "PLAYER_NAME": "Jerami Grant",
+      "TEAM_ABBREVIATION": "MEM",
+      "id": "2991070",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 12.2,
+        "APG": 1.2,
+        "RPG": 2.8,
+        "BPG": 0.5,
+        "FG_PCT": 51.7
+      },
+      "avg": {
+        "PPG": 12.1,
+        "APG": 1.7,
+        "RPG": 2.1,
+        "BPG": 0.3,
+        "FG_PCT": 46.4
+      },
+      "delta": {
+        "PPG": 0.1,
+        "APG": -0.5,
+        "RPG": 0.7,
+        "BPG": 0.2,
+        "FG_PCT": 5.3
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Cedric Coward",
+      "TEAM_ABBREVIATION": "MEM",
+      "id": "4903027",
+      "recent_games": 4,
+      "recent": {
+        "PPG": 21.0,
+        "APG": 2.8,
+        "RPG": 5.8,
+        "BPG": 0.2,
+        "FG_PCT": 45.0
+      },
+      "avg": {
+        "PPG": 25.7,
+        "APG": 4.0,
+        "RPG": 7.1,
+        "BPG": 0.3,
+        "FG_PCT": 50.4
+      },
+      "delta": {
+        "PPG": -4.7,
+        "APG": -1.2,
+        "RPG": -1.3,
+        "BPG": -0.1,
+        "FG_PCT": -5.4
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Cedric Coward",
+        "TEAM_ABBREVIATION": "MEM",
+        "pts": 24,
+        "date": "2026-12-23",
+        "streak": 3
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Cedric Coward",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 24,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Cedric Coward",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 18,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Cedric Coward",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 31,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Cam Spencer",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 25,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Cedric Coward",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 27,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "Aaron Nesmith",
-          "TEAM_ABBREVIATION": "IND",
+          "PLAYER_NAME": "Cedric Coward",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 44,
+          "date": "2026-12-14"
+        },
+        {
+          "PLAYER_NAME": "Cedric Coward",
+          "TEAM_ABBREVIATION": "MEM",
+          "pts": 25,
+          "date": "2026-12-12"
+        }
+      ]
+    }
+  },
+  "ATL": {
+    "trending_up": {
+      "PLAYER_NAME": "Jock Landale",
+      "TEAM_ABBREVIATION": "ATL",
+      "id": "3146557",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 6.7,
+        "APG": 2.7,
+        "RPG": 4.7,
+        "BPG": 0.7,
+        "FG_PCT": 69.2
+      },
+      "avg": {
+        "PPG": 6.2,
+        "APG": 1.8,
+        "RPG": 4.4,
+        "BPG": 0.6,
+        "FG_PCT": 56.5
+      },
+      "delta": {
+        "PPG": 0.5,
+        "APG": 0.9,
+        "RPG": 0.3,
+        "BPG": 0.1,
+        "FG_PCT": 12.7
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Aaron Wiggins",
+      "TEAM_ABBREVIATION": "ATL",
+      "id": "4397183",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.0,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 4.0,
+        "APG": 0.6,
+        "RPG": 0.2,
+        "BPG": 0.0,
+        "FG_PCT": 35.3
+      },
+      "delta": {
+        "PPG": -4.0,
+        "APG": -0.6,
+        "RPG": -0.2,
+        "BPG": 0.0,
+        "FG_PCT": -35.3
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "Luguentz Dort",
+        "TEAM_ABBREVIATION": "ATL",
+        "pts": 27,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Luguentz Dort",
+          "TEAM_ABBREVIATION": "ATL",
+          "pts": 27,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Onyeka Okongwu",
+          "TEAM_ABBREVIATION": "ATL",
+          "pts": 28,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Nickeil Alexander-Walker",
+          "TEAM_ABBREVIATION": "ATL",
+          "pts": 24,
+          "date": "2026-12-19"
+        },
+        {
+          "PLAYER_NAME": "Nickeil Alexander-Walker",
+          "TEAM_ABBREVIATION": "ATL",
           "pts": 32,
-          "date": "2026-12-13"
+          "date": "2026-12-17"
+        },
+        {
+          "PLAYER_NAME": "Onyeka Okongwu",
+          "TEAM_ABBREVIATION": "ATL",
+          "pts": 18,
+          "date": "2026-12-14"
         }
       ]
     }
@@ -520,256 +1871,44 @@
       ]
     }
   },
-  "BOS": {
-    "trending_up": {
-      "PLAYER_NAME": "Paul George",
-      "TEAM_ABBREVIATION": "BOS",
-      "id": "4251",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 24.7,
-        "APG": 1.3,
-        "RPG": 2.7,
-        "BPG": 0.0,
-        "FG_PCT": 53.7
-      },
-      "avg": {
-        "PPG": 16.8,
-        "APG": 2.0,
-        "RPG": 2.2,
-        "BPG": 0.0,
-        "FG_PCT": 49.2
-      },
-      "delta": {
-        "PPG": 7.9,
-        "APG": -0.7,
-        "RPG": 0.5,
-        "BPG": 0.0,
-        "FG_PCT": 4.5
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Mike Conley",
-      "TEAM_ABBREVIATION": "BOS",
-      "id": "3195",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 3.0,
-        "APG": 3.0,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 35.7
-      },
-      "delta": {
-        "PPG": -3.0,
-        "APG": -3.0,
-        "RPG": -1.0,
-        "BPG": 0.0,
-        "FG_PCT": -35.7
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jayson Tatum",
-        "TEAM_ABBREVIATION": "BOS",
-        "pts": 26,
-        "date": "2026-12-23",
-        "streak": 4
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jayson Tatum",
-          "TEAM_ABBREVIATION": "BOS",
-          "pts": 26,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Jayson Tatum",
-          "TEAM_ABBREVIATION": "BOS",
-          "pts": 35,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Jayson Tatum",
-          "TEAM_ABBREVIATION": "BOS",
-          "pts": 35,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Jayson Tatum",
-          "TEAM_ABBREVIATION": "BOS",
-          "pts": 36,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Baylor Scheierman",
-          "TEAM_ABBREVIATION": "BOS",
-          "pts": 25,
-          "date": "2026-12-14"
-        },
-        {
-          "PLAYER_NAME": "Jayson Tatum",
-          "TEAM_ABBREVIATION": "BOS",
-          "pts": 36,
-          "date": "2026-12-13"
-        }
-      ]
-    }
-  },
-  "CHI": {
-    "trending_up": {
-      "PLAYER_NAME": "Noa Essengue",
-      "TEAM_ABBREVIATION": "CHI",
-      "id": "5242496",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 9.0,
-        "APG": 0.0,
-        "RPG": 5.0,
-        "BPG": 1.0,
-        "FG_PCT": 50.0
-      },
-      "avg": {
-        "PPG": 6.2,
-        "APG": 0.8,
-        "RPG": 2.8,
-        "BPG": 0.2,
-        "FG_PCT": 43.5
-      },
-      "delta": {
-        "PPG": 2.8,
-        "APG": -0.8,
-        "RPG": 2.2,
-        "BPG": 0.8,
-        "FG_PCT": 6.5
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Isaac Okoro",
-      "TEAM_ABBREVIATION": "CHI",
-      "id": "4432822",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 7.8,
-        "APG": 1.8,
-        "RPG": 2.2,
-        "BPG": 0.0,
-        "FG_PCT": 52.4
-      },
-      "avg": {
-        "PPG": 10.9,
-        "APG": 1.7,
-        "RPG": 3.1,
-        "BPG": 0.0,
-        "FG_PCT": 60.9
-      },
-      "delta": {
-        "PPG": -3.1,
-        "APG": 0.1,
-        "RPG": -0.9,
-        "BPG": 0.0,
-        "FG_PCT": -8.5
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Buddy Hield",
-        "TEAM_ABBREVIATION": "CHI",
-        "pts": 25,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Buddy Hield",
-          "TEAM_ABBREVIATION": "CHI",
-          "pts": 25,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Norman Powell",
-          "TEAM_ABBREVIATION": "CHI",
-          "pts": 40,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Tre Jones",
-          "TEAM_ABBREVIATION": "CHI",
-          "pts": 23,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Norman Powell",
-          "TEAM_ABBREVIATION": "CHI",
-          "pts": 24,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Matas Buzelis",
-          "TEAM_ABBREVIATION": "CHI",
-          "pts": 19,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Norman Powell",
-          "TEAM_ABBREVIATION": "CHI",
-          "pts": 34,
-          "date": "2026-12-14"
-        },
-        {
-          "PLAYER_NAME": "Jordan Hawkins",
-          "TEAM_ABBREVIATION": "CHI",
-          "pts": 19,
-          "date": "2026-12-13"
-        }
-      ]
-    }
-  },
   "PHI": {
     "trending_up": {
-      "PLAYER_NAME": "LeBron James",
+      "PLAYER_NAME": "Adem Bona",
       "TEAM_ABBREVIATION": "PHI",
-      "id": "1966",
+      "id": "5105637",
       "recent_games": 2,
       "recent": {
-        "PPG": 21.0,
-        "APG": 7.5,
-        "RPG": 6.0,
-        "BPG": 0.5,
-        "FG_PCT": 55.6
+        "PPG": 6.0,
+        "APG": 0.0,
+        "RPG": 4.0,
+        "BPG": 1.5,
+        "FG_PCT": 62.5
       },
       "avg": {
-        "PPG": 18.7,
-        "APG": 7.0,
-        "RPG": 4.3,
-        "BPG": 0.7,
-        "FG_PCT": 51.2
+        "PPG": 3.5,
+        "APG": 0.2,
+        "RPG": 2.8,
+        "BPG": 0.8,
+        "FG_PCT": 54.5
       },
       "delta": {
-        "PPG": 2.3,
-        "APG": 0.5,
-        "RPG": 1.7,
-        "BPG": -0.2,
-        "FG_PCT": 4.4
+        "PPG": 2.5,
+        "APG": -0.2,
+        "RPG": 1.2,
+        "BPG": 0.7,
+        "FG_PCT": 8.0
       }
     },
     "trending_down": {
       "PLAYER_NAME": "Labaron Philon Jr.",
       "TEAM_ABBREVIATION": "PHI",
       "id": "4873090",
-      "recent_games": 3,
+      "recent_games": 2,
       "recent": {
         "PPG": 0.0,
-        "APG": 0.7,
+        "APG": 1.0,
         "RPG": 0.0,
-        "BPG": 0.3,
+        "BPG": 0.5,
         "FG_PCT": 0.0
       },
       "avg": {
@@ -781,9 +1920,9 @@
       },
       "delta": {
         "PPG": -1.8,
-        "APG": -0.3,
+        "APG": 0.0,
         "RPG": 0.0,
-        "BPG": 0.1,
+        "BPG": 0.3,
         "FG_PCT": -33.3
       }
     },
@@ -823,704 +1962,98 @@
       ]
     }
   },
-  "NY": {
+  "MIN": {
     "trending_up": {
-      "PLAYER_NAME": "Karl-Anthony Towns",
-      "TEAM_ABBREVIATION": "NY",
-      "id": "3136195",
+      "PLAYER_NAME": "Jonathan Kuminga",
+      "TEAM_ABBREVIATION": "MIN",
+      "id": "4433247",
       "recent_games": 3,
       "recent": {
-        "PPG": 22.3,
-        "APG": 4.3,
-        "RPG": 16.3,
-        "BPG": 1.0,
-        "FG_PCT": 65.7
-      },
-      "avg": {
-        "PPG": 20.0,
-        "APG": 3.8,
-        "RPG": 14.6,
-        "BPG": 0.8,
-        "FG_PCT": 65.4
-      },
-      "delta": {
-        "PPG": 2.3,
-        "APG": 0.5,
-        "RPG": 1.7,
-        "BPG": 0.2,
-        "FG_PCT": 0.3
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Landry Shamet",
-      "TEAM_ABBREVIATION": "NY",
-      "id": "3914044",
-      "recent_games": 1,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 12.0,
-        "APG": 1.0,
-        "RPG": 2.7,
-        "BPG": 0.3,
-        "FG_PCT": 47.8
-      },
-      "delta": {
-        "PPG": -12.0,
-        "APG": -1.0,
-        "RPG": -2.7,
-        "BPG": -0.3,
-        "FG_PCT": -47.8
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jalen Brunson",
-        "TEAM_ABBREVIATION": "NY",
-        "pts": 29,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jalen Brunson",
-          "TEAM_ABBREVIATION": "NY",
-          "pts": 29,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Karl-Anthony Towns",
-          "TEAM_ABBREVIATION": "NY",
-          "pts": 22,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Jalen Brunson",
-          "TEAM_ABBREVIATION": "NY",
-          "pts": 28,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Jalen Brunson",
-          "TEAM_ABBREVIATION": "NY",
-          "pts": 25,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Mikal Bridges",
-          "TEAM_ABBREVIATION": "NY",
-          "pts": 30,
-          "date": "2026-12-14"
-        }
-      ]
-    }
-  },
-  "SAC": {
-    "trending_up": {
-      "PLAYER_NAME": "Domantas Sabonis",
-      "TEAM_ABBREVIATION": "SAC",
-      "id": "3155942",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 16.2,
-        "APG": 2.8,
-        "RPG": 12.5,
-        "BPG": 0.2,
-        "FG_PCT": 63.0
-      },
-      "avg": {
-        "PPG": 13.8,
-        "APG": 2.3,
-        "RPG": 11.2,
-        "BPG": 0.5,
-        "FG_PCT": 58.1
-      },
-      "delta": {
-        "PPG": 2.4,
-        "APG": 0.5,
-        "RPG": 1.3,
-        "BPG": -0.3,
-        "FG_PCT": 4.9
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Maxime Raynaud",
-      "TEAM_ABBREVIATION": "SAC",
-      "id": "4898371",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 5.8,
-        "APG": 2.2,
-        "RPG": 4.0,
-        "BPG": 0.2,
-        "FG_PCT": 55.6
-      },
-      "avg": {
-        "PPG": 8.2,
-        "APG": 2.3,
-        "RPG": 5.2,
-        "BPG": 0.3,
-        "FG_PCT": 63.6
-      },
-      "delta": {
-        "PPG": -2.4,
-        "APG": -0.1,
-        "RPG": -1.2,
-        "BPG": -0.1,
-        "FG_PCT": -8.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Darius Acuff Jr.",
-        "TEAM_ABBREVIATION": "SAC",
-        "pts": 28,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Darius Acuff Jr.",
-          "TEAM_ABBREVIATION": "SAC",
-          "pts": 28,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "De'Andre Hunter",
-          "TEAM_ABBREVIATION": "SAC",
-          "pts": 18,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Darius Acuff Jr.",
-          "TEAM_ABBREVIATION": "SAC",
-          "pts": 25,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Zach LaVine",
-          "TEAM_ABBREVIATION": "SAC",
-          "pts": 24,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "De'Andre Hunter",
-          "TEAM_ABBREVIATION": "SAC",
-          "pts": 14,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Darius Acuff Jr.",
-          "TEAM_ABBREVIATION": "SAC",
-          "pts": 36,
-          "date": "2026-12-13"
-        }
-      ]
-    }
-  },
-  "UTAH": {
-    "trending_up": {
-      "PLAYER_NAME": "Lauri Markkanen",
-      "TEAM_ABBREVIATION": "UTAH",
-      "id": "4066336",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 21.0,
+        "PPG": 16.7,
         "APG": 2.0,
-        "RPG": 6.0,
-        "BPG": 1.3,
-        "FG_PCT": 46.5
+        "RPG": 7.0,
+        "BPG": 0.3,
+        "FG_PCT": 55.9
       },
       "avg": {
-        "PPG": 18.6,
-        "APG": 1.6,
+        "PPG": 15.0,
+        "APG": 1.8,
         "RPG": 5.8,
-        "BPG": 0.8,
-        "FG_PCT": 43.5
+        "BPG": 0.4,
+        "FG_PCT": 48.3
       },
       "delta": {
-        "PPG": 2.4,
-        "APG": 0.4,
-        "RPG": 0.2,
-        "BPG": 0.5,
-        "FG_PCT": 3.0
+        "PPG": 1.7,
+        "APG": 0.2,
+        "RPG": 1.2,
+        "BPG": -0.1,
+        "FG_PCT": 7.6
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Jaren Jackson Jr.",
-      "TEAM_ABBREVIATION": "UTAH",
-      "id": "4277961",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 11.7,
-        "APG": 1.0,
-        "RPG": 4.7,
-        "BPG": 0.0,
-        "FG_PCT": 44.0
-      },
-      "avg": {
-        "PPG": 12.0,
-        "APG": 1.2,
-        "RPG": 3.8,
-        "BPG": 0.6,
-        "FG_PCT": 43.1
-      },
-      "delta": {
-        "PPG": -0.3,
-        "APG": -0.2,
-        "RPG": 0.9,
-        "BPG": -0.6,
-        "FG_PCT": 0.9
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Lauri Markkanen",
-        "TEAM_ABBREVIATION": "UTAH",
-        "pts": 30,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Lauri Markkanen",
-          "TEAM_ABBREVIATION": "UTAH",
-          "pts": 30,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Ace Bailey",
-          "TEAM_ABBREVIATION": "UTAH",
-          "pts": 24,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Brice Sensabaugh",
-          "TEAM_ABBREVIATION": "UTAH",
-          "pts": 20,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Keyonte George",
-          "TEAM_ABBREVIATION": "UTAH",
-          "pts": 17,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Keyonte George",
-          "TEAM_ABBREVIATION": "UTAH",
-          "pts": 25,
-          "date": "2026-12-14"
-        }
-      ]
-    }
-  },
-  "CLE": {
-    "trending_up": {
-      "PLAYER_NAME": "Peyton Watson",
-      "TEAM_ABBREVIATION": "CLE",
-      "id": "4576087",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 15.3,
-        "APG": 1.0,
-        "RPG": 3.7,
-        "BPG": 1.7,
-        "FG_PCT": 63.3
-      },
-      "avg": {
-        "PPG": 12.6,
-        "APG": 0.8,
-        "RPG": 3.4,
-        "BPG": 1.2,
-        "FG_PCT": 52.2
-      },
-      "delta": {
-        "PPG": 2.7,
-        "APG": 0.2,
-        "RPG": 0.3,
-        "BPG": 0.5,
-        "FG_PCT": 11.1
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Norchad Omier",
-      "TEAM_ABBREVIATION": "CLE",
-      "id": "4702134",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.7,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 1.2,
-        "APG": 0.2,
-        "RPG": 1.4,
-        "BPG": 0.0,
-        "FG_PCT": 40.0
-      },
-      "delta": {
-        "PPG": -1.2,
-        "APG": -0.2,
-        "RPG": -0.7,
-        "BPG": 0.0,
-        "FG_PCT": -40.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "James Harden",
-        "TEAM_ABBREVIATION": "CLE",
-        "pts": 26,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "James Harden",
-          "TEAM_ABBREVIATION": "CLE",
-          "pts": 26,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Sam Merrill",
-          "TEAM_ABBREVIATION": "CLE",
-          "pts": 26,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Donovan Mitchell",
-          "TEAM_ABBREVIATION": "CLE",
-          "pts": 28,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Donovan Mitchell",
-          "TEAM_ABBREVIATION": "CLE",
-          "pts": 26,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "James Harden",
-          "TEAM_ABBREVIATION": "CLE",
-          "pts": 26,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "James Harden",
-          "TEAM_ABBREVIATION": "CLE",
-          "pts": 24,
-          "date": "2026-12-15"
-        }
-      ]
-    }
-  },
-  "POR": {
-    "trending_up": {
-      "PLAYER_NAME": "Robert Williams III",
-      "TEAM_ABBREVIATION": "POR",
-      "id": "4066211",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 6.8,
-        "APG": 0.8,
-        "RPG": 7.0,
-        "BPG": 1.2,
-        "FG_PCT": 81.2
-      },
-      "avg": {
-        "PPG": 5.4,
-        "APG": 0.6,
-        "RPG": 7.0,
-        "BPG": 1.0,
-        "FG_PCT": 65.0
-      },
-      "delta": {
-        "PPG": 1.4,
-        "APG": 0.2,
-        "RPG": 0.0,
-        "BPG": 0.2,
-        "FG_PCT": 16.2
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "John Tonje",
-      "TEAM_ABBREVIATION": "POR",
-      "id": "4593043",
+      "PLAYER_NAME": "Johni Broome",
+      "TEAM_ABBREVIATION": "MIN",
+      "id": "4433569",
       "recent_games": 2,
       "recent": {
         "PPG": 0.0,
         "APG": 0.0,
-        "RPG": 0.0,
+        "RPG": 1.0,
         "BPG": 0.0,
         "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 1.0,
+        "PPG": 0.5,
         "APG": 0.0,
-        "RPG": 0.3,
+        "RPG": 1.2,
         "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "delta": {
-        "PPG": -1.0,
-        "APG": 0.0,
-        "RPG": -0.3,
-        "BPG": 0.0,
-        "FG_PCT": -100.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Deni Avdija",
-        "TEAM_ABBREVIATION": "POR",
-        "pts": 27,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Deni Avdija",
-          "TEAM_ABBREVIATION": "POR",
-          "pts": 27,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Jrue Holiday",
-          "TEAM_ABBREVIATION": "POR",
-          "pts": 14,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Ja Morant",
-          "TEAM_ABBREVIATION": "POR",
-          "pts": 31,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Deni Avdija",
-          "TEAM_ABBREVIATION": "POR",
-          "pts": 22,
-          "date": "2026-12-17"
-        },
-        {
-          "PLAYER_NAME": "Deni Avdija",
-          "TEAM_ABBREVIATION": "POR",
-          "pts": 25,
-          "date": "2026-12-15"
-        }
-      ]
-    }
-  },
-  "CHA": {
-    "trending_up": {
-      "PLAYER_NAME": "Naz Reid",
-      "TEAM_ABBREVIATION": "CHA",
-      "id": "4396971",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 20.5,
-        "APG": 4.0,
-        "RPG": 10.2,
-        "BPG": 1.5,
-        "FG_PCT": 48.4
-      },
-      "avg": {
-        "PPG": 15.5,
-        "APG": 3.7,
-        "RPG": 9.3,
-        "BPG": 1.2,
-        "FG_PCT": 43.9
-      },
-      "delta": {
-        "PPG": 5.0,
-        "APG": 0.3,
-        "RPG": 0.9,
-        "BPG": 0.3,
-        "FG_PCT": 4.5
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Christian Anderson",
-      "TEAM_ABBREVIATION": "CHA",
-      "id": "5060701",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 6.8,
-        "APG": 3.2,
-        "RPG": 3.0,
-        "BPG": 0.0,
-        "FG_PCT": 40.0
-      },
-      "avg": {
-        "PPG": 8.8,
-        "APG": 2.7,
-        "RPG": 2.8,
-        "BPG": 0.2,
-        "FG_PCT": 48.7
-      },
-      "delta": {
-        "PPG": -2.0,
-        "APG": 0.5,
-        "RPG": 0.2,
-        "BPG": -0.2,
-        "FG_PCT": -8.7
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Brandon Miller",
-        "TEAM_ABBREVIATION": "CHA",
-        "pts": 35,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Brandon Miller",
-          "TEAM_ABBREVIATION": "CHA",
-          "pts": 35,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Grayson Allen",
-          "TEAM_ABBREVIATION": "CHA",
-          "pts": 22,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Coby White",
-          "TEAM_ABBREVIATION": "CHA",
-          "pts": 30,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Grayson Allen",
-          "TEAM_ABBREVIATION": "CHA",
-          "pts": 28,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Brandon Miller",
-          "TEAM_ABBREVIATION": "CHA",
-          "pts": 23,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Brandon Miller",
-          "TEAM_ABBREVIATION": "CHA",
-          "pts": 23,
-          "date": "2026-12-14"
-        }
-      ]
-    }
-  },
-  "LAL": {
-    "trending_up": {
-      "PLAYER_NAME": "Ziaire Williams",
-      "TEAM_ABBREVIATION": "LAL",
-      "id": "4433137",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 9.5,
-        "APG": 1.0,
-        "RPG": 2.8,
-        "BPG": 0.2,
-        "FG_PCT": 60.9
-      },
-      "avg": {
-        "PPG": 7.5,
-        "APG": 1.2,
-        "RPG": 2.8,
-        "BPG": 0.2,
-        "FG_PCT": 56.7
-      },
-      "delta": {
-        "PPG": 2.0,
-        "APG": -0.2,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 4.2
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Matisse Thybulle",
-      "TEAM_ABBREVIATION": "LAL",
-      "id": "3907498",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 1.0,
-        "APG": 1.0,
-        "RPG": 1.7,
-        "BPG": 0.7,
-        "FG_PCT": 20.0
-      },
-      "avg": {
-        "PPG": 2.4,
-        "APG": 1.0,
-        "RPG": 2.2,
-        "BPG": 0.4,
         "FG_PCT": 33.3
       },
       "delta": {
-        "PPG": -1.4,
+        "PPG": -0.5,
         "APG": 0.0,
-        "RPG": -0.5,
-        "BPG": 0.3,
-        "FG_PCT": -13.3
+        "RPG": -0.2,
+        "BPG": 0.0,
+        "FG_PCT": -33.3
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Luka Doncic",
-        "TEAM_ABBREVIATION": "LAL",
-        "pts": 24,
+        "PLAYER_NAME": "Jonathan Kuminga",
+        "TEAM_ABBREVIATION": "MIN",
+        "pts": 23,
         "date": "2026-12-23",
-        "streak": 2
+        "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Luka Doncic",
-          "TEAM_ABBREVIATION": "LAL",
-          "pts": 24,
+          "PLAYER_NAME": "Jonathan Kuminga",
+          "TEAM_ABBREVIATION": "MIN",
+          "pts": 23,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "Luka Doncic",
-          "TEAM_ABBREVIATION": "LAL",
+          "PLAYER_NAME": "LaMelo Ball",
+          "TEAM_ABBREVIATION": "MIN",
           "pts": 39,
           "date": "2026-12-21"
         },
         {
-          "PLAYER_NAME": "Austin Reaves",
-          "TEAM_ABBREVIATION": "LAL",
-          "pts": 27,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Luka Doncic",
-          "TEAM_ABBREVIATION": "LAL",
-          "pts": 42,
+          "PLAYER_NAME": "LaMelo Ball",
+          "TEAM_ABBREVIATION": "MIN",
+          "pts": 28,
           "date": "2026-12-18"
         },
         {
-          "PLAYER_NAME": "Luka Doncic",
-          "TEAM_ABBREVIATION": "LAL",
-          "pts": 42,
+          "PLAYER_NAME": "Ayo Dosunmu",
+          "TEAM_ABBREVIATION": "MIN",
+          "pts": 28,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "Austin Reaves",
-          "TEAM_ABBREVIATION": "LAL",
-          "pts": 31,
+          "PLAYER_NAME": "LaMelo Ball",
+          "TEAM_ABBREVIATION": "MIN",
+          "pts": 29,
           "date": "2026-12-14"
         }
       ]
@@ -1732,250 +2265,38 @@
       ]
     }
   },
-  "DET": {
+  "NY": {
     "trending_up": {
-      "PLAYER_NAME": "Tolu Smith",
-      "TEAM_ABBREVIATION": "DET",
-      "id": "4397882",
-      "recent_games": 4,
+      "PLAYER_NAME": "Karl-Anthony Towns",
+      "TEAM_ABBREVIATION": "NY",
+      "id": "3136195",
+      "recent_games": 3,
       "recent": {
-        "PPG": 2.8,
-        "APG": 0.2,
-        "RPG": 2.0,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
+        "PPG": 22.3,
+        "APG": 4.3,
+        "RPG": 16.3,
+        "BPG": 1.0,
+        "FG_PCT": 65.7
       },
       "avg": {
-        "PPG": 3.0,
-        "APG": 1.3,
-        "RPG": 4.4,
-        "BPG": 0.4,
-        "FG_PCT": 53.3
+        "PPG": 20.0,
+        "APG": 3.8,
+        "RPG": 14.6,
+        "BPG": 0.8,
+        "FG_PCT": 65.4
       },
       "delta": {
-        "PPG": -0.2,
-        "APG": -1.1,
-        "RPG": -2.4,
-        "BPG": -0.4,
-        "FG_PCT": 46.7
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Chaz Lanier",
-      "TEAM_ABBREVIATION": "DET",
-      "id": "4700852",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 0.8,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 20.0
-      },
-      "avg": {
-        "PPG": 3.1,
-        "APG": 0.4,
-        "RPG": 0.1,
-        "BPG": 0.0,
-        "FG_PCT": 53.3
-      },
-      "delta": {
-        "PPG": -2.3,
-        "APG": -0.4,
-        "RPG": -0.1,
-        "BPG": 0.0,
-        "FG_PCT": -33.3
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Isaiah Joe",
-        "TEAM_ABBREVIATION": "DET",
-        "pts": 17,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Isaiah Joe",
-          "TEAM_ABBREVIATION": "DET",
-          "pts": 17,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Duncan Robinson",
-          "TEAM_ABBREVIATION": "DET",
-          "pts": 22,
-          "date": "2026-12-22"
-        },
-        {
-          "PLAYER_NAME": "Daniss Jenkins",
-          "TEAM_ABBREVIATION": "DET",
-          "pts": 23,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Ausar Thompson",
-          "TEAM_ABBREVIATION": "DET",
-          "pts": 18,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Duncan Robinson",
-          "TEAM_ABBREVIATION": "DET",
-          "pts": 17,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Daniss Jenkins",
-          "TEAM_ABBREVIATION": "DET",
-          "pts": 21,
-          "date": "2026-12-14"
-        },
-        {
-          "PLAYER_NAME": "Daniss Jenkins",
-          "TEAM_ABBREVIATION": "DET",
-          "pts": 23,
-          "date": "2026-12-13"
-        }
-      ]
-    }
-  },
-  "ORL": {
-    "trending_up": {
-      "PLAYER_NAME": "Alex Morales",
-      "TEAM_ABBREVIATION": "ORL",
-      "id": "4593034",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 1.2,
-        "APG": 0.2,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "avg": {
-        "PPG": 0.8,
-        "APG": 0.3,
-        "RPG": 0.2,
-        "BPG": 0.0,
-        "FG_PCT": 66.7
-      },
-      "delta": {
-        "PPG": 0.4,
-        "APG": -0.1,
-        "RPG": -0.2,
-        "BPG": 0.0,
-        "FG_PCT": 33.3
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Jevon Carter",
-      "TEAM_ABBREVIATION": "ORL",
-      "id": "3133635",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 0.5,
-        "APG": 1.0,
-        "RPG": 1.0,
-        "BPG": 0.2,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 2.2,
-        "APG": 1.7,
-        "RPG": 0.8,
-        "BPG": 0.2,
-        "FG_PCT": 30.8
-      },
-      "delta": {
-        "PPG": -1.7,
-        "APG": -0.7,
-        "RPG": 0.2,
-        "BPG": 0.0,
-        "FG_PCT": -30.8
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Desmond Bane",
-        "TEAM_ABBREVIATION": "ORL",
-        "pts": 28,
-        "date": "2026-12-23",
-        "streak": 3
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Desmond Bane",
-          "TEAM_ABBREVIATION": "ORL",
-          "pts": 28,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Desmond Bane",
-          "TEAM_ABBREVIATION": "ORL",
-          "pts": 30,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Desmond Bane",
-          "TEAM_ABBREVIATION": "ORL",
-          "pts": 22,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Jalen Suggs",
-          "TEAM_ABBREVIATION": "ORL",
-          "pts": 45,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Desmond Bane",
-          "TEAM_ABBREVIATION": "ORL",
-          "pts": 22,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Jalen Suggs",
-          "TEAM_ABBREVIATION": "ORL",
-          "pts": 26,
-          "date": "2026-12-14"
-        }
-      ]
-    }
-  },
-  "MIL": {
-    "trending_up": {
-      "PLAYER_NAME": "Jericho Sims",
-      "TEAM_ABBREVIATION": "MIL",
-      "id": "4277922",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 2.0,
+        "PPG": 2.3,
         "APG": 0.5,
-        "RPG": 2.2,
-        "BPG": 0.0,
-        "FG_PCT": 100.0
-      },
-      "avg": {
-        "PPG": 2.0,
-        "APG": 0.9,
-        "RPG": 3.1,
-        "BPG": 0.0,
-        "FG_PCT": 60.0
-      },
-      "delta": {
-        "PPG": 0.0,
-        "APG": -0.4,
-        "RPG": -0.9,
-        "BPG": 0.0,
-        "FG_PCT": 40.0
+        "RPG": 1.7,
+        "BPG": 0.2,
+        "FG_PCT": 0.3
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Tyler Herro",
-      "TEAM_ABBREVIATION": "MIL",
-      "id": "4395725",
+      "PLAYER_NAME": "Landry Shamet",
+      "TEAM_ABBREVIATION": "NY",
+      "id": "3914044",
       "recent_games": 1,
       "recent": {
         "PPG": 0.0,
@@ -1985,270 +2306,270 @@
         "FG_PCT": 0.0
       },
       "avg": {
-        "PPG": 10.0,
-        "APG": 2.5,
-        "RPG": 1.2,
-        "BPG": 0.2,
-        "FG_PCT": 30.4
+        "PPG": 12.0,
+        "APG": 1.0,
+        "RPG": 2.7,
+        "BPG": 0.3,
+        "FG_PCT": 47.8
       },
       "delta": {
-        "PPG": -10.0,
-        "APG": -2.5,
-        "RPG": -1.2,
-        "BPG": -0.2,
-        "FG_PCT": -30.4
+        "PPG": -12.0,
+        "APG": -1.0,
+        "RPG": -2.7,
+        "BPG": -0.3,
+        "FG_PCT": -47.8
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Kyle Kuzma",
-        "TEAM_ABBREVIATION": "MIL",
-        "pts": 23,
+        "PLAYER_NAME": "Jalen Brunson",
+        "TEAM_ABBREVIATION": "NY",
+        "pts": 29,
         "date": "2026-12-23",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Kyle Kuzma",
-          "TEAM_ABBREVIATION": "MIL",
-          "pts": 23,
+          "PLAYER_NAME": "Jalen Brunson",
+          "TEAM_ABBREVIATION": "NY",
+          "pts": 29,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "Ryan Rollins",
-          "TEAM_ABBREVIATION": "MIL",
-          "pts": 20,
+          "PLAYER_NAME": "Karl-Anthony Towns",
+          "TEAM_ABBREVIATION": "NY",
+          "pts": 22,
           "date": "2026-12-21"
         },
         {
-          "PLAYER_NAME": "Gary Trent Jr.",
-          "TEAM_ABBREVIATION": "MIL",
-          "pts": 26,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Kel'el Ware",
-          "TEAM_ABBREVIATION": "MIL",
-          "pts": 27,
+          "PLAYER_NAME": "Jalen Brunson",
+          "TEAM_ABBREVIATION": "NY",
+          "pts": 28,
           "date": "2026-12-18"
         },
         {
-          "PLAYER_NAME": "Brayden Burries",
-          "TEAM_ABBREVIATION": "MIL",
-          "pts": 18,
+          "PLAYER_NAME": "Jalen Brunson",
+          "TEAM_ABBREVIATION": "NY",
+          "pts": 25,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "Ryan Rollins",
-          "TEAM_ABBREVIATION": "MIL",
-          "pts": 24,
+          "PLAYER_NAME": "Mikal Bridges",
+          "TEAM_ABBREVIATION": "NY",
+          "pts": 30,
           "date": "2026-12-14"
-        },
-        {
-          "PLAYER_NAME": "Jaime Jaquez Jr.",
-          "TEAM_ABBREVIATION": "MIL",
-          "pts": 22,
-          "date": "2026-12-12"
         }
       ]
     }
   },
-  "WSH": {
+  "CHI": {
     "trending_up": {
-      "PLAYER_NAME": "Bilal Coulibaly",
-      "TEAM_ABBREVIATION": "WSH",
-      "id": "5104155",
-      "recent_games": 4,
+      "PLAYER_NAME": "Noa Essengue",
+      "TEAM_ABBREVIATION": "CHI",
+      "id": "5242496",
+      "recent_games": 1,
       "recent": {
-        "PPG": 7.8,
-        "APG": 0.8,
-        "RPG": 3.5,
-        "BPG": 0.8,
-        "FG_PCT": 63.2
+        "PPG": 9.0,
+        "APG": 0.0,
+        "RPG": 5.0,
+        "BPG": 1.0,
+        "FG_PCT": 50.0
       },
       "avg": {
         "PPG": 6.2,
         "APG": 0.8,
-        "RPG": 3.0,
-        "BPG": 0.5,
-        "FG_PCT": 50.0
+        "RPG": 2.8,
+        "BPG": 0.2,
+        "FG_PCT": 43.5
       },
       "delta": {
-        "PPG": 1.6,
-        "APG": 0.0,
-        "RPG": 0.5,
-        "BPG": 0.3,
-        "FG_PCT": 13.2
+        "PPG": 2.8,
+        "APG": -0.8,
+        "RPG": 2.2,
+        "BPG": 0.8,
+        "FG_PCT": 6.5
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Felix Okpara",
-      "TEAM_ABBREVIATION": "WSH",
-      "id": "5105841",
-      "recent_games": 2,
+      "PLAYER_NAME": "Isaac Okoro",
+      "TEAM_ABBREVIATION": "CHI",
+      "id": "4432822",
+      "recent_games": 4,
       "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 0.0,
+        "PPG": 7.8,
+        "APG": 1.8,
+        "RPG": 2.2,
         "BPG": 0.0,
-        "FG_PCT": 0.0
+        "FG_PCT": 52.4
       },
       "avg": {
-        "PPG": 1.0,
-        "APG": 0.0,
-        "RPG": 0.0,
+        "PPG": 10.9,
+        "APG": 1.7,
+        "RPG": 3.1,
         "BPG": 0.0,
-        "FG_PCT": 100.0
+        "FG_PCT": 60.9
       },
       "delta": {
-        "PPG": -1.0,
-        "APG": 0.0,
-        "RPG": 0.0,
+        "PPG": -3.1,
+        "APG": 0.1,
+        "RPG": -0.9,
         "BPG": 0.0,
-        "FG_PCT": -100.0
+        "FG_PCT": -8.5
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Kyshawn George",
-        "TEAM_ABBREVIATION": "WSH",
+        "PLAYER_NAME": "Buddy Hield",
+        "TEAM_ABBREVIATION": "CHI",
+        "pts": 25,
+        "date": "2026-12-23",
+        "streak": 1
+      },
+      "history": [
+        {
+          "PLAYER_NAME": "Buddy Hield",
+          "TEAM_ABBREVIATION": "CHI",
+          "pts": 25,
+          "date": "2026-12-23"
+        },
+        {
+          "PLAYER_NAME": "Norman Powell",
+          "TEAM_ABBREVIATION": "CHI",
+          "pts": 40,
+          "date": "2026-12-21"
+        },
+        {
+          "PLAYER_NAME": "Tre Jones",
+          "TEAM_ABBREVIATION": "CHI",
+          "pts": 23,
+          "date": "2026-12-19"
+        },
+        {
+          "PLAYER_NAME": "Norman Powell",
+          "TEAM_ABBREVIATION": "CHI",
+          "pts": 24,
+          "date": "2026-12-18"
+        },
+        {
+          "PLAYER_NAME": "Matas Buzelis",
+          "TEAM_ABBREVIATION": "CHI",
+          "pts": 19,
+          "date": "2026-12-16"
+        },
+        {
+          "PLAYER_NAME": "Norman Powell",
+          "TEAM_ABBREVIATION": "CHI",
+          "pts": 34,
+          "date": "2026-12-14"
+        },
+        {
+          "PLAYER_NAME": "Jordan Hawkins",
+          "TEAM_ABBREVIATION": "CHI",
+          "pts": 19,
+          "date": "2026-12-13"
+        }
+      ]
+    }
+  },
+  "CLE": {
+    "trending_up": {
+      "PLAYER_NAME": "Peyton Watson",
+      "TEAM_ABBREVIATION": "CLE",
+      "id": "4576087",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 15.3,
+        "APG": 1.0,
+        "RPG": 3.7,
+        "BPG": 1.7,
+        "FG_PCT": 63.3
+      },
+      "avg": {
+        "PPG": 12.6,
+        "APG": 0.8,
+        "RPG": 3.4,
+        "BPG": 1.2,
+        "FG_PCT": 52.2
+      },
+      "delta": {
+        "PPG": 2.7,
+        "APG": 0.2,
+        "RPG": 0.3,
+        "BPG": 0.5,
+        "FG_PCT": 11.1
+      }
+    },
+    "trending_down": {
+      "PLAYER_NAME": "Norchad Omier",
+      "TEAM_ABBREVIATION": "CLE",
+      "id": "4702134",
+      "recent_games": 3,
+      "recent": {
+        "PPG": 0.0,
+        "APG": 0.0,
+        "RPG": 0.7,
+        "BPG": 0.0,
+        "FG_PCT": 0.0
+      },
+      "avg": {
+        "PPG": 1.2,
+        "APG": 0.2,
+        "RPG": 1.4,
+        "BPG": 0.0,
+        "FG_PCT": 40.0
+      },
+      "delta": {
+        "PPG": -1.2,
+        "APG": -0.2,
+        "RPG": -0.7,
+        "BPG": 0.0,
+        "FG_PCT": -40.0
+      }
+    },
+    "top_scorer_streak": {
+      "current": {
+        "PLAYER_NAME": "James Harden",
+        "TEAM_ABBREVIATION": "CLE",
         "pts": 26,
         "date": "2026-12-23",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Kyshawn George",
-          "TEAM_ABBREVIATION": "WSH",
+          "PLAYER_NAME": "James Harden",
+          "TEAM_ABBREVIATION": "CLE",
           "pts": 26,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "AJ Dybantsa",
-          "TEAM_ABBREVIATION": "WSH",
-          "pts": 23,
-          "date": "2026-12-22"
-        },
-        {
-          "PLAYER_NAME": "Anthony Davis",
-          "TEAM_ABBREVIATION": "WSH",
-          "pts": 23,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "AJ Dybantsa",
-          "TEAM_ABBREVIATION": "WSH",
-          "pts": 18,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Anthony Davis",
-          "TEAM_ABBREVIATION": "WSH",
-          "pts": 31,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Anthony Davis",
-          "TEAM_ABBREVIATION": "WSH",
-          "pts": 25,
-          "date": "2026-12-14"
-        }
-      ]
-    }
-  },
-  "MIN": {
-    "trending_up": {
-      "PLAYER_NAME": "Jonathan Kuminga",
-      "TEAM_ABBREVIATION": "MIN",
-      "id": "4433247",
-      "recent_games": 3,
-      "recent": {
-        "PPG": 16.7,
-        "APG": 2.0,
-        "RPG": 7.0,
-        "BPG": 0.3,
-        "FG_PCT": 55.9
-      },
-      "avg": {
-        "PPG": 15.0,
-        "APG": 1.8,
-        "RPG": 5.8,
-        "BPG": 0.4,
-        "FG_PCT": 48.3
-      },
-      "delta": {
-        "PPG": 1.7,
-        "APG": 0.2,
-        "RPG": 1.2,
-        "BPG": -0.1,
-        "FG_PCT": 7.6
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Johni Broome",
-      "TEAM_ABBREVIATION": "MIN",
-      "id": "4433569",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 0.0,
-        "APG": 0.0,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 0.5,
-        "APG": 0.0,
-        "RPG": 1.2,
-        "BPG": 0.0,
-        "FG_PCT": 33.3
-      },
-      "delta": {
-        "PPG": -0.5,
-        "APG": 0.0,
-        "RPG": -0.2,
-        "BPG": 0.0,
-        "FG_PCT": -33.3
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Jonathan Kuminga",
-        "TEAM_ABBREVIATION": "MIN",
-        "pts": 23,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Jonathan Kuminga",
-          "TEAM_ABBREVIATION": "MIN",
-          "pts": 23,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "LaMelo Ball",
-          "TEAM_ABBREVIATION": "MIN",
-          "pts": 39,
+          "PLAYER_NAME": "Sam Merrill",
+          "TEAM_ABBREVIATION": "CLE",
+          "pts": 26,
           "date": "2026-12-21"
         },
         {
-          "PLAYER_NAME": "LaMelo Ball",
-          "TEAM_ABBREVIATION": "MIN",
+          "PLAYER_NAME": "Donovan Mitchell",
+          "TEAM_ABBREVIATION": "CLE",
           "pts": 28,
+          "date": "2026-12-20"
+        },
+        {
+          "PLAYER_NAME": "Donovan Mitchell",
+          "TEAM_ABBREVIATION": "CLE",
+          "pts": 26,
           "date": "2026-12-18"
         },
         {
-          "PLAYER_NAME": "Ayo Dosunmu",
-          "TEAM_ABBREVIATION": "MIN",
-          "pts": 28,
+          "PLAYER_NAME": "James Harden",
+          "TEAM_ABBREVIATION": "CLE",
+          "pts": 26,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "LaMelo Ball",
-          "TEAM_ABBREVIATION": "MIN",
-          "pts": 29,
-          "date": "2026-12-14"
+          "PLAYER_NAME": "James Harden",
+          "TEAM_ABBREVIATION": "CLE",
+          "pts": 24,
+          "date": "2026-12-15"
         }
       ]
     }
@@ -2362,408 +2683,202 @@
       ]
     }
   },
-  "SA": {
+  "CHA": {
     "trending_up": {
-      "PLAYER_NAME": "David Jones Garcia",
-      "TEAM_ABBREVIATION": "SA",
-      "id": "4713010",
-      "recent_games": 2,
+      "PLAYER_NAME": "Naz Reid",
+      "TEAM_ABBREVIATION": "CHA",
+      "id": "4396971",
+      "recent_games": 4,
       "recent": {
-        "PPG": 1.0,
-        "APG": 1.5,
-        "RPG": 2.0,
-        "BPG": 0.5,
-        "FG_PCT": 50.0
+        "PPG": 20.5,
+        "APG": 4.0,
+        "RPG": 10.2,
+        "BPG": 1.5,
+        "FG_PCT": 48.4
       },
       "avg": {
-        "PPG": 0.4,
-        "APG": 0.6,
-        "RPG": 1.0,
-        "BPG": 0.2,
-        "FG_PCT": 33.3
+        "PPG": 15.5,
+        "APG": 3.7,
+        "RPG": 9.3,
+        "BPG": 1.2,
+        "FG_PCT": 43.9
       },
       "delta": {
-        "PPG": 0.6,
-        "APG": 0.9,
-        "RPG": 1.0,
+        "PPG": 5.0,
+        "APG": 0.3,
+        "RPG": 0.9,
         "BPG": 0.3,
-        "FG_PCT": 16.7
+        "FG_PCT": 4.5
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Ja'Kobi Gillespie",
-      "TEAM_ABBREVIATION": "SA",
-      "id": "5107968",
+      "PLAYER_NAME": "Christian Anderson",
+      "TEAM_ABBREVIATION": "CHA",
+      "id": "5060701",
       "recent_games": 4,
       "recent": {
-        "PPG": 1.0,
-        "APG": 0.8,
-        "RPG": 0.2,
+        "PPG": 6.8,
+        "APG": 3.2,
+        "RPG": 3.0,
         "BPG": 0.0,
-        "FG_PCT": 25.0
+        "FG_PCT": 40.0
       },
       "avg": {
-        "PPG": 3.4,
-        "APG": 1.0,
-        "RPG": 0.4,
-        "BPG": 0.1,
-        "FG_PCT": 47.1
+        "PPG": 8.8,
+        "APG": 2.7,
+        "RPG": 2.8,
+        "BPG": 0.2,
+        "FG_PCT": 48.7
       },
       "delta": {
-        "PPG": -2.4,
-        "APG": -0.2,
-        "RPG": -0.2,
-        "BPG": -0.1,
-        "FG_PCT": -22.1
+        "PPG": -2.0,
+        "APG": 0.5,
+        "RPG": 0.2,
+        "BPG": -0.2,
+        "FG_PCT": -8.7
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Victor Wembanyama",
-        "TEAM_ABBREVIATION": "SA",
-        "pts": 25,
+        "PLAYER_NAME": "Brandon Miller",
+        "TEAM_ABBREVIATION": "CHA",
+        "pts": 35,
         "date": "2026-12-23",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Victor Wembanyama",
-          "TEAM_ABBREVIATION": "SA",
-          "pts": 25,
+          "PLAYER_NAME": "Brandon Miller",
+          "TEAM_ABBREVIATION": "CHA",
+          "pts": 35,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "Dylan Harper",
-          "TEAM_ABBREVIATION": "SA",
-          "pts": 30,
+          "PLAYER_NAME": "Grayson Allen",
+          "TEAM_ABBREVIATION": "CHA",
+          "pts": 22,
           "date": "2026-12-21"
         },
         {
-          "PLAYER_NAME": "Victor Wembanyama",
-          "TEAM_ABBREVIATION": "SA",
-          "pts": 27,
-          "date": "2026-12-20"
+          "PLAYER_NAME": "Coby White",
+          "TEAM_ABBREVIATION": "CHA",
+          "pts": 30,
+          "date": "2026-12-19"
         },
         {
-          "PLAYER_NAME": "Victor Wembanyama",
-          "TEAM_ABBREVIATION": "SA",
+          "PLAYER_NAME": "Grayson Allen",
+          "TEAM_ABBREVIATION": "CHA",
           "pts": 28,
           "date": "2026-12-18"
         },
         {
-          "PLAYER_NAME": "Victor Wembanyama",
-          "TEAM_ABBREVIATION": "SA",
-          "pts": 26,
+          "PLAYER_NAME": "Brandon Miller",
+          "TEAM_ABBREVIATION": "CHA",
+          "pts": 23,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "Victor Wembanyama",
-          "TEAM_ABBREVIATION": "SA",
-          "pts": 39,
-          "date": "2026-12-15"
-        },
-        {
-          "PLAYER_NAME": "Victor Wembanyama",
-          "TEAM_ABBREVIATION": "SA",
-          "pts": 46,
-          "date": "2026-12-13"
-        }
-      ]
-    }
-  },
-  "ATL": {
-    "trending_up": {
-      "PLAYER_NAME": "Jalen Wilson",
-      "TEAM_ABBREVIATION": "ATL",
-      "id": "4431714",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 0.8,
-        "APG": 0.0,
-        "RPG": 0.2,
-        "BPG": 0.0,
-        "FG_PCT": 33.3
-      },
-      "avg": {
-        "PPG": 0.6,
-        "APG": 0.0,
-        "RPG": 0.2,
-        "BPG": 0.0,
-        "FG_PCT": 25.0
-      },
-      "delta": {
-        "PPG": 0.2,
-        "APG": 0.0,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 8.3
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Aaron Wiggins",
-      "TEAM_ABBREVIATION": "ATL",
-      "id": "4397183",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 0.5,
-        "APG": 0.2,
-        "RPG": 0.0,
-        "BPG": 0.0,
-        "FG_PCT": 0.0
-      },
-      "avg": {
-        "PPG": 4.0,
-        "APG": 0.6,
-        "RPG": 0.2,
-        "BPG": 0.0,
-        "FG_PCT": 35.3
-      },
-      "delta": {
-        "PPG": -3.5,
-        "APG": -0.4,
-        "RPG": -0.2,
-        "BPG": 0.0,
-        "FG_PCT": -35.3
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Luguentz Dort",
-        "TEAM_ABBREVIATION": "ATL",
-        "pts": 27,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Luguentz Dort",
-          "TEAM_ABBREVIATION": "ATL",
-          "pts": 27,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Onyeka Okongwu",
-          "TEAM_ABBREVIATION": "ATL",
-          "pts": 28,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Nickeil Alexander-Walker",
-          "TEAM_ABBREVIATION": "ATL",
-          "pts": 24,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Nickeil Alexander-Walker",
-          "TEAM_ABBREVIATION": "ATL",
-          "pts": 32,
-          "date": "2026-12-17"
-        },
-        {
-          "PLAYER_NAME": "Onyeka Okongwu",
-          "TEAM_ABBREVIATION": "ATL",
-          "pts": 18,
+          "PLAYER_NAME": "Brandon Miller",
+          "TEAM_ABBREVIATION": "CHA",
+          "pts": 23,
           "date": "2026-12-14"
         }
       ]
     }
   },
-  "DEN": {
+  "UTAH": {
     "trending_up": {
-      "PLAYER_NAME": "Kris Dunn",
-      "TEAM_ABBREVIATION": "DEN",
-      "id": "2991139",
+      "PLAYER_NAME": "Lauri Markkanen",
+      "TEAM_ABBREVIATION": "UTAH",
+      "id": "4066336",
       "recent_games": 3,
       "recent": {
-        "PPG": 6.7,
-        "APG": 4.7,
-        "RPG": 2.0,
-        "BPG": 0.7,
-        "FG_PCT": 53.8
+        "PPG": 21.0,
+        "APG": 2.0,
+        "RPG": 6.0,
+        "BPG": 1.3,
+        "FG_PCT": 46.5
       },
       "avg": {
-        "PPG": 4.8,
-        "APG": 3.6,
-        "RPG": 1.6,
-        "BPG": 0.4,
-        "FG_PCT": 45.0
+        "PPG": 18.6,
+        "APG": 1.6,
+        "RPG": 5.8,
+        "BPG": 0.8,
+        "FG_PCT": 43.5
       },
       "delta": {
-        "PPG": 1.9,
-        "APG": 1.1,
-        "RPG": 0.4,
-        "BPG": 0.3,
-        "FG_PCT": 8.8
+        "PPG": 2.4,
+        "APG": 0.4,
+        "RPG": 0.2,
+        "BPG": 0.5,
+        "FG_PCT": 3.0
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Ryan Nembhard",
-      "TEAM_ABBREVIATION": "DEN",
-      "id": "4433629",
-      "recent_games": 4,
+      "PLAYER_NAME": "Jaren Jackson Jr.",
+      "TEAM_ABBREVIATION": "UTAH",
+      "id": "4277961",
+      "recent_games": 3,
       "recent": {
-        "PPG": 0.8,
-        "APG": 1.5,
-        "RPG": 0.8,
+        "PPG": 11.7,
+        "APG": 1.0,
+        "RPG": 4.7,
         "BPG": 0.0,
-        "FG_PCT": 0.0
+        "FG_PCT": 44.0
       },
       "avg": {
-        "PPG": 1.6,
-        "APG": 1.8,
-        "RPG": 1.0,
-        "BPG": 0.0,
-        "FG_PCT": 18.2
+        "PPG": 12.0,
+        "APG": 1.2,
+        "RPG": 3.8,
+        "BPG": 0.6,
+        "FG_PCT": 43.1
       },
       "delta": {
-        "PPG": -0.8,
-        "APG": -0.3,
-        "RPG": -0.2,
-        "BPG": 0.0,
-        "FG_PCT": -18.2
+        "PPG": -0.3,
+        "APG": -0.2,
+        "RPG": 0.9,
+        "BPG": -0.6,
+        "FG_PCT": 0.9
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Jamal Murray",
-        "TEAM_ABBREVIATION": "DEN",
-        "pts": 39,
+        "PLAYER_NAME": "Lauri Markkanen",
+        "TEAM_ABBREVIATION": "UTAH",
+        "pts": 30,
         "date": "2026-12-23",
         "streak": 1
       },
       "history": [
         {
-          "PLAYER_NAME": "Jamal Murray",
-          "TEAM_ABBREVIATION": "DEN",
-          "pts": 39,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Rui Hachimura",
-          "TEAM_ABBREVIATION": "DEN",
-          "pts": 23,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Jamal Murray",
-          "TEAM_ABBREVIATION": "DEN",
-          "pts": 29,
-          "date": "2026-12-19"
-        },
-        {
-          "PLAYER_NAME": "Jamal Murray",
-          "TEAM_ABBREVIATION": "DEN",
-          "pts": 33,
-          "date": "2026-12-17"
-        },
-        {
-          "PLAYER_NAME": "Nikola Jokic",
-          "TEAM_ABBREVIATION": "DEN",
+          "PLAYER_NAME": "Lauri Markkanen",
+          "TEAM_ABBREVIATION": "UTAH",
           "pts": 30,
-          "date": "2026-12-15"
-        }
-      ]
-    }
-  },
-  "LAC": {
-    "trending_up": {
-      "PLAYER_NAME": "Brook Lopez",
-      "TEAM_ABBREVIATION": "LAC",
-      "id": "3448",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 15.0,
-        "APG": 1.8,
-        "RPG": 4.2,
-        "BPG": 1.0,
-        "FG_PCT": 60.6
-      },
-      "avg": {
-        "PPG": 11.2,
-        "APG": 1.5,
-        "RPG": 3.7,
-        "BPG": 1.0,
-        "FG_PCT": 48.9
-      },
-      "delta": {
-        "PPG": 3.8,
-        "APG": 0.3,
-        "RPG": 0.5,
-        "BPG": 0.0,
-        "FG_PCT": 11.7
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Isaiah Jackson",
-      "TEAM_ABBREVIATION": "LAC",
-      "id": "4432170",
-      "recent_games": 2,
-      "recent": {
-        "PPG": 1.0,
-        "APG": 0.0,
-        "RPG": 1.5,
-        "BPG": 0.5,
-        "FG_PCT": 33.3
-      },
-      "avg": {
-        "PPG": 3.0,
-        "APG": 1.2,
-        "RPG": 4.0,
-        "BPG": 0.2,
-        "FG_PCT": 33.3
-      },
-      "delta": {
-        "PPG": -2.0,
-        "APG": -1.2,
-        "RPG": -2.5,
-        "BPG": 0.3,
-        "FG_PCT": 0.0
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Aaron Gordon",
-        "TEAM_ABBREVIATION": "LAC",
-        "pts": 19,
-        "date": "2026-12-23",
-        "streak": 2
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Aaron Gordon",
-          "TEAM_ABBREVIATION": "LAC",
-          "pts": 19,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "Aaron Gordon",
-          "TEAM_ABBREVIATION": "LAC",
-          "pts": 13,
-          "date": "2026-12-21"
-        },
-        {
-          "PLAYER_NAME": "Max Strus",
-          "TEAM_ABBREVIATION": "LAC",
-          "pts": 25,
+          "PLAYER_NAME": "Ace Bailey",
+          "TEAM_ABBREVIATION": "UTAH",
+          "pts": 24,
           "date": "2026-12-20"
         },
         {
-          "PLAYER_NAME": "Keaton Wagler",
-          "TEAM_ABBREVIATION": "LAC",
+          "PLAYER_NAME": "Brice Sensabaugh",
+          "TEAM_ABBREVIATION": "UTAH",
           "pts": 20,
           "date": "2026-12-18"
         },
         {
-          "PLAYER_NAME": "Keaton Wagler",
-          "TEAM_ABBREVIATION": "LAC",
-          "pts": 14,
+          "PLAYER_NAME": "Keyonte George",
+          "TEAM_ABBREVIATION": "UTAH",
+          "pts": 17,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "Darius Garland",
-          "TEAM_ABBREVIATION": "LAC",
-          "pts": 28,
-          "date": "2026-12-13"
+          "PLAYER_NAME": "Keyonte George",
+          "TEAM_ABBREVIATION": "UTAH",
+          "pts": 25,
+          "date": "2026-12-14"
         }
       ]
     }
@@ -2871,220 +2986,105 @@
       ]
     }
   },
-  "TOR": {
+  "LAC": {
     "trending_up": {
-      "PLAYER_NAME": "Collin Murray-Boyles",
-      "TEAM_ABBREVIATION": "TOR",
-      "id": "5093267",
+      "PLAYER_NAME": "Brook Lopez",
+      "TEAM_ABBREVIATION": "LAC",
+      "id": "3448",
       "recent_games": 4,
       "recent": {
-        "PPG": 18.2,
-        "APG": 5.0,
-        "RPG": 8.0,
-        "BPG": 2.5,
-        "FG_PCT": 53.1
+        "PPG": 15.0,
+        "APG": 1.8,
+        "RPG": 4.2,
+        "BPG": 1.0,
+        "FG_PCT": 60.6
       },
       "avg": {
-        "PPG": 14.6,
-        "APG": 4.0,
-        "RPG": 6.4,
-        "BPG": 2.0,
-        "FG_PCT": 53.1
+        "PPG": 11.2,
+        "APG": 1.5,
+        "RPG": 3.7,
+        "BPG": 1.0,
+        "FG_PCT": 48.9
       },
       "delta": {
-        "PPG": 3.6,
-        "APG": 1.0,
-        "RPG": 1.6,
-        "BPG": 0.5,
-        "FG_PCT": 0.0
+        "PPG": 3.8,
+        "APG": 0.3,
+        "RPG": 0.5,
+        "BPG": 0.0,
+        "FG_PCT": 11.7
       }
     },
     "trending_down": {
-      "PLAYER_NAME": "Malachi Smith",
-      "TEAM_ABBREVIATION": "TOR",
-      "id": "4397784",
-      "recent_games": 4,
+      "PLAYER_NAME": "Isaiah Jackson",
+      "TEAM_ABBREVIATION": "LAC",
+      "id": "4432170",
+      "recent_games": 2,
       "recent": {
-        "PPG": 0.8,
-        "APG": 1.0,
-        "RPG": 0.8,
-        "BPG": 0.0,
-        "FG_PCT": 11.1
+        "PPG": 1.0,
+        "APG": 0.0,
+        "RPG": 1.5,
+        "BPG": 0.5,
+        "FG_PCT": 33.3
       },
       "avg": {
-        "PPG": 2.8,
-        "APG": 0.8,
-        "RPG": 1.0,
+        "PPG": 3.0,
+        "APG": 1.2,
+        "RPG": 4.0,
         "BPG": 0.2,
-        "FG_PCT": 31.2
+        "FG_PCT": 33.3
       },
       "delta": {
         "PPG": -2.0,
-        "APG": 0.2,
-        "RPG": -0.2,
-        "BPG": -0.2,
-        "FG_PCT": -20.1
-      }
-    },
-    "top_scorer_streak": {
-      "current": {
-        "PLAYER_NAME": "Nate Bittle",
-        "TEAM_ABBREVIATION": "TOR",
-        "pts": 20,
-        "date": "2026-12-23",
-        "streak": 1
-      },
-      "history": [
-        {
-          "PLAYER_NAME": "Nate Bittle",
-          "TEAM_ABBREVIATION": "TOR",
-          "pts": 20,
-          "date": "2026-12-23"
-        },
-        {
-          "PLAYER_NAME": "Immanuel Quickley",
-          "TEAM_ABBREVIATION": "TOR",
-          "pts": 40,
-          "date": "2026-12-22"
-        },
-        {
-          "PLAYER_NAME": "Collin Murray-Boyles",
-          "TEAM_ABBREVIATION": "TOR",
-          "pts": 20,
-          "date": "2026-12-20"
-        },
-        {
-          "PLAYER_NAME": "Immanuel Quickley",
-          "TEAM_ABBREVIATION": "TOR",
-          "pts": 30,
-          "date": "2026-12-18"
-        },
-        {
-          "PLAYER_NAME": "Jakob Poeltl",
-          "TEAM_ABBREVIATION": "TOR",
-          "pts": 24,
-          "date": "2026-12-16"
-        },
-        {
-          "PLAYER_NAME": "Scottie Barnes",
-          "TEAM_ABBREVIATION": "TOR",
-          "pts": 29,
-          "date": "2026-12-14"
-        },
-        {
-          "PLAYER_NAME": "Scottie Barnes",
-          "TEAM_ABBREVIATION": "TOR",
-          "pts": 24,
-          "date": "2026-12-13"
-        }
-      ]
-    }
-  },
-  "MEM": {
-    "trending_up": {
-      "PLAYER_NAME": "Jerami Grant",
-      "TEAM_ABBREVIATION": "MEM",
-      "id": "2991070",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 12.2,
-        "APG": 1.2,
-        "RPG": 2.8,
-        "BPG": 0.5,
-        "FG_PCT": 51.7
-      },
-      "avg": {
-        "PPG": 12.1,
-        "APG": 1.7,
-        "RPG": 2.1,
-        "BPG": 0.3,
-        "FG_PCT": 46.4
-      },
-      "delta": {
-        "PPG": 0.1,
-        "APG": -0.5,
-        "RPG": 0.7,
-        "BPG": 0.2,
-        "FG_PCT": 5.3
-      }
-    },
-    "trending_down": {
-      "PLAYER_NAME": "Cedric Coward",
-      "TEAM_ABBREVIATION": "MEM",
-      "id": "4903027",
-      "recent_games": 4,
-      "recent": {
-        "PPG": 21.0,
-        "APG": 2.8,
-        "RPG": 5.8,
-        "BPG": 0.2,
-        "FG_PCT": 45.0
-      },
-      "avg": {
-        "PPG": 25.7,
-        "APG": 4.0,
-        "RPG": 7.1,
-        "BPG": 0.3,
-        "FG_PCT": 50.4
-      },
-      "delta": {
-        "PPG": -4.7,
         "APG": -1.2,
-        "RPG": -1.3,
-        "BPG": -0.1,
-        "FG_PCT": -5.4
+        "RPG": -2.5,
+        "BPG": 0.3,
+        "FG_PCT": 0.0
       }
     },
     "top_scorer_streak": {
       "current": {
-        "PLAYER_NAME": "Cedric Coward",
-        "TEAM_ABBREVIATION": "MEM",
-        "pts": 24,
+        "PLAYER_NAME": "Aaron Gordon",
+        "TEAM_ABBREVIATION": "LAC",
+        "pts": 19,
         "date": "2026-12-23",
-        "streak": 3
+        "streak": 2
       },
       "history": [
         {
-          "PLAYER_NAME": "Cedric Coward",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 24,
+          "PLAYER_NAME": "Aaron Gordon",
+          "TEAM_ABBREVIATION": "LAC",
+          "pts": 19,
           "date": "2026-12-23"
         },
         {
-          "PLAYER_NAME": "Cedric Coward",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 18,
+          "PLAYER_NAME": "Aaron Gordon",
+          "TEAM_ABBREVIATION": "LAC",
+          "pts": 13,
           "date": "2026-12-21"
         },
         {
-          "PLAYER_NAME": "Cedric Coward",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 31,
+          "PLAYER_NAME": "Max Strus",
+          "TEAM_ABBREVIATION": "LAC",
+          "pts": 25,
           "date": "2026-12-20"
         },
         {
-          "PLAYER_NAME": "Cam Spencer",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 25,
+          "PLAYER_NAME": "Keaton Wagler",
+          "TEAM_ABBREVIATION": "LAC",
+          "pts": 20,
           "date": "2026-12-18"
         },
         {
-          "PLAYER_NAME": "Cedric Coward",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 27,
+          "PLAYER_NAME": "Keaton Wagler",
+          "TEAM_ABBREVIATION": "LAC",
+          "pts": 14,
           "date": "2026-12-16"
         },
         {
-          "PLAYER_NAME": "Cedric Coward",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 44,
-          "date": "2026-12-14"
-        },
-        {
-          "PLAYER_NAME": "Cedric Coward",
-          "TEAM_ABBREVIATION": "MEM",
-          "pts": 25,
-          "date": "2026-12-12"
+          "PLAYER_NAME": "Darius Garland",
+          "TEAM_ABBREVIATION": "LAC",
+          "pts": 28,
+          "date": "2026-12-13"
         }
       ]
     }
