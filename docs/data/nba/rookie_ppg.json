@@ -25,23 +25,23 @@
     "PLAYER_NAME": "Mikel Brown Jr.",
     "TEAM_ABBREVIATION": "BKN",
     "id": "5101761",
-    "PPG": 17.7,
-    "APG": 3.8,
-    "RPG": 3.5,
+    "PPG": 17.0,
+    "APG": 4.4,
+    "RPG": 3.8,
     "BPG": 0.2,
-    "FG_PCT": 40.4,
-    "TS_PCT": 55.4
+    "FG_PCT": 39.7,
+    "TS_PCT": 54.0
   },
   {
     "PLAYER_NAME": "Yaxel Lendeborg",
     "TEAM_ABBREVIATION": "GS",
     "id": "5175737",
     "PPG": 16.0,
-    "APG": 5.7,
-    "RPG": 6.4,
-    "BPG": 0.9,
-    "FG_PCT": 42.6,
-    "TS_PCT": 50.6
+    "APG": 5.5,
+    "RPG": 6.1,
+    "BPG": 0.8,
+    "FG_PCT": 41.3,
+    "TS_PCT": 48.6
   },
   {
     "PLAYER_NAME": "Aday Mara",
@@ -102,12 +102,12 @@
     "PLAYER_NAME": "Morez Johnson Jr.",
     "TEAM_ABBREVIATION": "DAL",
     "id": "4873153",
-    "PPG": 11.2,
-    "APG": 2.2,
-    "RPG": 8.0,
-    "BPG": 1.0,
-    "FG_PCT": 56.9,
-    "TS_PCT": 58.6
+    "PPG": 11.0,
+    "APG": 2.4,
+    "RPG": 7.8,
+    "BPG": 0.8,
+    "FG_PCT": 59.0,
+    "TS_PCT": 60.9
   },
   {
     "PLAYER_NAME": "Jaylin Sellers",
@@ -165,17 +165,6 @@
     "TS_PCT": 49.9
   },
   {
-    "PLAYER_NAME": "Meleek Thomas",
-    "TEAM_ABBREVIATION": "CLE",
-    "id": "5041951",
-    "PPG": 8.0,
-    "APG": 1.8,
-    "RPG": 2.5,
-    "BPG": 0.0,
-    "FG_PCT": 36.0,
-    "TS_PCT": 46.4
-  },
-  {
     "PLAYER_NAME": "Caleb Wilson",
     "TEAM_ABBREVIATION": "CHI",
     "id": "5095151",
@@ -209,6 +198,28 @@
     "TS_PCT": 54.3
   },
   {
+    "PLAYER_NAME": "Meleek Thomas",
+    "TEAM_ABBREVIATION": "CLE",
+    "id": "5041951",
+    "PPG": 7.0,
+    "APG": 1.8,
+    "RPG": 2.5,
+    "BPG": 0.2,
+    "FG_PCT": 33.3,
+    "TS_PCT": 42.2
+  },
+  {
+    "PLAYER_NAME": "Tyler Bilodeau",
+    "TEAM_ABBREVIATION": "BKN",
+    "id": "5105626",
+    "PPG": 7.0,
+    "APG": 0.8,
+    "RPG": 2.7,
+    "BPG": 0.3,
+    "FG_PCT": 48.0,
+    "TS_PCT": 70.4
+  },
+  {
     "PLAYER_NAME": "Nate Ament",
     "TEAM_ABBREVIATION": "MIL",
     "id": "5164559",
@@ -218,17 +229,6 @@
     "BPG": 0.0,
     "FG_PCT": 22.2,
     "TS_PCT": 51.9
-  },
-  {
-    "PLAYER_NAME": "Tyler Bilodeau",
-    "TEAM_ABBREVIATION": "BKN",
-    "id": "5105626",
-    "PPG": 6.0,
-    "APG": 0.7,
-    "RPG": 2.3,
-    "BPG": 0.3,
-    "FG_PCT": 48.0,
-    "TS_PCT": 70.4
   },
   {
     "PLAYER_NAME": "Tobe Awaka",
@@ -256,12 +256,23 @@
     "PLAYER_NAME": "Allen Graves",
     "TEAM_ABBREVIATION": "TOR",
     "id": "5149115",
-    "PPG": 5.7,
+    "PPG": 5.3,
     "APG": 0.5,
-    "RPG": 6.8,
-    "BPG": 0.0,
-    "FG_PCT": 29.5,
-    "TS_PCT": 35.8
+    "RPG": 6.5,
+    "BPG": 0.2,
+    "FG_PCT": 30.0,
+    "TS_PCT": 36.8
+  },
+  {
+    "PLAYER_NAME": "Nate Bittle",
+    "TEAM_ABBREVIATION": "TOR",
+    "id": "4432586",
+    "PPG": 5.3,
+    "APG": 0.3,
+    "RPG": 2.0,
+    "BPG": 1.0,
+    "FG_PCT": 61.9,
+    "TS_PCT": 76.2
   },
   {
     "PLAYER_NAME": "Hannes Steinbach",
@@ -275,17 +286,6 @@
     "TS_PCT": 68.7
   },
   {
-    "PLAYER_NAME": "Nate Bittle",
-    "TEAM_ABBREVIATION": "TOR",
-    "id": "4432586",
-    "PPG": 5.3,
-    "APG": 0.5,
-    "RPG": 2.3,
-    "BPG": 1.0,
-    "FG_PCT": 56.5,
-    "TS_PCT": 69.6
-  },
-  {
     "PLAYER_NAME": "Cameron Carr",
     "TEAM_ABBREVIATION": "LAL",
     "id": "5113969",
@@ -295,17 +295,6 @@
     "BPG": 0.0,
     "FG_PCT": 27.8,
     "TS_PCT": 42.4
-  },
-  {
-    "PLAYER_NAME": "Tarris Reed Jr.",
-    "TEAM_ABBREVIATION": "SA",
-    "id": "5105809",
-    "PPG": 3.1,
-    "APG": 0.6,
-    "RPG": 4.0,
-    "BPG": 0.6,
-    "FG_PCT": 55.6,
-    "TS_PCT": 56.9
   },
   {
     "PLAYER_NAME": "Joshua Jefferson",
@@ -352,26 +341,26 @@
     "TS_PCT": 75.0
   },
   {
+    "PLAYER_NAME": "Tarris Reed Jr.",
+    "TEAM_ABBREVIATION": "SA",
+    "id": "5105809",
+    "PPG": 2.7,
+    "APG": 0.7,
+    "RPG": 3.3,
+    "BPG": 0.5,
+    "FG_PCT": 58.3,
+    "TS_PCT": 60.1
+  },
+  {
     "PLAYER_NAME": "Ja'Kobi Gillespie",
     "TEAM_ABBREVIATION": "SA",
     "id": "5107968",
     "PPG": 2.7,
-    "APG": 1.0,
-    "RPG": 0.9,
+    "APG": 1.2,
+    "RPG": 1.0,
     "BPG": 0.0,
-    "FG_PCT": 37.5,
-    "TS_PCT": 53.5
-  },
-  {
-    "PLAYER_NAME": "Bryce Hopkins",
-    "TEAM_ABBREVIATION": "DEN",
-    "id": "4565698",
-    "PPG": 2.7,
-    "APG": 0.0,
-    "RPG": 4.0,
-    "BPG": 0.0,
-    "FG_PCT": 66.7,
-    "TS_PCT": 66.7
+    "FG_PCT": 38.5,
+    "TS_PCT": 54.2
   },
   {
     "PLAYER_NAME": "Emanuel Sharp",
@@ -399,12 +388,23 @@
     "PLAYER_NAME": "Isaiah Evans",
     "TEAM_ABBREVIATION": "MIN",
     "id": "5061585",
-    "PPG": 2.3,
-    "APG": 0.7,
-    "RPG": 1.7,
-    "BPG": 0.7,
+    "PPG": 2.5,
+    "APG": 1.0,
+    "RPG": 1.5,
+    "BPG": 0.5,
     "FG_PCT": 50.0,
-    "TS_PCT": 71.7
+    "TS_PCT": 72.7
+  },
+  {
+    "PLAYER_NAME": "Bryce Hopkins",
+    "TEAM_ABBREVIATION": "DEN",
+    "id": "4565698",
+    "PPG": 2.5,
+    "APG": 0.0,
+    "RPG": 4.5,
+    "BPG": 0.0,
+    "FG_PCT": 57.1,
+    "TS_PCT": 63.5
   },
   {
     "PLAYER_NAME": "Braden Smith",
@@ -429,37 +429,37 @@
     "TS_PCT": 36.4
   },
   {
-    "PLAYER_NAME": "Dailyn Swain",
-    "TEAM_ABBREVIATION": "CHI",
-    "id": "4848625",
-    "PPG": 1.4,
-    "APG": 1.6,
-    "RPG": 0.6,
-    "BPG": 0.2,
-    "FG_PCT": 20.0,
-    "TS_PCT": 29.8
+    "PLAYER_NAME": "Graham Ike",
+    "TEAM_ABBREVIATION": "GS",
+    "id": "4703396",
+    "PPG": 1.5,
+    "APG": 1.5,
+    "RPG": 1.3,
+    "BPG": 0.0,
+    "FG_PCT": 33.3,
+    "TS_PCT": 41.8
   },
   {
     "PLAYER_NAME": "Alpha Diallo",
     "TEAM_ABBREVIATION": "DEN",
     "id": "4065813",
-    "PPG": 1.0,
-    "APG": 0.2,
-    "RPG": 0.5,
-    "BPG": 0.2,
-    "FG_PCT": 28.6,
-    "TS_PCT": 38.1
+    "PPG": 1.3,
+    "APG": 0.1,
+    "RPG": 0.4,
+    "BPG": 0.1,
+    "FG_PCT": 37.5,
+    "TS_PCT": 50.7
   },
   {
-    "PLAYER_NAME": "Graham Ike",
-    "TEAM_ABBREVIATION": "GS",
-    "id": "4703396",
-    "PPG": 1.0,
-    "APG": 1.2,
-    "RPG": 0.6,
+    "PLAYER_NAME": "Dailyn Swain",
+    "TEAM_ABBREVIATION": "CHI",
+    "id": "4848625",
+    "PPG": 1.2,
+    "APG": 0.8,
+    "RPG": 0.0,
     "BPG": 0.0,
-    "FG_PCT": 50.0,
-    "TS_PCT": 51.2
+    "FG_PCT": 25.0,
+    "TS_PCT": 43.4
   },
   {
     "PLAYER_NAME": "Bogoljub Markovic",
@@ -473,17 +473,6 @@
     "TS_PCT": 33.3
   },
   {
-    "PLAYER_NAME": "Chris Cenac Jr.",
-    "TEAM_ABBREVIATION": "BOS",
-    "id": "5142621",
-    "PPG": 0.7,
-    "APG": 0.0,
-    "RPG": 0.7,
-    "BPG": 0.0,
-    "FG_PCT": 0.0,
-    "TS_PCT": 34.7
-  },
-  {
     "PLAYER_NAME": "Sergio de Larrea",
     "TEAM_ABBREVIATION": "DAL",
     "id": "5279129",
@@ -495,15 +484,26 @@
     "TS_PCT": 38.7
   },
   {
-    "PLAYER_NAME": "Norchad Omier",
-    "TEAM_ABBREVIATION": "CLE",
-    "id": "4702134",
+    "PLAYER_NAME": "Chris Cenac Jr.",
+    "TEAM_ABBREVIATION": "BOS",
+    "id": "5142621",
     "PPG": 0.5,
-    "APG": 0.2,
+    "APG": 0.0,
     "RPG": 0.5,
     "BPG": 0.0,
-    "FG_PCT": 50.0,
-    "TS_PCT": 50.0
+    "FG_PCT": 0.0,
+    "TS_PCT": 34.7
+  },
+  {
+    "PLAYER_NAME": "Jaden Bradley",
+    "TEAM_ABBREVIATION": "TOR",
+    "id": "4432737",
+    "PPG": 0.0,
+    "APG": 0.0,
+    "RPG": 0.0,
+    "BPG": 0.0,
+    "FG_PCT": 0,
+    "TS_PCT": 0
   },
   {
     "PLAYER_NAME": "Khalifa Diop",
@@ -511,7 +511,18 @@
     "id": "4997530",
     "PPG": 0.0,
     "APG": 0.0,
-    "RPG": 0.5,
+    "RPG": 0.3,
+    "BPG": 0.0,
+    "FG_PCT": 0,
+    "TS_PCT": 0
+  },
+  {
+    "PLAYER_NAME": "Dillon Mitchell",
+    "TEAM_ABBREVIATION": "BOS",
+    "id": "5106283",
+    "PPG": 0.0,
+    "APG": 0.0,
+    "RPG": 1.5,
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0
@@ -605,15 +616,15 @@
     "TS_PCT": 0.0
   },
   {
-    "PLAYER_NAME": "Dillon Mitchell",
-    "TEAM_ABBREVIATION": "BOS",
-    "id": "5106283",
+    "PLAYER_NAME": "Norchad Omier",
+    "TEAM_ABBREVIATION": "CLE",
+    "id": "4702134",
     "PPG": 0.0,
     "APG": 0.0,
-    "RPG": 3.0,
+    "RPG": 0.7,
     "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0
+    "FG_PCT": 0.0,
+    "TS_PCT": 0.0
   },
   {
     "PLAYER_NAME": "Tre Donaldson",
@@ -622,17 +633,6 @@
     "PPG": 0.0,
     "APG": 0.0,
     "RPG": 0.0,
-    "BPG": 0.0,
-    "FG_PCT": 0,
-    "TS_PCT": 0
-  },
-  {
-    "PLAYER_NAME": "Maliq Brown",
-    "TEAM_ABBREVIATION": "SA",
-    "id": "5105337",
-    "PPG": 0.0,
-    "APG": 0.0,
-    "RPG": 1.0,
     "BPG": 0.0,
     "FG_PCT": 0,
     "TS_PCT": 0
